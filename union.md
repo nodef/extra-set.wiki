@@ -1,4 +1,4 @@
-Get union of two [sets].
+Gets union of set with an iterable.
 
 ```javascript
 const unionTo = require('@extra-set/union');
