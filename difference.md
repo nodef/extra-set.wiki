@@ -1,6 +1,12 @@
 Gives a set excluding values in [collections].
 
 ```javascript
+set.difference(s, ...cs);
+// s:  a set
+// cs: collections
+```
+
+```javascript
 const set = require('extra-set');
 
 var s = new Set([1, 2, 3, 4]);
@@ -16,8 +22,12 @@ set.difference(s, [4, 5]);
 
 ### references
 
-- [is-set: @ljharb](https://www.npmjs.com/package/is-set)
-- [instanceof: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
+- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
+- [zet: @terkelg](https://www.npmjs.com/package/zet)
+- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
+- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
+US/docs/Web/JavaScript/Reference/Operators/instanceof)
+- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
 [collections]: https://javascript.info/iterable
