@@ -22,7 +22,6 @@ set.isSuperset(s, [1, 2, 3], [2, 5]);
 
 ### references
 
-- [Applying the symmetric difference to multiple sets](https://math.stackexchange.com/questions/174584/applying-the-symmetric-difference-to-multiple-sets)
 - [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
 - [zet: @terkelg](https://www.npmjs.com/package/zet)
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
