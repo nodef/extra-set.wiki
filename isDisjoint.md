@@ -1,7 +1,7 @@
-Checks if set is part of all [collections].
+Checks if [collections] have no value in common.
 
 ```javascript
-set.isSubset(s, ...cs);
+set.isDisjoint(s, ...cs);
 // s:  a set
 // cs: collections
 ```
@@ -10,13 +10,13 @@ set.isSubset(s, ...cs);
 const set = require('extra-set');
 
 var s = new Set([2, 3]);
-set.isSubset(s, [1, 2, 3]);
+set.isDisjoint(s, [4, 5]);
 // true
 
-set.isSubset(s, [1, 2, 3], [2, 3, 4]);
+set.isDisjoint(s, [4, 5], [1]);
 // true
 
-set.isSubset(s, [2, 5]);
+set.isDisjoint(s, [2, 5]);
 // false
 ```
 
