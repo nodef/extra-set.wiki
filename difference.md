@@ -26,7 +26,6 @@ set.difference(s, [4, 5]);
 - [zet: @terkelg](https://www.npmjs.com/package/zet)
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
 - [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-US/docs/Web/JavaScript/Reference/Operators/instanceof)
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
