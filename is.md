@@ -15,7 +15,7 @@ set.is(0);
 
 ### references
 
-- [is-set: @ljharm](https://www.npmjs.com/package/is-set)
+- [is-set: @ljharb](https://www.npmjs.com/package/is-set)
 - [instanceof: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
