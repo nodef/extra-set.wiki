@@ -1,20 +1,22 @@
-Gets union of set with an iterable.
+Checks if value is a [set].
 
 ```javascript
-const unionTo = require('@extra-set/union');
-// unionTo(<set1>, <set2>, [target=new Set()])
+const set = require('extra-set');
 
-var a = new Set('call');
-var b = new Set('fall');
-unionTo(a, b);
-// Set {'c', 'a', 'l', 'f'}
-unionTo(a, b, a);
-// Set {'c', 'a', 'l', 'f'} (set "a" modified)
-unionTo(a, b, b);
-// Set {'f', 'a', 'l', 'c'} (set "b" modified)
+set.is(new Set([0, 1]));
+// true
+
+set.is(new Set());
+// true
+
+set.is(0);
+// false
 ```
 
+### references
 
-[![extra-set](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-set)
+- [is-set: @ljharm](https://www.npmjs.com/package/is-set)
+- [instanceof: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
+- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[sets]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
+[set]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
