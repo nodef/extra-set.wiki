@@ -10,7 +10,7 @@ set.intersection$(s, ...cs);
 const set = require('extra-set');
 
 var s = new Set([1, 2, 3]);
-set.intersection(s, [1, 3]);
+set.intersection$(s, [1, 3]);
 // Set(2) { 1, 3 }
 
 s;
