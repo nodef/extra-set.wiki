@@ -1,6 +1,11 @@
 Checks if value is a [set].
 
 ```javascript
+set.is(x);
+// x: a value
+```
+
+```javascript
 const set = require('extra-set');
 
 set.is(new Set([0, 1]));
