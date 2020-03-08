@@ -8,14 +8,14 @@ set.union(...cs);
 ```javascript
 const set = require('extra-set');
 
+set.union([1, 2, 3], [3, 4]);
+// Set(4) { 1, 2, 3, 4 }
+
+set.union([1, 2, 3], [3], [3, 4]);
+// Set(4) { 1, 2, 3, 4 }
+
 set.union([1, 2, 3], [4, 5]);
 // Set(5) { 1, 2, 3, 4, 5 }
-
-set.union([1, 2, 3], [4], [5, 6]);
-// Set(6) { 1, 2, 3, 4, 5, 6 }
-
-set.union([1, 2, 3], [1, 3]);
-// Set(3) { 1, 2, 3 }
 ```
 
 ### references
