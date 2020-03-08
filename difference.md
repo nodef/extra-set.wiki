@@ -1,20 +1,23 @@
-Gets union of set with an iterable.
+Gives a set excluding values in [collections].
 
 ```javascript
-const unionTo = require('@extra-set/union');
-// unionTo(<set1>, <set2>, [target=new Set()])
+const set = require('extra-set');
 
-var a = new Set('call');
-var b = new Set('fall');
-unionTo(a, b);
-// Set {'c', 'a', 'l', 'f'}
-unionTo(a, b, a);
-// Set {'c', 'a', 'l', 'f'} (set "a" modified)
-unionTo(a, b, b);
-// Set {'f', 'a', 'l', 'c'} (set "b" modified)
+var s = new Set([1, 2, 3, 4]);
+set.difference(s, [1, 3]);
+// Set(2) { 2, 4 }
+
+set.difference(s, [1], [3]);
+// Set(2) { 2, 4 }
+
+set.difference(s, [4, 5]);
+// Set(3) { 1, 2, 3 }
 ```
 
+### references
 
-[![extra-set](https://i.imgur.com/MCb8pjO.jpg)](https://www.npmjs.com/package/extra-set)
+- [is-set: @ljharb](https://www.npmjs.com/package/is-set)
+- [instanceof: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
+- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[sets]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
+[collections]: https://javascript.info/iterable
