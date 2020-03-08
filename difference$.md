@@ -24,6 +24,7 @@ s;
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
 - [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
+- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
 [collections]: https://javascript.info/iterable
