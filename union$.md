@@ -1,19 +1,19 @@
-Gives a set with values from all [collections].
+Gives a set with values from all [lists].
 
 ```javascript
-set.union(s, ...cs);
-// s:  a set (updated)
-// cs: collections
+set.union(x, ...ys);
+// x:  a set (updated)
+// ys: lists
 ```
 
 ```javascript
 const set = require('extra-set');
 
-var s = new Set([1, 2, 3]);
-set.union$(s, [3, 4]);
+var x = new Set([1, 2, 3]);
+set.union$(x, [3, 4]);
 // Set(4) { 1, 2, 3, 4 }
 
-s;
+x;
 // Set(4) { 1, 2, 3, 4 }
 ```
 
@@ -27,4 +27,4 @@ s;
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[collections]: https://javascript.info/iterable
+[lists]: https://javascript.info/iterable

@@ -1,8 +1,8 @@
 Checks if value is a [set].
 
 ```javascript
-set.is(x);
-// x: a value
+set.is(v);
+// v: a value
 ```
 
 ```javascript

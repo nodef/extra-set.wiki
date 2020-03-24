@@ -1,17 +1,18 @@
 Lists all subsets of a set.
 
 ```javascript
-set.powerset(s);
-// s: a set
+set.subsets(x, [n]);
+// x: a set
+// n: number of values (-1 => any)
 ```
 
 ```javascript
 const set = require('extra-set');
 
-new Set(set.powerset([1, 2]));
+new Set(set.subsets([1, 2]));
 // Set(4) { Set(0) {}, Set(1) { 1 }, Set(1) { 2 }, Set(2) { 1, 2 } }
 
-new Set(set.powerset([1, 2, 3]));
+new Set(set.subsets([1, 2, 3]));
 // Set(8) {
 //   Set(0) {},
 //   Set(1) { 1 },
@@ -23,7 +24,7 @@ new Set(set.powerset([1, 2, 3]));
 //   Set(3) { 1, 2, 3 }
 // }
 
-new Set(set.powerset([1, 2, 3], [4, 5]));
+new Set(set.subsets([1, 2, 3], [4, 5]));
 // Set(1) { Set(0) {} }
 ```
 

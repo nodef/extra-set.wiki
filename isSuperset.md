@@ -1,22 +1,22 @@
-Checks if all [collections] are part of set.
+Checks if set is contained in all [lists].
 
 ```javascript
-set.isSuperset(s, ...cs);
-// s:  a set
-// cs: collections
+set.isSuperset(x, ...ys);
+// x:  a set
+// ys: lists
 ```
 
 ```javascript
 const set = require('extra-set');
 
-var s = new Set([1, 2, 3, 4]);
-set.isSuperset(s, [1, 2, 3]);
+var x = new Set([1, 2, 3, 4]);
+set.isSuperset(x, [1, 2, 3]);
 // true
 
-set.isSuperset(s, [1, 2, 3], [2, 3, 4]);
+set.isSuperset(x, [1, 2, 3], [2, 3, 4]);
 // true
 
-set.isSuperset(s, [1, 2, 3], [2, 5]);
+set.isSuperset(x, [1, 2, 3], [2, 5]);
 // false
 ```
 
@@ -30,4 +30,4 @@ set.isSuperset(s, [1, 2, 3], [2, 5]);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[collections]: https://javascript.info/iterable
+[lists]: https://javascript.info/iterable

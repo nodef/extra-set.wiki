@@ -1,9 +1,9 @@
 Checks if two sets have the same values.
 
 ```javascript
-set.isEqual(s, t);
-// s: a set
-// t: another set
+set.isEqual(x, y);
+// x: a set
+// y: another set
 ```
 
 ```javascript
