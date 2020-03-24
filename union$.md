@@ -1,9 +1,10 @@
 Gives a set with values from all [lists].
 
 ```javascript
-set.union(x, ...ys);
+set.union$(x, ...ys);
 // x:  a set (updated)
 // ys: lists
+// --> x
 ```
 
 ```javascript

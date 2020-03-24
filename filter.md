@@ -1,19 +1,21 @@
-Checks if two sets have the same values.
+Keeps values which satisfy a test.
 
 ```javascript
-set.isEqual(x, y);
-// x: a set
-// y: another set
+set.filter(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
+// ths: this argument
 ```
 
 ```javascript
 const set = require('extra-set');
 
-set.isEqual(new Set([1, 2]), new Set([1, 2]));
-// true
+var x = new Set([1, 2, 3, 4]);
+set.filter(x, v => v % 2 === 0);
+// Set(2) {1, 3}
 
-set.isEqual(new Set([1, 2]), new Set([1, 2, 3]));
-// false
+set.filter(x, v => v % 2 === 1);
+// Set(2) {2, 4}
 ```
 
 ### references
@@ -26,4 +28,4 @@ set.isEqual(new Set([1, 2]), new Set([1, 2, 3]));
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[collections]: https://javascript.info/iterable
+[lists]: https://javascript.info/iterable

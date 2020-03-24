@@ -1,19 +1,21 @@
-Checks if two sets have the same values.
+Converts values through a mapping.
 
 ```javascript
-set.isEqual(x, y);
-// x: a set
-// y: another set
+set.map(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
+// ths: this argument
 ```
 
 ```javascript
 const set = require('extra-set');
 
-set.isEqual(new Set([1, 2]), new Set([1, 2]));
-// true
+var x = new Set([1, 2, 3]);
+set.map(x, v => v * 2);
+// Set(3) {2, 4, 6}
 
-set.isEqual(new Set([1, 2]), new Set([1, 2, 3]));
-// false
+set.map(x, v => v * v);
+// Set(3) {1, 4, 9}
 ```
 
 ### references
@@ -26,4 +28,4 @@ set.isEqual(new Set([1, 2]), new Set([1, 2, 3]));
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[collections]: https://javascript.info/iterable
+[lists]: https://javascript.info/iterable

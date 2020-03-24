@@ -4,6 +4,7 @@ Gives a set excluding values in [lists].
 set.difference$(x, ...ys);
 // x:  a set (updated)
 // ys: lists
+// --> x
 ```
 
 ```javascript
