@@ -8,32 +8,17 @@ set.chunk(x, [n], [s]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([
-  ['a', 1], ['b', 2], ['c', 3], ['d', 4],
-  ['e', 5], ['f', 6], ['g', 7], ['h', 8]
-]);
-map.chunk(x, 3);
-// [
-//   Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 },
-//   Map(3) { 'd' => 4, 'e' => 5, 'f' => 6 },
-//   Map(2) { 'g' => 7, 'h' => 8 }
-// ]
+var x = new Set([1, 2, 3, 4, 5, 6, 7, 8]);
+set.chunk(x, 3);
+// [ Set(3) { 1, 2, 3 }, Set(3) { 4, 5, 6 }, Set(2) { 7, 8 } ]
 
-map.chunk(x, 2, 3);
-// [
-//   Map(2) { 'a' => 1, 'b' => 2 },
-//   Map(2) { 'd' => 4, 'e' => 5 },
-//   Map(2) { 'g' => 7, 'h' => 8 }
-// ]
+set.chunk(x, 2, 3);
+// [ Set(2) { 1, 2 }, Set(2) { 4, 5 }, Set(2) { 7, 8 } ]
 
-map.chunk(x, 4, 3);
-// [
-//   Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4 },
-//   Map(4) { 'd' => 4, 'e' => 5, 'f' => 6, 'g' => 7 },
-//   Map(2) { 'g' => 7, 'h' => 8 }
-// ]
+set.chunk(x, 4, 3);
+// [ Set(4) { 1, 2, 3, 4 }, Set(4) { 4, 5, 6, 7 }, Set(2) { 7, 8 } ]
 ```
 
 ### references

@@ -9,26 +9,20 @@ set.compare(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2]]);
-var y = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.compare(x, y);
+var x = new Set([1, 2]);
+var y = new Set([1, 2, 3]);
+set.compare(x, y);
 // -1
 
-var y = new Map([['a', 1], ['b', 2]]);
-map.compare(x, y);
+var y = new Set([1, 2]);
+set.compare(x, y);
 // 0
 
-var y = new Map([['a', 1], ['b', -2]]);
-map.compare(x, y);
+var y = new Set([1, -2]);
+set.compare(x, y);
 // 1
-
-map.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
-// 0
-
-map.compare(x, y, null, v => Math.abs(v));
-// 0
 ```
 
 ### references

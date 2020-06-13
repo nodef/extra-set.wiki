@@ -8,29 +8,22 @@ set.cartesianProduct(xs, fn);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-var y = new Map([['d', 10], ['e', 20]]);
-[...map.cartesianProduct([x, y])];
+var x = new Set([1, 2, 3]);
+var y = new Set([10, 20]);
+[...set.cartesianProduct([x, y])];
 // [
-//   Map(2) { 'a' => 1, 'd' => 10 },
-//   Map(2) { 'a' => 1, 'e' => 20 },
-//   Map(2) { 'b' => 2, 'd' => 10 },
-//   Map(2) { 'b' => 2, 'e' => 20 },
-//   Map(2) { 'c' => 3, 'd' => 10 },
-//   Map(2) { 'c' => 3, 'e' => 20 }
+//   Set(2) { 1, 10 },
+//   Set(2) { 1, 20 },
+//   Set(2) { 2, 10 },
+//   Set(2) { 2, 20 },
+//   Set(2) { 3, 10 },
+//   Set(2) { 3, 20 }
 // ]
 
-[...map.cartesianProduct([x, y], a => map.max(a))];
-// [
-//   [ 'd', 10 ],
-//   [ 'e', 20 ],
-//   [ 'd', 10 ],
-//   [ 'e', 20 ],
-//   [ 'd', 10 ],
-//   [ 'e', 20 ]
-// ]
+[...set.cartesianProduct([x, y], a => set.max(a)[1])];
+// [ 10, 20, 10, 20, 10, 20 ]
 ```
 
 ### references

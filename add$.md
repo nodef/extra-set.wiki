@@ -1,6 +1,6 @@
 Adds value to set. 
-> Alternatives: [set], [set$].<br>
-> Similar: [get], [set], [remove].
+> Alternatives: [add], [add$].<br>
+> Similar: [add], [remove].
 
 ```javascript
 set.add$(x, v);
@@ -10,18 +10,18 @@ set.add$(x, v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
-map.set$(x, 'b', 40);
-// Map(4) { 'a' => 2, 'b' => 40, 'c' => 6, 'd' => 8 }
+var x = new Set([2, 4, 6, 8]);
+set.add$(x, 40);
+// Set(5) { 2, 4, 6, 8, 40 }
 
 x;
-// Map(4) { 'a' => 2, 'b' => 40, 'c' => 6, 'd' => 8 }
+// Set(5) { 2, 4, 6, 8, 40 }
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
-map.set$(x, 'd', 80);
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 80 }
+var x = new Set([2, 4, 6, 8]);
+set.add$(x, 80);
+// Set(5) { 2, 4, 6, 8, 80 }
 ```
 
 ### references
