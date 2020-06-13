@@ -1,5 +1,5 @@
 Picks an arbitrary submap. 
-> Similar: [subobject], [subobjects], [isSubobject].
+> Similar: [subset], [subsets], [isSubset].
 
 ```javascript
 map.submap(x, [n], [r]);

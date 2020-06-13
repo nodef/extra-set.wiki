@@ -1,5 +1,5 @@
 Lists all possible subsets. 
-> Similar: [subobject], [subobjects], [isSubobject].
+> Similar: [subset], [subsets], [isSubset].
 
 ```javascript
 set.subsets(x, [n]);

@@ -8,22 +8,16 @@ set.isEqual(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2]]);
-var y = new Map([['a', 1], ['b', 2]]);
-map.isEqual(x, y);
+var x = new Set([1, 2]);
+var y = new Set([1, 2]);
+set.isEqual(x, y);
 // true
 
-var y = new Map([['a', 11], ['b', 12]]);
-map.isEqual(x, y);
+var y = new Set([11, 12]);
+set.isEqual(x, y);
 // false
-
-map.isEqual(x, y, (a, b) => (a % 10) - (b % 10));
-// true
-
-map.isEqual(x, y, null, v => v % 10);
-// true
 ```
 
 ### references

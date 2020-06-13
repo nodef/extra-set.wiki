@@ -7,14 +7,14 @@ set.isEmpty(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.isEmpty(x);
+var x = new Set([1, 2, 3]);
+set.isEmpty(x);
 // false
 
-var x = new Map();
-map.isEmpty(x);
+var x = new Set();
+set.isEmpty(x);
 // true
 ```
 

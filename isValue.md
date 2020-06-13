@@ -8,17 +8,14 @@ set.isValue(x, v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.isValue(x, 3);
+var x = new Set([1, 2, 3]);
+set.isValue(x, 3);
+// true
+
+set.isValue(x, 4);
 // false
-
-map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
-// true
-
-map.isValue(x, 3, null, v => Math.abs(v));
-// true
 ```
 
 ### references

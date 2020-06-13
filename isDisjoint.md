@@ -8,15 +8,15 @@ set.isDisjoint(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-var y = new Map([['c', 3], ['d', 4]]);
-map.isDisjoint(x, y);
+var x = new Set([1, 2, 3]);
+var y = new Set([3, 4]);
+set.isDisjoint(x, y);
 // false
 
-var y = new Map([['d', 4]]);
-map.isDisjoint(x, y);
+var y = new Set([4]);
+set.isDisjoint(x, y);
 // true
 ```
 
