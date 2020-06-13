@@ -26,6 +26,7 @@ set.range(x, null, v => Math.abs(v));
 ### references
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
+
 [min]: https://github.com/nodef/extra-set/wiki/min
 [max]: https://github.com/nodef/extra-set/wiki/max
 [range]: https://github.com/nodef/extra-set/wiki/range

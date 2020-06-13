@@ -24,6 +24,7 @@ set.map(x, v => v * 2);
 - [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
+
 [map]: https://github.com/nodef/extra-set/wiki/map
 [map$]: https://github.com/nodef/extra-set/wiki/map$
 [reduce]: https://github.com/nodef/extra-set/wiki/reduce

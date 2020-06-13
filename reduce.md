@@ -25,6 +25,7 @@ set.reduce(x, (acc, v) => acc+v, 100);
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
+
 [map]: https://github.com/nodef/extra-set/wiki/map
 [reduce]: https://github.com/nodef/extra-set/wiki/reduce
 [filter]: https://github.com/nodef/extra-set/wiki/filter

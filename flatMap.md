@@ -32,6 +32,7 @@ set.flatMap(x, v => set.flat(v));
 - [_.flattenDeep: lodash](https://lodash.com/docs/4.17.15#flattenDeep)
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
+
 [flat]: https://github.com/nodef/extra-set/wiki/flat
 [flatMap]: https://github.com/nodef/extra-set/wiki/flatMap
 [:running:]: https://npm.runkit.com/@extra-set/flat-map

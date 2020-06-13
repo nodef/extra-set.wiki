@@ -24,6 +24,7 @@ set.scanWhile(x, v => v % 8 !== 0);
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
 [scanWhile]: https://github.com/nodef/extra-set/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-set/wiki/scanUntil
 [:running:]: https://npm.runkit.com/@extra-set/scan-while

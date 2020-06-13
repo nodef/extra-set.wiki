@@ -29,6 +29,7 @@ x;
 - [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
+
 [intersection]: https://github.com/nodef/extra-set/wiki/intersection
 [intersection$]: https://github.com/nodef/extra-set/wiki/intersection$
 [union]: https://github.com/nodef/extra-set/wiki/union

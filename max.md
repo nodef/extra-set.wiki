@@ -26,6 +26,7 @@ set.max(x, null, v => Math.abs(v));
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
+
 [min]: https://github.com/nodef/extra-set/wiki/min
 [max]: https://github.com/nodef/extra-set/wiki/max
 [range]: https://github.com/nodef/extra-set/wiki/range

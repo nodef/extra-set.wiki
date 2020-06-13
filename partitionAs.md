@@ -27,6 +27,7 @@ set.partitionAs(x, v => v % 3);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+
 [partition]: https://github.com/nodef/extra-set/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-set/wiki/partitionAs
 [:running:]: https://npm.runkit.com/@extra-set/partition-as

@@ -17,6 +17,7 @@ var x = new Set([1, 2, 3]);
 ### references
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+
 [keys]: https://github.com/nodef/extra-set/wiki/keys
 [values]: https://github.com/nodef/extra-set/wiki/values
 [entries]: https://github.com/nodef/extra-set/wiki/entries

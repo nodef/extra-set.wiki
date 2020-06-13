@@ -21,6 +21,7 @@ set.entry(x, 0.5);
 ### references
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+
 [entry]: https://github.com/nodef/extra-set/wiki/entry
 [entries]: https://github.com/nodef/extra-set/wiki/entries
 [isEntry]: https://github.com/nodef/extra-set/wiki/isEntry

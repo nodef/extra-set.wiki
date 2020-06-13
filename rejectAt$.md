@@ -40,6 +40,7 @@ set.rejectAt$(x, [4, 6]);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [rejectAt$]: https://github.com/nodef/extra-set/wiki/rejectAt$
 [map]: https://github.com/nodef/extra-set/wiki/map

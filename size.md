@@ -18,6 +18,7 @@ set.size(x);
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+
 [size]: https://github.com/nodef/extra-set/wiki/size
 [isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
 [:running:]: https://npm.runkit.com/@extra-set/size

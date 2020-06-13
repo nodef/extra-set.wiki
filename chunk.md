@@ -35,6 +35,7 @@ set.chunk(x, 4, 3);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
+
 [:running:]: https://npm.runkit.com/@extra-set/chunk
 [:vhs:]: https://asciinema.org/a/339229
 [:package:]: https://www.npmjs.com/package/@extra-set/chunk

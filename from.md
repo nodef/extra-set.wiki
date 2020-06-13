@@ -17,6 +17,7 @@ set.from(vs);
 ### references
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+
 [from]: https://github.com/nodef/extra-set/wiki/from
 [fromLists]: https://github.com/nodef/extra-set/wiki/fromLists
 [:running:]: https://npm.runkit.com/@extra-set/from

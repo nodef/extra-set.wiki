@@ -25,6 +25,7 @@ set.isEqual(x, y);
 - [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
+
 [compare]: https://github.com/nodef/extra-set/wiki/compare
 [isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
 [:running:]: https://npm.runkit.com/@extra-set/is-equal

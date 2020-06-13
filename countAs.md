@@ -25,6 +25,7 @@ set.countAs(x, v => v % 2);
 - [List-Extra.count: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
+
 [count]: https://github.com/nodef/extra-set/wiki/count
 [countAs]: https://github.com/nodef/extra-set/wiki/countAs
 [:running:]: https://npm.runkit.com/@extra-set/count-as

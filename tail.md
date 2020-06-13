@@ -22,6 +22,7 @@ set.tail(x);
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
+
 [head]: https://github.com/nodef/extra-set/wiki/head
 [tail]: https://github.com/nodef/extra-set/wiki/tail
 [:running:]: https://npm.runkit.com/@extra-set/tail

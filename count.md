@@ -25,6 +25,7 @@ set.count(x, v => v % 2 === 0);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
+
 [count]: https://github.com/nodef/extra-set/wiki/count
 [countAs]: https://github.com/nodef/extra-set/wiki/countAs
 [:running:]: https://npm.runkit.com/@extra-set/count

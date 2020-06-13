@@ -24,6 +24,7 @@ set.isDisjoint(x, y);
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
+
 [union]: https://github.com/nodef/extra-set/wiki/union
 [intersection]: https://github.com/nodef/extra-set/wiki/intersection
 [difference]: https://github.com/nodef/extra-set/wiki/difference

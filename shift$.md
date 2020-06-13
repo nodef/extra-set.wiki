@@ -25,6 +25,7 @@ set.shift$(x);
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+
 [shift]: https://github.com/nodef/extra-set/wiki/shift
 [shift$]: https://github.com/nodef/extra-set/wiki/shift$
 [:running:]: https://npm.runkit.com/@extra-set/shift-update

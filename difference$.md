@@ -34,6 +34,7 @@ set.difference$(x, y);
 - [_.differenceBy: lodash](https://lodash.com/docs/4.17.15#differenceBy)
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
+
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [difference$]: https://github.com/nodef/extra-set/wiki/difference$
 [union]: https://github.com/nodef/extra-set/wiki/union

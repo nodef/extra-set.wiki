@@ -25,6 +25,7 @@ set.every(x, v => v > -10);
 - [all: Python](https://docs.python.org/3/library/functions.html#all)
 - [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
+
 [some]: https://github.com/nodef/extra-set/wiki/some
 [every]: https://github.com/nodef/extra-set/wiki/every
 [:running:]: https://npm.runkit.com/@extra-set/every

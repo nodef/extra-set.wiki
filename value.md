@@ -21,6 +21,7 @@ set.value(x, 0.5);
 ### references
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+
 [value]: https://github.com/nodef/extra-set/wiki/value
 [values]: https://github.com/nodef/extra-set/wiki/values
 [isValue]: https://github.com/nodef/extra-set/wiki/isValue
