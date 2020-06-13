@@ -1,9 +1,12 @@
-Gives a set with values from all [lists].
+Gives entries present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [union], [union$].<br>
+> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-set.union$(x, ...ys);
-// x:  a set (updated)
-// ys: lists
+map.union$(x, y, [fn]);
+// x:  a map (updated)
+// y:  another map
+// fn: combine function (a, b)
 // --> x
 ```
 
@@ -11,15 +14,22 @@ set.union$(x, ...ys);
 const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
-set.union$(x, [3, 4]);
-// Set(4) { 1, 2, 3, 4 }
+var y = new Set([2, 3, 4]);
+set.union$(x, y);
+// set(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
 
 x;
-// Set(4) { 1, 2, 3, 4 }
+// set(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
 ```
 
 ### references
 
+- [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
+- [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)
+- [_.union: lodash](https://lodash.com/docs/4.17.15#union)
+- [_.unionBy: lodash](https://lodash.com/docs/4.17.15#unionBy)
+- [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
+- [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 - [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
 - [zet: @terkelg](https://www.npmjs.com/package/zet)
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
@@ -27,5 +37,3 @@ x;
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
-
-[lists]: https://javascript.info/iterable
