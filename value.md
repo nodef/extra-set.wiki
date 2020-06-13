@@ -1,4 +1,4 @@
-Picks an arbitrary value. 
+Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
@@ -21,3 +21,11 @@ set.value(x, 0.5);
 ### references
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+[value]: https://github.com/nodef/extra-set/wiki/value
+[values]: https://github.com/nodef/extra-set/wiki/values
+[isValue]: https://github.com/nodef/extra-set/wiki/isValue
+[:running:]: https://npm.runkit.com/@extra-set/value
+[:vhs:]: https://asciinema.org/a/339287
+[:package:]: https://www.npmjs.com/package/@extra-set/value
+[:moon:]: https://www.npmjs.com/package/@extra-set/value.min
+[:ledger:]: https://unpkg.com/@extra-set/value/

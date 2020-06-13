@@ -1,4 +1,4 @@
-Segregates values by test result. 
+Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
@@ -24,3 +24,10 @@ set.partition(x, v => v % 2 == 1);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+[partition]: https://github.com/nodef/extra-set/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-set/wiki/partitionAs
+[:running:]: https://npm.runkit.com/@extra-set/partition
+[:vhs:]: https://asciinema.org/a/339264
+[:package:]: https://www.npmjs.com/package/@extra-set/partition
+[:moon:]: https://www.npmjs.com/package/@extra-set/partition.min
+[:ledger:]: https://unpkg.com/@extra-set/partition/

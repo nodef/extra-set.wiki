@@ -1,4 +1,4 @@
-Keeps values which pass a test. 
+Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -41,3 +41,15 @@ set.filter$(x, v => v % 2 === 0);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+[filter]: https://github.com/nodef/extra-set/wiki/filter
+[filter$]: https://github.com/nodef/extra-set/wiki/filter$
+[map]: https://github.com/nodef/extra-set/wiki/map
+[reduce]: https://github.com/nodef/extra-set/wiki/reduce
+[filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
+[reject]: https://github.com/nodef/extra-set/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-set/filter-update
+[:vhs:]: https://asciinema.org/a/339242
+[:package:]: https://www.npmjs.com/package/@extra-set/filter-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/filter-update.min
+[:ledger:]: https://unpkg.com/@extra-set/filter-update/

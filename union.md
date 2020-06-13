@@ -1,4 +1,4 @@
-Gives values present in any set. 
+Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -32,3 +32,14 @@ set.union(x, y);
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+[union]: https://github.com/nodef/extra-set/wiki/union
+[union$]: https://github.com/nodef/extra-set/wiki/union$
+[intersection]: https://github.com/nodef/extra-set/wiki/intersection
+[difference]: https://github.com/nodef/extra-set/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-set/union
+[:vhs:]: https://asciinema.org/a/339286
+[:package:]: https://www.npmjs.com/package/@extra-set/union
+[:moon:]: https://www.npmjs.com/package/@extra-set/union.min
+[:ledger:]: https://unpkg.com/@extra-set/union/

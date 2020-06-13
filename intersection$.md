@@ -1,4 +1,4 @@
-Gives values present in both sets. 
+Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -29,3 +29,14 @@ x;
 - [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
+[intersection]: https://github.com/nodef/extra-set/wiki/intersection
+[intersection$]: https://github.com/nodef/extra-set/wiki/intersection$
+[union]: https://github.com/nodef/extra-set/wiki/union
+[difference]: https://github.com/nodef/extra-set/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-set/intersection-update
+[:vhs:]: https://asciinema.org/a/339252
+[:package:]: https://www.npmjs.com/package/@extra-set/intersection-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/intersection-update.min
+[:ledger:]: https://unpkg.com/@extra-set/intersection-update/

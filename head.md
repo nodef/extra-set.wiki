@@ -1,4 +1,4 @@
-Gets first value. 
+Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
@@ -23,3 +23,10 @@ set.head(x);
 - [Data.List.head: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:head)
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)
 - [Array.first: sugarjs](https://sugarjs.com/docs/#/Array/first)
+[head]: https://github.com/nodef/extra-set/wiki/head
+[tail]: https://github.com/nodef/extra-set/wiki/tail
+[:running:]: https://npm.runkit.com/@extra-set/head
+[:vhs:]: https://asciinema.org/a/339251
+[:package:]: https://www.npmjs.com/package/@extra-set/head
+[:moon:]: https://www.npmjs.com/package/@extra-set/head.min
+[:ledger:]: https://unpkg.com/@extra-set/head/

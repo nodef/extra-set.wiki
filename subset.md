@@ -1,10 +1,10 @@
-Picks an arbitrary submap. 
+Picks an arbitrary subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subset], [subsets], [isSubset].
 
 ```javascript
-map.submap(x, [n], [r]);
-// x: a map
-// n: number of entries (-1 => any)
+set.subset(x, [n], [r]);
+// x: a set
+// n: number of values (-1 => any)
 // r: random seed 0->1
 ```
 
@@ -35,3 +35,11 @@ set.subset(x, 2, 0.3);
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+[subset]: https://github.com/nodef/extra-set/wiki/subset
+[subsets]: https://github.com/nodef/extra-set/wiki/subsets
+[isSubset]: https://github.com/nodef/extra-set/wiki/isSubset
+[:running:]: https://npm.runkit.com/@extra-set/subset
+[:vhs:]: https://asciinema.org/a/339291
+[:package:]: https://www.npmjs.com/package/@extra-set/subset
+[:moon:]: https://www.npmjs.com/package/@extra-set/subset.min
+[:ledger:]: https://unpkg.com/@extra-set/subset/

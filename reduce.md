@@ -1,4 +1,4 @@
-Reduces values to a single value. 
+Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
@@ -25,3 +25,14 @@ set.reduce(x, (acc, v) => acc+v, 100);
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
+[map]: https://github.com/nodef/extra-set/wiki/map
+[reduce]: https://github.com/nodef/extra-set/wiki/reduce
+[filter]: https://github.com/nodef/extra-set/wiki/filter
+[filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
+[reject]: https://github.com/nodef/extra-set/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-set/reduce
+[:vhs:]: https://asciinema.org/a/339267
+[:package:]: https://www.npmjs.com/package/@extra-set/reduce
+[:moon:]: https://www.npmjs.com/package/@extra-set/reduce.min
+[:ledger:]: https://unpkg.com/@extra-set/reduce/

@@ -1,4 +1,4 @@
-Checks if two sets are equal. 
+Checks if two sets are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
@@ -25,3 +25,10 @@ set.isEqual(x, y);
 - [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
+[compare]: https://github.com/nodef/extra-set/wiki/compare
+[isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
+[:running:]: https://npm.runkit.com/@extra-set/is-equal
+[:vhs:]: https://asciinema.org/a/339256
+[:package:]: https://www.npmjs.com/package/@extra-set/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-set/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-set/is-equal/

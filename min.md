@@ -1,4 +1,4 @@
-Finds smallest entry. 
+Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -26,3 +26,11 @@ set.min(x, null, v => Math.abs(v));
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
+[min]: https://github.com/nodef/extra-set/wiki/min
+[max]: https://github.com/nodef/extra-set/wiki/max
+[range]: https://github.com/nodef/extra-set/wiki/range
+[:running:]: https://npm.runkit.com/@extra-set/min
+[:vhs:]: https://asciinema.org/a/339263
+[:package:]: https://www.npmjs.com/package/@extra-set/min
+[:moon:]: https://www.npmjs.com/package/@extra-set/min.min
+[:ledger:]: https://unpkg.com/@extra-set/min/

@@ -1,4 +1,4 @@
-Picks an arbitrary entry. 
+Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
@@ -21,3 +21,11 @@ set.entry(x, 0.5);
 ### references
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+[entry]: https://github.com/nodef/extra-set/wiki/entry
+[entries]: https://github.com/nodef/extra-set/wiki/entries
+[isEntry]: https://github.com/nodef/extra-set/wiki/isEntry
+[:running:]: https://npm.runkit.com/@extra-set/entry
+[:vhs:]: https://asciinema.org/a/339240
+[:package:]: https://www.npmjs.com/package/@extra-set/entry
+[:moon:]: https://www.npmjs.com/package/@extra-set/entry.min
+[:ledger:]: https://unpkg.com/@extra-set/entry/

@@ -1,4 +1,4 @@
-Combines values from sets. 
+Combines values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript
@@ -29,3 +29,10 @@ set.concat$(x, y, z);
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
+[concat]: https://github.com/nodef/extra-set/wiki/concat
+[concat$]: https://github.com/nodef/extra-set/wiki/concat$
+[:running:]: https://npm.runkit.com/@extra-set/concat-update
+[:vhs:]: https://asciinema.org/a/339231
+[:package:]: https://www.npmjs.com/package/@extra-set/concat-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/concat-update.min
+[:ledger:]: https://unpkg.com/@extra-set/concat-update/

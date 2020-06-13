@@ -1,4 +1,4 @@
-Finds values passing the test. 
+Finds a value passing the test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
@@ -25,3 +25,12 @@ set.find(x, v => v % 8 === 0);
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
+[find]: https://github.com/nodef/extra-set/wiki/find
+[findAll]: https://github.com/nodef/extra-set/wiki/findAll
+[search]: https://github.com/nodef/extra-set/wiki/search
+[searchValue]: https://github.com/nodef/extra-set/wiki/searchValue
+[:running:]: https://npm.runkit.com/@extra-set/find
+[:vhs:]: https://asciinema.org/a/339246
+[:package:]: https://www.npmjs.com/package/@extra-set/find
+[:moon:]: https://www.npmjs.com/package/@extra-set/find.min
+[:ledger:]: https://unpkg.com/@extra-set/find/

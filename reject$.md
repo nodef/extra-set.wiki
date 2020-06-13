@@ -1,4 +1,4 @@
-Discards values which pass a test. 
+Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reject], [reject$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -41,3 +41,15 @@ set.reject$(x, v => v % 2 === 0);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+[reject]: https://github.com/nodef/extra-set/wiki/reject
+[reject$]: https://github.com/nodef/extra-set/wiki/reject$
+[map]: https://github.com/nodef/extra-set/wiki/map
+[reduce]: https://github.com/nodef/extra-set/wiki/reduce
+[filter]: https://github.com/nodef/extra-set/wiki/filter
+[filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
+[rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
+[:running:]: https://npm.runkit.com/@extra-set/reject-update
+[:vhs:]: https://asciinema.org/a/339268
+[:package:]: https://www.npmjs.com/package/@extra-set/reject-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/reject-update.min
+[:ledger:]: https://unpkg.com/@extra-set/reject-update/

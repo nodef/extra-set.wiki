@@ -1,4 +1,4 @@
-Keeps first n values only. 
+Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
 
@@ -30,3 +30,11 @@ set.take$(x, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
+[take]: https://github.com/nodef/extra-set/wiki/take
+[take$]: https://github.com/nodef/extra-set/wiki/take$
+[drop]: https://github.com/nodef/extra-set/wiki/drop
+[:running:]: https://npm.runkit.com/@extra-set/take-update
+[:vhs:]: https://asciinema.org/a/339283
+[:package:]: https://www.npmjs.com/package/@extra-set/take-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/take-update.min
+[:ledger:]: https://unpkg.com/@extra-set/take-update/

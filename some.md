@@ -1,4 +1,4 @@
-Checks if any value satisfies a test. 
+Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [some], [every].
 
 ```javascript
@@ -31,3 +31,10 @@ set.some(x, v => v < 0);
 - [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+[some]: https://github.com/nodef/extra-set/wiki/some
+[every]: https://github.com/nodef/extra-set/wiki/every
+[:running:]: https://npm.runkit.com/@extra-set/some
+[:vhs:]: https://asciinema.org/a/339279
+[:package:]: https://www.npmjs.com/package/@extra-set/some
+[:moon:]: https://www.npmjs.com/package/@extra-set/some.min
+[:ledger:]: https://unpkg.com/@extra-set/some/

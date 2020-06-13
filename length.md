@@ -1,4 +1,4 @@
-Gets size of set. 
+Gets size of set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
@@ -18,3 +18,10 @@ set.length(x);
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+[size]: https://github.com/nodef/extra-set/wiki/size
+[isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
+[:running:]: https://npm.runkit.com/@extra-set/length
+[:vhs:]: https://asciinema.org/a/339259
+[:package:]: https://www.npmjs.com/package/@extra-set/length
+[:moon:]: https://www.npmjs.com/package/@extra-set/length.min
+[:ledger:]: https://unpkg.com/@extra-set/length/

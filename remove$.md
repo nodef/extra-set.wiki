@@ -1,4 +1,4 @@
-Deletes a value. 
+Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 
@@ -28,3 +28,12 @@ set.remove$(x, 8);
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
+[remove]: https://github.com/nodef/extra-set/wiki/remove
+[remove$]: https://github.com/nodef/extra-set/wiki/remove$
+[get]: https://github.com/nodef/extra-set/wiki/get
+[set]: https://github.com/nodef/extra-set/wiki/set
+[:running:]: https://npm.runkit.com/@extra-set/remove-update
+[:vhs:]: https://asciinema.org/a/339272
+[:package:]: https://www.npmjs.com/package/@extra-set/remove-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/remove-update.min
+[:ledger:]: https://unpkg.com/@extra-set/remove-update/

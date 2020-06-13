@@ -1,4 +1,4 @@
-Gives values present in both sets. 
+Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -41,3 +41,4 @@ set.intersection(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-set/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-set/intersection.min
 [:ledger:]: https://unpkg.com/@extra-set/intersection/
+[:running:]: https://npm.runkit.com/@extra-set/intersection

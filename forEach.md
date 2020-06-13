@@ -1,4 +1,4 @@
-Calls a function for each value. 
+Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 set.forEach(x, fn, [ths]);
@@ -24,3 +24,8 @@ set.forEach(x, v => console.log(v));
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
 - [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
+[:running:]: https://npm.runkit.com/@extra-set/for-each
+[:vhs:]: https://asciinema.org/a/339249
+[:package:]: https://www.npmjs.com/package/@extra-set/for-each
+[:moon:]: https://www.npmjs.com/package/@extra-set/for-each.min
+[:ledger:]: https://unpkg.com/@extra-set/for-each/

@@ -1,4 +1,4 @@
-Counts values which satisfy a test. 
+Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [count], [countAs].
 
 ```javascript
@@ -25,3 +25,10 @@ set.count(x, v => v % 2 === 0);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
+[count]: https://github.com/nodef/extra-set/wiki/count
+[countAs]: https://github.com/nodef/extra-set/wiki/countAs
+[:running:]: https://npm.runkit.com/@extra-set/count
+[:vhs:]: https://asciinema.org/a/339233
+[:package:]: https://www.npmjs.com/package/@extra-set/count
+[:moon:]: https://www.npmjs.com/package/@extra-set/count.min
+[:ledger:]: https://unpkg.com/@extra-set/count/

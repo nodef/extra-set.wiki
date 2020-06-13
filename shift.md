@@ -1,4 +1,4 @@
-Removes first value. 
+Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [shift], [shift$].
 
 ```javascript
@@ -22,3 +22,10 @@ set.shift(x);
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+[shift]: https://github.com/nodef/extra-set/wiki/shift
+[shift$]: https://github.com/nodef/extra-set/wiki/shift$
+[:running:]: https://npm.runkit.com/@extra-set/shift
+[:vhs:]: https://asciinema.org/a/339277
+[:package:]: https://www.npmjs.com/package/@extra-set/shift
+[:moon:]: https://www.npmjs.com/package/@extra-set/shift.min
+[:ledger:]: https://unpkg.com/@extra-set/shift/

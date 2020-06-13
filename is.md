@@ -1,4 +1,4 @@
-Checks if value is set. 
+Checks if value is set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 set.is(v);
@@ -22,3 +22,8 @@ set.is(1);
 
 - [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
+[:running:]: https://npm.runkit.com/@extra-set/is
+[:vhs:]: https://asciinema.org/a/339253
+[:package:]: https://www.npmjs.com/package/@extra-set/is
+[:moon:]: https://www.npmjs.com/package/@extra-set/is.min
+[:ledger:]: https://unpkg.com/@extra-set/is/

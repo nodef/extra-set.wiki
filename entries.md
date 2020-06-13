@@ -1,4 +1,4 @@
-Lists all value-value pairs. 
+Lists all value-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
@@ -17,3 +17,11 @@ var x = new Set([1, 2, 3]);
 ### references
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+[keys]: https://github.com/nodef/extra-set/wiki/keys
+[values]: https://github.com/nodef/extra-set/wiki/values
+[entries]: https://github.com/nodef/extra-set/wiki/entries
+[:running:]: https://npm.runkit.com/@extra-set/entries
+[:vhs:]: https://asciinema.org/a/339239
+[:package:]: https://www.npmjs.com/package/@extra-set/entries
+[:moon:]: https://www.npmjs.com/package/@extra-set/entries.min
+[:ledger:]: https://unpkg.com/@extra-set/entries/
