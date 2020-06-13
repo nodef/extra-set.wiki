@@ -9,13 +9,13 @@ set.reduce(x, fn, [acc]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.reduce(x, (acc, v) => acc+v);
+var x = new Set([1, 2, 3, 4]);
+set.reduce(x, (acc, v) => acc+v);
 // 10
 
-map.reduce(x, (acc, v) => acc+v, 100);
+set.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 
