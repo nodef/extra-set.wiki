@@ -30,15 +30,3 @@ map.partitionAs(x, v => v % 3);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-map/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-map/partition-as/
-[partition]: https://github.com/nodef/extra-map/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/339036
-
-[:package:]: https://www.npmjs.com/package/@extra-set/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-set/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-set/partition-as/

@@ -26,16 +26,3 @@ map.range(x, null, v => Math.abs(v));
 ### references
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/range
-[:moon:]: https://www.npmjs.com/package/@extra-map/range.min
-[:ledger:]: https://unpkg.com/@extra-map/range/
-[min]: https://github.com/nodef/extra-map/wiki/min
-[max]: https://github.com/nodef/extra-map/wiki/max
-[range]: https://github.com/nodef/extra-map/wiki/range
-[:vhs:]: https://asciinema.org/a/339037
-
-[:package:]: https://www.npmjs.com/package/@extra-set/range
-[:moon:]: https://www.npmjs.com/package/@extra-set/range.min
-[:ledger:]: https://unpkg.com/@extra-set/range/

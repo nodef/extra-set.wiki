@@ -27,15 +27,3 @@ map.partition(x, v => v % 2 == 1);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/partition
-[:moon:]: https://www.npmjs.com/package/@extra-map/partition.min
-[:ledger:]: https://unpkg.com/@extra-map/partition/
-[partition]: https://github.com/nodef/extra-map/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/339035
-
-[:package:]: https://www.npmjs.com/package/@extra-set/partition
-[:moon:]: https://www.npmjs.com/package/@extra-set/partition.min
-[:ledger:]: https://unpkg.com/@extra-set/partition/

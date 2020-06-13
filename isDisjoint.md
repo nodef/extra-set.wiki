@@ -24,18 +24,3 @@ map.isDisjoint(x, y);
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-disjoint.min
-[:ledger:]: https://unpkg.com/@extra-map/is-disjoint/
-[union]: https://github.com/nodef/extra-map/wiki/union
-[intersection]: https://github.com/nodef/extra-map/wiki/intersection
-[difference]: https://github.com/nodef/extra-map/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/339020
-
-[:package:]: https://www.npmjs.com/package/@extra-set/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-disjoint.min
-[:ledger:]: https://unpkg.com/@extra-set/is-disjoint/

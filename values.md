@@ -17,11 +17,3 @@ var x = new Set([1, 2, 3]);
 ### references
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
-[value]: https://github.com/nodef/extra-set/wiki/value
-[values]: https://github.com/nodef/extra-set/wiki/values
-[isValue]: https://github.com/nodef/extra-set/wiki/isValue
-
-[:vhs:]: https://asciinema.org/a/339196
-[:package:]: https://www.npmjs.com/package/@extra-set/values
-[:moon:]: https://www.npmjs.com/package/@extra-set/values.min
-[:ledger:]: https://unpkg.com/@extra-set/values/

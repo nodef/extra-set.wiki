@@ -26,16 +26,3 @@ map.min(x, null, v => Math.abs(v));
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/min
-[:moon:]: https://www.npmjs.com/package/@extra-map/min.min
-[:ledger:]: https://unpkg.com/@extra-map/min/
-[min]: https://github.com/nodef/extra-map/wiki/min
-[max]: https://github.com/nodef/extra-map/wiki/max
-[range]: https://github.com/nodef/extra-map/wiki/range
-[:vhs:]: https://asciinema.org/a/339034
-
-[:package:]: https://www.npmjs.com/package/@extra-set/min
-[:moon:]: https://www.npmjs.com/package/@extra-set/min.min
-[:ledger:]: https://unpkg.com/@extra-set/min/

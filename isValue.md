@@ -25,16 +25,3 @@ map.isValue(x, 3, null, v => Math.abs(v));
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-map/is-value.min
-[:ledger:]: https://unpkg.com/@extra-map/is-value/
-[value]: https://github.com/nodef/extra-map/wiki/value
-[values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
-[:vhs:]: https://asciinema.org/a/339027
-
-[:package:]: https://www.npmjs.com/package/@extra-set/is-value
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-value.min
-[:ledger:]: https://unpkg.com/@extra-set/is-value/
