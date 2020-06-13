@@ -8,14 +8,14 @@ set.entry(x, [r]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.entry(x);
-// [ 'c', 3 ]
+var x = new Set([1, 2, 3]);
+set.entry(x);
+// [ 3, 3 ]
 
-map.entry(x, 0.5);
-// [ 'b', 2 ]
+set.entry(x, 0.5);
+// [ 2, 2 ]
 ```
 
 ### references

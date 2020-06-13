@@ -7,11 +7,11 @@ set.entries(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-[...map.entries(x)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+var x = new Set([1, 2, 3]);
+[...set.entries(x)];
+// [ [ 1, 1 ], [ 2, 2 ], [ 3, 3 ] ]
 ```
 
 ### references

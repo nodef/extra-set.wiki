@@ -9,13 +9,13 @@ set.every(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.every(x, v => v > 0);
+var x = new Set([1, 2, -3, -4]);
+set.every(x, v => v > 0);
 // false
 
-map.every(x, v => v > -10);
+set.every(x, v => v > -10);
 // true
 ```
 

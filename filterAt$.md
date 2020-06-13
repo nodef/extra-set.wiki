@@ -10,18 +10,18 @@ set.filterAt$(x, vs);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.filterAt$(x, ['a', 'c', 'e']);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+var x = new Set([1, 2, 3, 4, 5]);
+set.filterAt$(x, [1, 3, 5]);
+// Set(3) { 1, 3, 5 }
 
 x;
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+// Set(3) { 1, 3, 5 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.filterAt$(x, ['b', 'd']);
-// Map(2) { 'b' => 2, 'd' => 4 }
+var x = new Set([1, 2, 3, 4, 5]);
+set.filterAt$(x, [4, 6]);
+// Set(1) { 4 }
 ```
 
 ### references

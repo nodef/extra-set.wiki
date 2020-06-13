@@ -10,13 +10,13 @@ set.find(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.find(x, v => v % 2 === 0);
+var x = new Set([1, 2, 3, 4]);
+set.find(x, v => v % 2 === 0);
 // 2                             ^
 
-map.find(x, v => v % 8 === 0);
+set.find(x, v => v % 8 === 0);
 // undefined
 ```
 
