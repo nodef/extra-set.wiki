@@ -1,4 +1,4 @@
-Gives values of set not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values of set not present in another. 
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -35,7 +35,7 @@ map.difference$(x, y);
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-map/difference
+
 [:package:]: https://www.npmjs.com/package/@extra-map/difference
 [:moon:]: https://www.npmjs.com/package/@extra-map/difference.min
 [:ledger:]: https://unpkg.com/@extra-map/difference/
@@ -44,13 +44,13 @@ map.difference$(x, y);
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-map/difference-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/difference-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/difference-update.min
 [:ledger:]: https://unpkg.com/@extra-map/difference-update/
 [difference$]: https://github.com/nodef/extra-map/wiki/difference$
 [:vhs:]: https://asciinema.org/a/338994
-[:running:]: https://npm.runkit.com/@extra-set/difference-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/difference-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/difference-update.min
 [:ledger:]: https://unpkg.com/@extra-set/difference-update/

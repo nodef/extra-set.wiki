@@ -1,4 +1,4 @@
-Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all values. 
 > Similar: [value], [values], [isValue].
 
 ```javascript
@@ -20,7 +20,7 @@ var x = new Set([1, 2, 3]);
 [value]: https://github.com/nodef/extra-set/wiki/value
 [values]: https://github.com/nodef/extra-set/wiki/values
 [isValue]: https://github.com/nodef/extra-set/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-set/values
+
 [:vhs:]: https://asciinema.org/a/339196
 [:package:]: https://www.npmjs.com/package/@extra-set/values
 [:moon:]: https://www.npmjs.com/package/@extra-set/values.min

@@ -1,4 +1,4 @@
-Gets size of set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of set. 
 > Similar: [size], [isEmpty].
 
 ```javascript
@@ -19,14 +19,14 @@ map.length(x);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:running:]: https://npm.runkit.com/@extra-map/length
+
 [:package:]: https://www.npmjs.com/package/@extra-map/length
 [:moon:]: https://www.npmjs.com/package/@extra-map/length.min
 [:ledger:]: https://unpkg.com/@extra-map/length/
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339030
-[:running:]: https://npm.runkit.com/@extra-set/length
+
 [:package:]: https://www.npmjs.com/package/@extra-set/length
 [:moon:]: https://www.npmjs.com/package/@extra-set/length.min
 [:ledger:]: https://unpkg.com/@extra-set/length/

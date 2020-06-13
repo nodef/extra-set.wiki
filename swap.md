@@ -1,4 +1,4 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Exchanges two values. 
 > Alternatives: [swap], [swap$].
 
 ```javascript
@@ -25,7 +25,7 @@ map.swap(x, 'a', 'd');
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[:running:]: https://npm.runkit.com/@extra-map/swap
+
 [:package:]: https://www.npmjs.com/package/@extra-map/swap
 [:moon:]: https://www.npmjs.com/package/@extra-map/swap.min
 [:ledger:]: https://unpkg.com/@extra-map/swap/

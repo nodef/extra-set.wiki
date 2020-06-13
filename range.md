@@ -1,4 +1,4 @@
-Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest and largest entries. 
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -27,7 +27,7 @@ map.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[:running:]: https://npm.runkit.com/@extra-map/range
+
 [:package:]: https://www.npmjs.com/package/@extra-map/range
 [:moon:]: https://www.npmjs.com/package/@extra-map/range.min
 [:ledger:]: https://unpkg.com/@extra-map/range/
@@ -35,7 +35,7 @@ map.range(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-map/wiki/max
 [range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339037
-[:running:]: https://npm.runkit.com/@extra-set/range
+
 [:package:]: https://www.npmjs.com/package/@extra-set/range
 [:moon:]: https://www.npmjs.com/package/@extra-set/range.min
 [:ledger:]: https://unpkg.com/@extra-set/range/

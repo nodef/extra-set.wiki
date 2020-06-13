@@ -1,4 +1,4 @@
-Flattens nested set to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested set to given depth. 
 > Alternatives: [flat], [flatMap].
 
 ```javascript
@@ -54,14 +54,14 @@ map.flat(x, 2);
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[:running:]: https://npm.runkit.com/@extra-map/flat
+
 [:package:]: https://www.npmjs.com/package/@extra-map/flat
 [:moon:]: https://www.npmjs.com/package/@extra-map/flat.min
 [:ledger:]: https://unpkg.com/@extra-map/flat/
 [flat]: https://github.com/nodef/extra-map/wiki/flat
 [flatMap]: https://github.com/nodef/extra-map/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/339009
-[:running:]: https://npm.runkit.com/@extra-set/flat
+
 [:package:]: https://www.npmjs.com/package/@extra-set/flat
 [:moon:]: https://www.npmjs.com/package/@extra-set/flat.min
 [:ledger:]: https://unpkg.com/@extra-set/flat/

@@ -1,4 +1,4 @@
-Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in any set. 
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -33,7 +33,7 @@ set.union(x, y);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[:running:]: https://npm.runkit.com/@extra-map/union
+
 [:package:]: https://www.npmjs.com/package/@extra-map/union
 [:moon:]: https://www.npmjs.com/package/@extra-map/union.min
 [:ledger:]: https://unpkg.com/@extra-map/union/
@@ -44,7 +44,7 @@ set.union(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/339066
-[:running:]: https://npm.runkit.com/@extra-set/union
+
 [:package:]: https://www.npmjs.com/package/@extra-set/union
 [:moon:]: https://www.npmjs.com/package/@extra-set/union.min
 [:ledger:]: https://unpkg.com/@extra-set/union/

@@ -1,4 +1,4 @@
-Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts values which satisfy a test. 
 > Alternatives: [count], [countAs].
 
 ```javascript
@@ -26,14 +26,14 @@ map.count(x, v => v % 2 === 0);
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[:running:]: https://npm.runkit.com/@extra-map/count
+
 [:package:]: https://www.npmjs.com/package/@extra-map/count
 [:moon:]: https://www.npmjs.com/package/@extra-map/count.min
 [:ledger:]: https://unpkg.com/@extra-map/count/
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
 [:vhs:]: https://asciinema.org/a/338992
-[:running:]: https://npm.runkit.com/@extra-set/count
+
 [:package:]: https://www.npmjs.com/package/@extra-set/count
 [:moon:]: https://www.npmjs.com/package/@extra-set/count.min
 [:ledger:]: https://unpkg.com/@extra-set/count/

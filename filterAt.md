@@ -1,4 +1,4 @@
-Gets set with given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set with given values. 
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -36,7 +36,7 @@ map.filterAt(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/filter-at
+
 [:package:]: https://www.npmjs.com/package/@extra-map/filter-at
 [:moon:]: https://www.npmjs.com/package/@extra-map/filter-at.min
 [:ledger:]: https://unpkg.com/@extra-map/filter-at/
@@ -48,7 +48,7 @@ map.filterAt(x, ['b', 'd']);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339005
-[:running:]: https://npm.runkit.com/@extra-set/filter-at
+
 [:package:]: https://www.npmjs.com/package/@extra-set/filter-at
 [:moon:]: https://www.npmjs.com/package/@extra-set/filter-at.min
 [:ledger:]: https://unpkg.com/@extra-set/filter-at/

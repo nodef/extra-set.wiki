@@ -1,4 +1,4 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Updates values based on map function. 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -25,7 +25,7 @@ map.map(x, v => v * 2);
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-map/map
+
 [:package:]: https://www.npmjs.com/package/@extra-map/map
 [:moon:]: https://www.npmjs.com/package/@extra-map/map.min
 [:ledger:]: https://unpkg.com/@extra-map/map/
@@ -37,7 +37,7 @@ map.map(x, v => v * 2);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339032
-[:running:]: https://npm.runkit.com/@extra-set/map
+
 [:package:]: https://www.npmjs.com/package/@extra-set/map
 [:moon:]: https://www.npmjs.com/package/@extra-set/map.min
 [:ledger:]: https://unpkg.com/@extra-set/map/

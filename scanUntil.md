@@ -1,4 +1,4 @@
-Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first value passing a test. 
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
@@ -25,18 +25,18 @@ map.scanUntil(x, v => v % 8 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-map/search-until
+
 [:package:]: https://www.npmjs.com/package/@extra-map/search-until
 [:moon:]: https://www.npmjs.com/package/@extra-map/search-until.min
 [:ledger:]: https://unpkg.com/@extra-map/search-until/
 [scanWhile]: https://github.com/nodef/extra-map/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-map/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-map/scan-until
+
 [:package:]: https://www.npmjs.com/package/@extra-map/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-until/
 [:vhs:]: https://asciinema.org/a/339045
-[:running:]: https://npm.runkit.com/@extra-set/scan-until
+
 [:package:]: https://www.npmjs.com/package/@extra-set/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-set/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-set/scan-until/

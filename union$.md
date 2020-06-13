@@ -1,4 +1,4 @@
-Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in any set. 
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -42,7 +42,7 @@ x;
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/union-update
+
 [:vhs:]: https://asciinema.org/a/339195
 [:package:]: https://www.npmjs.com/package/@extra-set/union-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/union-update.min

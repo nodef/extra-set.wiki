@@ -1,4 +1,4 @@
-Adds value to set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Adds value to set. 
 > Alternatives: [set], [set$].<br>
 > Similar: [get], [set], [remove].
 
@@ -23,17 +23,3 @@ map.set(x, 'd', 80);
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
-
-[:running:]: https://npm.runkit.com/@extra-map/set
-[:package:]: https://www.npmjs.com/package/@extra-map/set
-[:moon:]: https://www.npmjs.com/package/@extra-map/set.min
-[:ledger:]: https://unpkg.com/@extra-map/set/
-[set]: https://github.com/nodef/extra-map/wiki/set
-[set$]: https://github.com/nodef/extra-map/wiki/set$
-[get]: https://github.com/nodef/extra-map/wiki/get
-[remove]: https://github.com/nodef/extra-map/wiki/remove
-[:vhs:]: https://asciinema.org/a/339052
-[:running:]: https://npm.runkit.com/@extra-set/add
-[:package:]: https://www.npmjs.com/package/@extra-set/add
-[:moon:]: https://www.npmjs.com/package/@extra-set/add.min
-[:ledger:]: https://unpkg.com/@extra-set/add/

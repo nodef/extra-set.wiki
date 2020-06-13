@@ -1,4 +1,4 @@
-Finds values passing the test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds values passing the test. 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
@@ -26,7 +26,7 @@ map.find(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-map/find
+
 [:package:]: https://www.npmjs.com/package/@extra-map/find
 [:moon:]: https://www.npmjs.com/package/@extra-map/find.min
 [:ledger:]: https://unpkg.com/@extra-map/find/
@@ -35,7 +35,7 @@ map.find(x, v => v % 8 === 0);
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/339007
-[:running:]: https://npm.runkit.com/@extra-set/find
+
 [:package:]: https://www.npmjs.com/package/@extra-set/find
 [:moon:]: https://www.npmjs.com/package/@extra-set/find.min
 [:ledger:]: https://unpkg.com/@extra-set/find/

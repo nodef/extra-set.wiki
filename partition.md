@@ -1,4 +1,4 @@
-Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by test result. 
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
@@ -28,14 +28,14 @@ map.partition(x, v => v % 2 == 1);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-map/partition
+
 [:package:]: https://www.npmjs.com/package/@extra-map/partition
 [:moon:]: https://www.npmjs.com/package/@extra-map/partition.min
 [:ledger:]: https://unpkg.com/@extra-map/partition/
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/339035
-[:running:]: https://npm.runkit.com/@extra-set/partition
+
 [:package:]: https://www.npmjs.com/package/@extra-set/partition
 [:moon:]: https://www.npmjs.com/package/@extra-set/partition.min
 [:ledger:]: https://unpkg.com/@extra-set/partition/

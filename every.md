@@ -1,4 +1,4 @@
-Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if all values satisfy a test. 
 > Similar: [some], [every].
 
 ```javascript
@@ -26,14 +26,14 @@ map.every(x, v => v > -10);
 - [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
 - [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[:running:]: https://npm.runkit.com/@extra-map/every
+
 [:package:]: https://www.npmjs.com/package/@extra-map/every
 [:moon:]: https://www.npmjs.com/package/@extra-map/every.min
 [:ledger:]: https://unpkg.com/@extra-map/every/
 [some]: https://github.com/nodef/extra-map/wiki/some
 [every]: https://github.com/nodef/extra-map/wiki/every
 [:vhs:]: https://asciinema.org/a/339000
-[:running:]: https://npm.runkit.com/@extra-set/every
+
 [:package:]: https://www.npmjs.com/package/@extra-set/every
 [:moon:]: https://www.npmjs.com/package/@extra-set/every.min
 [:ledger:]: https://unpkg.com/@extra-set/every/

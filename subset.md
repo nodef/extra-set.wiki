@@ -1,4 +1,4 @@
-Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary submap. 
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
@@ -36,14 +36,14 @@ map.submap(x, 2, 0.3);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[:running:]: https://npm.runkit.com/@extra-map/subobject
+
 [:package:]: https://www.npmjs.com/package/@extra-map/subobject
 [:moon:]: https://www.npmjs.com/package/@extra-map/subobject.min
 [:ledger:]: https://unpkg.com/@extra-map/subobject/
 [subobject]: https://github.com/nodef/extra-map/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
-[:running:]: https://npm.runkit.com/@extra-map/submap
+
 [:package:]: https://www.npmjs.com/package/@extra-map/submap
 [:moon:]: https://www.npmjs.com/package/@extra-map/submap.min
 [:ledger:]: https://unpkg.com/@extra-map/submap/

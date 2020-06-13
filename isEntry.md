@@ -1,4 +1,4 @@
-Checks if map has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if map has an entry. 
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
@@ -28,7 +28,7 @@ map.isEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/is-entry
+
 [:package:]: https://www.npmjs.com/package/@extra-map/is-entry
 [:moon:]: https://www.npmjs.com/package/@extra-map/is-entry.min
 [:ledger:]: https://unpkg.com/@extra-map/is-entry/

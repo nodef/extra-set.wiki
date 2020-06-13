@@ -1,4 +1,4 @@
-Gives values not present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values not present in both sets. 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -38,7 +38,7 @@ map.symmetricDifference(x, y);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[:running:]: https://npm.runkit.com/@extra-map/symmetric-difference
+
 [:package:]: https://www.npmjs.com/package/@extra-map/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-map/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-map/symmetric-difference/
@@ -48,7 +48,7 @@ map.symmetricDifference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/339061
-[:running:]: https://npm.runkit.com/@extra-set/symmetric-difference
+
 [:package:]: https://www.npmjs.com/package/@extra-set/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-set/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-set/symmetric-difference/

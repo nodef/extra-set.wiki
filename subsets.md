@@ -1,4 +1,4 @@
-Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets. 
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
@@ -44,19 +44,19 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[:running:]: https://npm.runkit.com/@extra-map/subobjects
+
 [:package:]: https://www.npmjs.com/package/@extra-map/subobjects
 [:moon:]: https://www.npmjs.com/package/@extra-map/subobjects.min
 [:ledger:]: https://unpkg.com/@extra-map/subobjects/
 [subobject]: https://github.com/nodef/extra-map/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
-[:running:]: https://npm.runkit.com/@extra-map/submaps
+
 [:package:]: https://www.npmjs.com/package/@extra-map/submaps
 [:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
 [:ledger:]: https://unpkg.com/@extra-map/submaps/
 [:vhs:]: https://asciinema.org/a/339058
-[:running:]: https://npm.runkit.com/@extra-set/subsets
+
 [:package:]: https://www.npmjs.com/package/@extra-set/subsets
 [:moon:]: https://www.npmjs.com/package/@extra-set/subsets.min
 [:ledger:]: https://unpkg.com/@extra-set/subsets/

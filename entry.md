@@ -1,4 +1,4 @@
-Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary entry. 
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
@@ -22,7 +22,7 @@ map.entry(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-map/entry
+
 [:package:]: https://www.npmjs.com/package/@extra-map/entry
 [:moon:]: https://www.npmjs.com/package/@extra-map/entry.min
 [:ledger:]: https://unpkg.com/@extra-map/entry/
@@ -30,7 +30,7 @@ map.entry(x, 0.5);
 [entries]: https://github.com/nodef/extra-map/wiki/entries
 [isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
 [:vhs:]: https://asciinema.org/a/338999
-[:running:]: https://npm.runkit.com/@extra-set/entry
+
 [:package:]: https://www.npmjs.com/package/@extra-set/entry
 [:moon:]: https://www.npmjs.com/package/@extra-set/entry.min
 [:ledger:]: https://unpkg.com/@extra-set/entry/

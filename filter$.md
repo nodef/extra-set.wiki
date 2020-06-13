@@ -1,4 +1,4 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values which pass a test. 
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -25,7 +25,7 @@ map.filter$(x, v => v % 2 === 0);
 // Map(2) { 'b' => 2, 'd' => 4 }
 ```
 
-[:running:]: https://npm.runkit.com/@extra-map/filter-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/filter-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/filter-update.min
 [:ledger:]: https://unpkg.com/@extra-map/filter-update/
@@ -37,7 +37,7 @@ map.filter$(x, v => v % 2 === 0);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339001
-[:running:]: https://npm.runkit.com/@extra-set/filter-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/filter-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/filter-update.min
 [:ledger:]: https://unpkg.com/@extra-set/filter-update/

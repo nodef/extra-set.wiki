@@ -1,4 +1,4 @@
-Lists cartesian product of sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of sets. 
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
@@ -42,15 +42,3 @@ var y = new Map([['d', 10], ['e', 20]]);
 - [fast-cartesian-product: @fisker](https://www.npmjs.com/package/fast-cartesian-product)
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
-
-[:running:]: https://npm.runkit.com/@extra-map/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-map/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-map/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-map/cartesian-product/
-[cartesianProduct]: https://github.com/nodef/extra-map/wiki/cartesianProduct
-[zip]: https://github.com/nodef/extra-map/wiki/zip
-[:vhs:]: https://asciinema.org/a/338987
-[:running:]: https://npm.runkit.com/@extra-set/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-set/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-set/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-set/cartesian-product/

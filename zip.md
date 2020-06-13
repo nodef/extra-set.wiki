@@ -1,4 +1,4 @@
-Combines values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines values from sets. 
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
@@ -43,7 +43,7 @@ set.zip([x, y], null, array.head, 0);
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 [cartesianProduct]: https://github.com/nodef/extra-set/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-set/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-set/zip
+
 [:vhs:]: https://asciinema.org/a/339197
 [:package:]: https://www.npmjs.com/package/@extra-set/zip
 [:moon:]: https://www.npmjs.com/package/@extra-set/zip.min

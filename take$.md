@@ -1,4 +1,4 @@
-Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n values only. 
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
 
@@ -31,7 +31,7 @@ map.take$(x, 3);
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[:running:]: https://npm.runkit.com/@extra-map/take-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/take-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/take-update.min
 [:ledger:]: https://unpkg.com/@extra-map/take-update/
@@ -39,7 +39,7 @@ map.take$(x, 3);
 [take$]: https://github.com/nodef/extra-map/wiki/take$
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [:vhs:]: https://asciinema.org/a/339063
-[:running:]: https://npm.runkit.com/@extra-set/take-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/take-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/take-update.min
 [:ledger:]: https://unpkg.com/@extra-set/take-update/

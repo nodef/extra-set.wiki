@@ -1,4 +1,4 @@
-Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest entry. 
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -27,7 +27,7 @@ map.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[:running:]: https://npm.runkit.com/@extra-map/max
+
 [:package:]: https://www.npmjs.com/package/@extra-map/max
 [:moon:]: https://www.npmjs.com/package/@extra-map/max.min
 [:ledger:]: https://unpkg.com/@extra-map/max/
@@ -35,7 +35,7 @@ map.max(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-map/wiki/max
 [range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339033
-[:running:]: https://npm.runkit.com/@extra-set/max
+
 [:package:]: https://www.npmjs.com/package/@extra-set/max
 [:moon:]: https://www.npmjs.com/package/@extra-set/max.min
 [:ledger:]: https://unpkg.com/@extra-set/max/

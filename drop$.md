@@ -1,4 +1,4 @@
-Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n values. 
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
@@ -30,7 +30,7 @@ map.drop$(x, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[:running:]: https://npm.runkit.com/@extra-map/drop-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/drop-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/drop-update.min
 [:ledger:]: https://unpkg.com/@extra-map/drop-update/
@@ -38,7 +38,7 @@ map.drop$(x, 3);
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take
 [:vhs:]: https://asciinema.org/a/338996
-[:running:]: https://npm.runkit.com/@extra-set/drop-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/drop-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/drop-update.min
 [:ledger:]: https://unpkg.com/@extra-set/drop-update/

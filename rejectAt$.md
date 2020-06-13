@@ -1,4 +1,4 @@
-Gets set without given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set without given values. 
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -41,7 +41,7 @@ map.rejectAt$(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/reject-at-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/reject-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/reject-at-update.min
 [:ledger:]: https://unpkg.com/@extra-map/reject-at-update/
@@ -53,7 +53,7 @@ map.rejectAt$(x, ['b', 'd']);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [:vhs:]: https://asciinema.org/a/339041
-[:running:]: https://npm.runkit.com/@extra-set/reject-at-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/reject-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/reject-at-update.min
 [:ledger:]: https://unpkg.com/@extra-set/reject-at-update/

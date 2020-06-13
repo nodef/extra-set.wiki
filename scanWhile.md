@@ -1,4 +1,4 @@
-Finds first value not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first value not passing a test. 
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
@@ -25,18 +25,18 @@ map.scanWhile(x, v => v % 8 !== 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-map/search-while
+
 [:package:]: https://www.npmjs.com/package/@extra-map/search-while
 [:moon:]: https://www.npmjs.com/package/@extra-map/search-while.min
 [:ledger:]: https://unpkg.com/@extra-map/search-while/
 [scanWhile]: https://github.com/nodef/extra-map/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-map/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-map/scan-while
+
 [:package:]: https://www.npmjs.com/package/@extra-map/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-while/
 [:vhs:]: https://asciinema.org/a/339046
-[:running:]: https://npm.runkit.com/@extra-set/scan-while
+
 [:package:]: https://www.npmjs.com/package/@extra-set/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-set/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-set/scan-while/

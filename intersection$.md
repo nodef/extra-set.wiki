@@ -1,4 +1,4 @@
-Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in both sets. 
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -34,7 +34,7 @@ map.intersection$(x, y, (a, b) => b);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:running:]: https://npm.runkit.com/@extra-map/intersection
+
 [:package:]: https://www.npmjs.com/package/@extra-map/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-map/intersection.min
 [:ledger:]: https://unpkg.com/@extra-map/intersection/
@@ -43,13 +43,13 @@ map.intersection$(x, y, (a, b) => b);
 [difference]: https://github.com/nodef/extra-map/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-map/intersection-update
+
 [:package:]: https://www.npmjs.com/package/@extra-map/intersection-update
 [:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min
 [:ledger:]: https://unpkg.com/@extra-map/intersection-update/
 [intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
 [:vhs:]: https://asciinema.org/a/339016
-[:running:]: https://npm.runkit.com/@extra-set/intersection-update
+
 [:package:]: https://www.npmjs.com/package/@extra-set/intersection-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/intersection-update.min
 [:ledger:]: https://unpkg.com/@extra-set/intersection-update/
