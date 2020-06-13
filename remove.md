@@ -29,7 +29,7 @@ set.remove(x, 8);
 [get]: https://github.com/nodef/extra-set/wiki/get
 [set]: https://github.com/nodef/extra-set/wiki/set
 [:running:]: https://npm.runkit.com/@extra-set/remove
-[:vhs:]: https://asciinema.org/a/339273
 [:package:]: https://www.npmjs.com/package/@extra-set/remove
 [:moon:]: https://www.npmjs.com/package/@extra-set/remove.min
 [:ledger:]: https://unpkg.com/@extra-set/remove/
+[:vhs:]: https://asciinema.org/a/339351

@@ -31,7 +31,7 @@ set.findAll(x, v => v % 8 === 0);
 [search]: https://github.com/nodef/extra-set/wiki/search
 [searchValue]: https://github.com/nodef/extra-set/wiki/searchValue
 [:running:]: https://npm.runkit.com/@extra-set/find-all
-[:vhs:]: https://asciinema.org/a/339290
 [:package:]: https://www.npmjs.com/package/@extra-set/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-set/find-all.min
 [:ledger:]: https://unpkg.com/@extra-set/find-all/
+[:vhs:]: https://asciinema.org/a/339322

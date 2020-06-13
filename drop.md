@@ -29,7 +29,7 @@ set.drop(x, 3);
 [drop$]: https://github.com/nodef/extra-set/wiki/drop$
 [take]: https://github.com/nodef/extra-set/wiki/take
 [:running:]: https://npm.runkit.com/@extra-set/drop
-[:vhs:]: https://asciinema.org/a/339238
 [:package:]: https://www.npmjs.com/package/@extra-set/drop
 [:moon:]: https://www.npmjs.com/package/@extra-set/drop.min
 [:ledger:]: https://unpkg.com/@extra-set/drop/
+[:vhs:]: https://asciinema.org/a/339312

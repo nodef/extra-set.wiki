@@ -35,7 +35,7 @@ set.flat(x, 2);
 [flat]: https://github.com/nodef/extra-set/wiki/flat
 [flatMap]: https://github.com/nodef/extra-set/wiki/flatMap
 [:running:]: https://npm.runkit.com/@extra-set/flat
-[:vhs:]: https://asciinema.org/a/339247
 [:package:]: https://www.npmjs.com/package/@extra-set/flat
 [:moon:]: https://www.npmjs.com/package/@extra-set/flat.min
 [:ledger:]: https://unpkg.com/@extra-set/flat/
+[:vhs:]: https://asciinema.org/a/339323

@@ -44,7 +44,7 @@ set.rejectAt(x, [4, 6]);
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [:running:]: https://npm.runkit.com/@extra-set/reject-at
-[:vhs:]: https://asciinema.org/a/339271
 [:package:]: https://www.npmjs.com/package/@extra-set/reject-at
 [:moon:]: https://www.npmjs.com/package/@extra-set/reject-at.min
 [:ledger:]: https://unpkg.com/@extra-set/reject-at/
+[:vhs:]: https://asciinema.org/a/339348

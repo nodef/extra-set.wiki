@@ -28,7 +28,7 @@ set.scanUntil(x, v => v % 8 === 0);
 [scanWhile]: https://github.com/nodef/extra-set/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-set/wiki/scanUntil
 [:running:]: https://npm.runkit.com/@extra-set/scan-until
-[:vhs:]: https://asciinema.org/a/339274
 [:package:]: https://www.npmjs.com/package/@extra-set/scan-until
 [:moon:]: https://www.npmjs.com/package/@extra-set/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-set/scan-until/
+[:vhs:]: https://asciinema.org/a/339352

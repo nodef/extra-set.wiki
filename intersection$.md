@@ -37,7 +37,7 @@ x;
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
 [:running:]: https://npm.runkit.com/@extra-set/intersection-update
-[:vhs:]: https://asciinema.org/a/339252
 [:package:]: https://www.npmjs.com/package/@extra-set/intersection-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/intersection-update.min
 [:ledger:]: https://unpkg.com/@extra-set/intersection-update/
+[:vhs:]: https://asciinema.org/a/339328

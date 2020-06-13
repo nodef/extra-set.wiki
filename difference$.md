@@ -42,7 +42,7 @@ set.difference$(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
 [:running:]: https://npm.runkit.com/@extra-set/difference-update
-[:vhs:]: https://asciinema.org/a/339235
 [:package:]: https://www.npmjs.com/package/@extra-set/difference-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/difference-update.min
 [:ledger:]: https://unpkg.com/@extra-set/difference-update/
+[:vhs:]: https://asciinema.org/a/339308

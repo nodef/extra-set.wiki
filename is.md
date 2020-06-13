@@ -24,7 +24,7 @@ set.is(1);
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
 
 [:running:]: https://npm.runkit.com/@extra-set/is
-[:vhs:]: https://asciinema.org/a/339253
 [:package:]: https://www.npmjs.com/package/@extra-set/is
 [:moon:]: https://www.npmjs.com/package/@extra-set/is.min
 [:ledger:]: https://unpkg.com/@extra-set/is/
+[:vhs:]: https://asciinema.org/a/339330

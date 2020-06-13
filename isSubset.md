@@ -29,7 +29,7 @@ set.isSubset(x, y);
 [subsets]: https://github.com/nodef/extra-set/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-set/wiki/isSubset
 [:running:]: https://npm.runkit.com/@extra-set/is-subset
-[:vhs:]: https://asciinema.org/a/339257
 [:package:]: https://www.npmjs.com/package/@extra-set/is-subset
 [:moon:]: https://www.npmjs.com/package/@extra-set/is-subset.min
 [:ledger:]: https://unpkg.com/@extra-set/is-subset/
+[:vhs:]: https://asciinema.org/a/339334

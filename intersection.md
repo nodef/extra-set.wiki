@@ -26,7 +26,6 @@ set.intersection(x, y);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:vhs:]: https://asciinema.org/a/339017
 [:package:]: https://www.npmjs.com/package/@extra-set/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-set/intersection.min
 [:ledger:]: https://unpkg.com/@extra-set/intersection/
@@ -37,3 +36,4 @@ set.intersection(x, y);
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/339329

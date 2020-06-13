@@ -26,7 +26,7 @@ set.shift(x);
 [shift]: https://github.com/nodef/extra-set/wiki/shift
 [shift$]: https://github.com/nodef/extra-set/wiki/shift$
 [:running:]: https://npm.runkit.com/@extra-set/shift
-[:vhs:]: https://asciinema.org/a/339277
 [:package:]: https://www.npmjs.com/package/@extra-set/shift
 [:moon:]: https://www.npmjs.com/package/@extra-set/shift.min
 [:ledger:]: https://unpkg.com/@extra-set/shift/
+[:vhs:]: https://asciinema.org/a/339355

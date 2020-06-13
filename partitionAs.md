@@ -31,7 +31,7 @@ set.partitionAs(x, v => v % 3);
 [partition]: https://github.com/nodef/extra-set/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-set/wiki/partitionAs
 [:running:]: https://npm.runkit.com/@extra-set/partition-as
-[:vhs:]: https://asciinema.org/a/339265
 [:package:]: https://www.npmjs.com/package/@extra-set/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-set/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-set/partition-as/
+[:vhs:]: https://asciinema.org/a/339342

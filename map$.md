@@ -37,7 +37,7 @@ x;
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/map-update
-[:vhs:]: https://asciinema.org/a/339260
 [:package:]: https://www.npmjs.com/package/@extra-set/map-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/map-update.min
 [:ledger:]: https://unpkg.com/@extra-set/map-update/
+[:vhs:]: https://asciinema.org/a/339337

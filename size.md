@@ -22,7 +22,7 @@ set.size(x);
 [size]: https://github.com/nodef/extra-set/wiki/size
 [isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
 [:running:]: https://npm.runkit.com/@extra-set/size
-[:vhs:]: https://asciinema.org/a/339278
 [:package:]: https://www.npmjs.com/package/@extra-set/size
 [:moon:]: https://www.npmjs.com/package/@extra-set/size.min
 [:ledger:]: https://unpkg.com/@extra-set/size/
+[:vhs:]: https://asciinema.org/a/339356

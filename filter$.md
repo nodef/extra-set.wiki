@@ -50,7 +50,7 @@ set.filter$(x, v => v % 2 === 0);
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/filter-update
-[:vhs:]: https://asciinema.org/a/339242
 [:package:]: https://www.npmjs.com/package/@extra-set/filter-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/filter-update.min
 [:ledger:]: https://unpkg.com/@extra-set/filter-update/
+[:vhs:]: https://asciinema.org/a/339317

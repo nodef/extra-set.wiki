@@ -22,7 +22,7 @@ var x = new Set([1, 2, 3]);
 [values]: https://github.com/nodef/extra-set/wiki/values
 [isValue]: https://github.com/nodef/extra-set/wiki/isValue
 [:running:]: https://npm.runkit.com/@extra-set/values
-[:vhs:]: https://asciinema.org/a/339288
 [:package:]: https://www.npmjs.com/package/@extra-set/values
 [:moon:]: https://www.npmjs.com/package/@extra-set/values.min
 [:ledger:]: https://unpkg.com/@extra-set/values/
+[:vhs:]: https://asciinema.org/a/339367

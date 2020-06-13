@@ -33,7 +33,7 @@ set.map(x, v => v * 2);
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/map
-[:vhs:]: https://asciinema.org/a/339261
 [:package:]: https://www.npmjs.com/package/@extra-set/map
 [:moon:]: https://www.npmjs.com/package/@extra-set/map.min
 [:ledger:]: https://unpkg.com/@extra-set/map/
+[:vhs:]: https://asciinema.org/a/339338

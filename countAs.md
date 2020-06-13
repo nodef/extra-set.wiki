@@ -29,7 +29,7 @@ set.countAs(x, v => v % 2);
 [count]: https://github.com/nodef/extra-set/wiki/count
 [countAs]: https://github.com/nodef/extra-set/wiki/countAs
 [:running:]: https://npm.runkit.com/@extra-set/count-as
-[:vhs:]: https://asciinema.org/a/339234
 [:package:]: https://www.npmjs.com/package/@extra-set/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-set/count-as.min
 [:ledger:]: https://unpkg.com/@extra-set/count-as/
+[:vhs:]: https://asciinema.org/a/339307

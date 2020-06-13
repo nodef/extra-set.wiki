@@ -49,7 +49,7 @@ set.filterAt$(x, [4, 6]);
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/filter-at-update
-[:vhs:]: https://asciinema.org/a/339244
 [:package:]: https://www.npmjs.com/package/@extra-set/filter-at-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/filter-at-update.min
 [:ledger:]: https://unpkg.com/@extra-set/filter-at-update/
+[:vhs:]: https://asciinema.org/a/339319

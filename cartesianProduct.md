@@ -36,7 +36,7 @@ var y = new Set([10, 20]);
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
 [:running:]: https://npm.runkit.com/@extra-set/cartesian-product
-[:vhs:]: https://asciinema.org/a/339228
 [:package:]: https://www.npmjs.com/package/@extra-set/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-set/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-set/cartesian-product/
+[:vhs:]: https://asciinema.org/a/339301

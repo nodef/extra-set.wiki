@@ -35,7 +35,7 @@ set.take$(x, 3);
 [take$]: https://github.com/nodef/extra-set/wiki/take$
 [drop]: https://github.com/nodef/extra-set/wiki/drop
 [:running:]: https://npm.runkit.com/@extra-set/take-update
-[:vhs:]: https://asciinema.org/a/339283
 [:package:]: https://www.npmjs.com/package/@extra-set/take-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/take-update.min
 [:ledger:]: https://unpkg.com/@extra-set/take-update/
+[:vhs:]: https://asciinema.org/a/339362

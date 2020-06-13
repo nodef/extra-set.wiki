@@ -35,7 +35,7 @@ set.some(x, v => v < 0);
 [some]: https://github.com/nodef/extra-set/wiki/some
 [every]: https://github.com/nodef/extra-set/wiki/every
 [:running:]: https://npm.runkit.com/@extra-set/some
-[:vhs:]: https://asciinema.org/a/339279
 [:package:]: https://www.npmjs.com/package/@extra-set/some
 [:moon:]: https://www.npmjs.com/package/@extra-set/some.min
 [:ledger:]: https://unpkg.com/@extra-set/some/
+[:vhs:]: https://asciinema.org/a/339357

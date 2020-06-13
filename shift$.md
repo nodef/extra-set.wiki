@@ -29,7 +29,7 @@ set.shift$(x);
 [shift]: https://github.com/nodef/extra-set/wiki/shift
 [shift$]: https://github.com/nodef/extra-set/wiki/shift$
 [:running:]: https://npm.runkit.com/@extra-set/shift-update
-[:vhs:]: https://asciinema.org/a/339276
 [:package:]: https://www.npmjs.com/package/@extra-set/shift-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/shift-update.min
 [:ledger:]: https://unpkg.com/@extra-set/shift-update/
+[:vhs:]: https://asciinema.org/a/339354

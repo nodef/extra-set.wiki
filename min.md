@@ -31,7 +31,7 @@ set.min(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-set/wiki/max
 [range]: https://github.com/nodef/extra-set/wiki/range
 [:running:]: https://npm.runkit.com/@extra-set/min
-[:vhs:]: https://asciinema.org/a/339263
 [:package:]: https://www.npmjs.com/package/@extra-set/min
 [:moon:]: https://www.npmjs.com/package/@extra-set/min.min
 [:ledger:]: https://unpkg.com/@extra-set/min/
+[:vhs:]: https://asciinema.org/a/339340

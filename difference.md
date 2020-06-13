@@ -38,7 +38,7 @@ set.difference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
 [:running:]: https://npm.runkit.com/@extra-set/difference
-[:vhs:]: https://asciinema.org/a/339236
 [:package:]: https://www.npmjs.com/package/@extra-set/difference
 [:moon:]: https://www.npmjs.com/package/@extra-set/difference.min
 [:ledger:]: https://unpkg.com/@extra-set/difference/
+[:vhs:]: https://asciinema.org/a/339309

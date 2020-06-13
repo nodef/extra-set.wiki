@@ -34,7 +34,7 @@ set.compare(x, y);
 [compare]: https://github.com/nodef/extra-set/wiki/compare
 [isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
 [:running:]: https://npm.runkit.com/@extra-set/compare
-[:vhs:]: https://asciinema.org/a/339230
 [:package:]: https://www.npmjs.com/package/@extra-set/compare
 [:moon:]: https://www.npmjs.com/package/@extra-set/compare.min
 [:ledger:]: https://unpkg.com/@extra-set/compare/
+[:vhs:]: https://asciinema.org/a/339303

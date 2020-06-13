@@ -44,7 +44,7 @@ set.symmetricDifference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
 [:running:]: https://npm.runkit.com/@extra-set/symmetric-difference
-[:vhs:]: https://asciinema.org/a/339281
 [:package:]: https://www.npmjs.com/package/@extra-set/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-set/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-set/symmetric-difference/
+[:vhs:]: https://asciinema.org/a/339360

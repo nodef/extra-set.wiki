@@ -33,7 +33,7 @@ set.reduce(x, (acc, v) => acc+v, 100);
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/reduce
-[:vhs:]: https://asciinema.org/a/339267
 [:package:]: https://www.npmjs.com/package/@extra-set/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-set/reduce.min
 [:ledger:]: https://unpkg.com/@extra-set/reduce/
+[:vhs:]: https://asciinema.org/a/339344

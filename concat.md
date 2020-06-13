@@ -27,7 +27,7 @@ set.concat(x, y, z);
 [concat]: https://github.com/nodef/extra-set/wiki/concat
 [concat$]: https://github.com/nodef/extra-set/wiki/concat$
 [:running:]: https://npm.runkit.com/@extra-set/concat
-[:vhs:]: https://asciinema.org/a/339232
 [:package:]: https://www.npmjs.com/package/@extra-set/concat
 [:moon:]: https://www.npmjs.com/package/@extra-set/concat.min
 [:ledger:]: https://unpkg.com/@extra-set/concat/
+[:vhs:]: https://asciinema.org/a/339305

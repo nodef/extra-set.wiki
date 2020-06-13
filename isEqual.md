@@ -29,7 +29,7 @@ set.isEqual(x, y);
 [compare]: https://github.com/nodef/extra-set/wiki/compare
 [isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
 [:running:]: https://npm.runkit.com/@extra-set/is-equal
-[:vhs:]: https://asciinema.org/a/339256
 [:package:]: https://www.npmjs.com/package/@extra-set/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-set/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-set/is-equal/
+[:vhs:]: https://asciinema.org/a/339333

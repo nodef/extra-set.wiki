@@ -28,7 +28,7 @@ set.add(x, 80);
 [add$]: https://github.com/nodef/extra-set/wiki/add$
 [remove]: https://github.com/nodef/extra-set/wiki/remove
 [:running:]: https://npm.runkit.com/@extra-set/add
-[:vhs:]: https://asciinema.org/a/339227
 [:package:]: https://www.npmjs.com/package/@extra-set/add
 [:moon:]: https://www.npmjs.com/package/@extra-set/add.min
 [:ledger:]: https://unpkg.com/@extra-set/add/
+[:vhs:]: https://asciinema.org/a/339300

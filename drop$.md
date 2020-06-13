@@ -34,7 +34,7 @@ set.drop$(x, 3);
 [drop$]: https://github.com/nodef/extra-set/wiki/drop$
 [take]: https://github.com/nodef/extra-set/wiki/take
 [:running:]: https://npm.runkit.com/@extra-set/drop-update
-[:vhs:]: https://asciinema.org/a/339237
 [:package:]: https://www.npmjs.com/package/@extra-set/drop-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/drop-update.min
 [:ledger:]: https://unpkg.com/@extra-set/drop-update/
+[:vhs:]: https://asciinema.org/a/339311

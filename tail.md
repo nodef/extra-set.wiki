@@ -26,7 +26,7 @@ set.tail(x);
 [head]: https://github.com/nodef/extra-set/wiki/head
 [tail]: https://github.com/nodef/extra-set/wiki/tail
 [:running:]: https://npm.runkit.com/@extra-set/tail
-[:vhs:]: https://asciinema.org/a/339282
 [:package:]: https://www.npmjs.com/package/@extra-set/tail
 [:moon:]: https://www.npmjs.com/package/@extra-set/tail.min
 [:ledger:]: https://unpkg.com/@extra-set/tail/
+[:vhs:]: https://asciinema.org/a/339361

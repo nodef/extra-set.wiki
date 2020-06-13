@@ -21,7 +21,7 @@ set.from(vs);
 [from]: https://github.com/nodef/extra-set/wiki/from
 [fromLists]: https://github.com/nodef/extra-set/wiki/fromLists
 [:running:]: https://npm.runkit.com/@extra-set/from
-[:vhs:]: https://asciinema.org/a/339250
 [:package:]: https://www.npmjs.com/package/@extra-set/from
 [:moon:]: https://www.npmjs.com/package/@extra-set/from.min
 [:ledger:]: https://unpkg.com/@extra-set/from/
+[:vhs:]: https://asciinema.org/a/339326

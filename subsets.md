@@ -43,7 +43,7 @@ var x = new Set([1, 2, 3]);
 [subsets]: https://github.com/nodef/extra-set/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-set/wiki/isSubset
 [:running:]: https://npm.runkit.com/@extra-set/subsets
-[:vhs:]: https://asciinema.org/a/339280
 [:package:]: https://www.npmjs.com/package/@extra-set/subsets
 [:moon:]: https://www.npmjs.com/package/@extra-set/subsets.min
 [:ledger:]: https://unpkg.com/@extra-set/subsets/
+[:vhs:]: https://asciinema.org/a/339359

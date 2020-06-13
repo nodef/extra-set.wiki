@@ -50,7 +50,7 @@ set.reject$(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
 [:running:]: https://npm.runkit.com/@extra-set/reject-update
-[:vhs:]: https://asciinema.org/a/339268
 [:package:]: https://www.npmjs.com/package/@extra-set/reject-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/reject-update.min
 [:ledger:]: https://unpkg.com/@extra-set/reject-update/
+[:vhs:]: https://asciinema.org/a/339345

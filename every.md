@@ -29,7 +29,7 @@ set.every(x, v => v > -10);
 [some]: https://github.com/nodef/extra-set/wiki/some
 [every]: https://github.com/nodef/extra-set/wiki/every
 [:running:]: https://npm.runkit.com/@extra-set/every
-[:vhs:]: https://asciinema.org/a/339241
 [:package:]: https://www.npmjs.com/package/@extra-set/every
 [:moon:]: https://www.npmjs.com/package/@extra-set/every.min
 [:ledger:]: https://unpkg.com/@extra-set/every/
+[:vhs:]: https://asciinema.org/a/339316

@@ -28,7 +28,7 @@ set.isEmpty(x);
 [size]: https://github.com/nodef/extra-set/wiki/size
 [isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
 [:running:]: https://npm.runkit.com/@extra-set/is-empty
-[:vhs:]: https://asciinema.org/a/339255
 [:package:]: https://www.npmjs.com/package/@extra-set/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-set/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-set/is-empty/
+[:vhs:]: https://asciinema.org/a/339332

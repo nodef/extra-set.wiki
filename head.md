@@ -27,7 +27,7 @@ set.head(x);
 [head]: https://github.com/nodef/extra-set/wiki/head
 [tail]: https://github.com/nodef/extra-set/wiki/tail
 [:running:]: https://npm.runkit.com/@extra-set/head
-[:vhs:]: https://asciinema.org/a/339251
 [:package:]: https://www.npmjs.com/package/@extra-set/head
 [:moon:]: https://www.npmjs.com/package/@extra-set/head.min
 [:ledger:]: https://unpkg.com/@extra-set/head/
+[:vhs:]: https://asciinema.org/a/339327

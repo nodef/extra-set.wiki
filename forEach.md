@@ -26,7 +26,7 @@ set.forEach(x, v => console.log(v));
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
 
 [:running:]: https://npm.runkit.com/@extra-set/for-each
-[:vhs:]: https://asciinema.org/a/339249
 [:package:]: https://www.npmjs.com/package/@extra-set/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-set/for-each.min
 [:ledger:]: https://unpkg.com/@extra-set/for-each/
+[:vhs:]: https://asciinema.org/a/339325

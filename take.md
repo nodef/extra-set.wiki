@@ -30,7 +30,7 @@ set.take(x, 3);
 [take$]: https://github.com/nodef/extra-set/wiki/take$
 [drop]: https://github.com/nodef/extra-set/wiki/drop
 [:running:]: https://npm.runkit.com/@extra-set/take
-[:vhs:]: https://asciinema.org/a/339284
 [:package:]: https://www.npmjs.com/package/@extra-set/take
 [:moon:]: https://www.npmjs.com/package/@extra-set/take.min
 [:ledger:]: https://unpkg.com/@extra-set/take/
+[:vhs:]: https://asciinema.org/a/339363
