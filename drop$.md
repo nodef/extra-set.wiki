@@ -10,18 +10,18 @@ set.drop$(x, [n]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.drop$(x, 2);
-// Map(3) { 'c' => 3, 'd' => 4, 'e' => 5 }
+var x = new Set([1, 2, 3, 4, 5]);
+set.drop$(x, 2);
+// Set(3) { 3, 4, 5 }
 
 x;
-// Map(3) { 'c' => 3, 'd' => 4, 'e' => 5 }
+// Set(3) { 3, 4, 5 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.drop$(x, 3);
-// Map(2) { 'd' => 4, 'e' => 5 }
+var x = new Set([1, 2, 3, 4, 5]);
+set.drop$(x, 3);
+// Set(2) { 4, 5 }
 ```
 
 ### references

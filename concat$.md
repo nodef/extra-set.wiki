@@ -9,20 +9,20 @@ set.concat$(x, ...ys);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2]]);
-var y = new Map([['c', 3], ['d', 4]]);
-map.concat$(x, y);
-// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4 }
+var x = new Set([1, 2]);
+var y = new Set([3, 4]);
+set.concat$(x, y);
+// Set(4) { 1, 2, 3, 4 }
 
 x;
-// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4 }
+// Set(4) { 1, 2, 3, 4 }
 
-var x = new Map([['a', 1], ['b', 2]]);
-var z = new Map([['d', 40], ['e', 50]]);
-map.concat$(x, y, z);
-// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40, 'e' => 50 }
+var x = new Set([1, 2]);
+var z = new Set([40, 50]);
+set.concat$(x, y, z);
+// Set(6) { 1, 2, 3, 4, 40, 50 }
 ```
 
 ### references

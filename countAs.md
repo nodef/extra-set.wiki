@@ -10,15 +10,14 @@ set.countAs(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]]);
-map.countAs(x);
-// Map(3) { 1 => 2, 2 => 2, 4 => 1 }
+var x = new Set([1, 2, 3, 4, 5]);
+set.countAs(x, v => v % 3);
+// Map(3) { 1 => 2, 2 => 2, 0 => 1 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.countAs(x, v => v % 2);
-// Map(2) { 1 => 2, 0 => 2 }
+set.countAs(x, v => v % 2);
+// Map(2) { 1 => 3, 0 => 2 }
 ```
 
 ### references

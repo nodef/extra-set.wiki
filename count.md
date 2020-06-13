@@ -9,14 +9,14 @@ set.count(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]]);
-map.count(x, v => v % 2 === 1);
-// 2
-
-map.count(x, v => v % 2 === 0);
+var x = new Set([1, 2, 3, 4, 5]);
+set.count(x, v => v % 2 === 1);
 // 3
+
+set.count(x, v => v % 2 === 0);
+// 2
 ```
 
 ### references
