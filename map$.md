@@ -11,14 +11,14 @@ set.map$(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.map$(x, v => v * 2);
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
+var x = new Set([1, 2, 3, 4]);
+set.map$(x, v => v * 2);
+// Set(4) { 2, 4, 6, 8 }
 
 x;
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
+// Set(4) { 2, 4, 6, 8 }
 ```
 
 ### references

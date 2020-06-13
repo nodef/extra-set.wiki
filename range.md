@@ -10,17 +10,17 @@ set.range(x, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.range(x);
-// [ [ 'd', -4 ], [ 'b', 2 ] ]
+var x = new Set([1, 2, -3, -4]);
+set.range(x);
+// [ [ -4, -4 ], [ 2, 2 ] ]
 
-map.range(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ [ 'a', 1 ], [ 'd', -4 ] ]
+set.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ [ 1, 1 ], [ -4, -4 ] ]
 
-map.range(x, null, v => Math.abs(v));
-// [ [ 'a', 1 ], [ 'd', -4 ] ]
+set.range(x, null, v => Math.abs(v));
+// [ [ 1, 1 ], [ -4, -4 ] ]
 ```
 
 ### references

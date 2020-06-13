@@ -9,21 +9,18 @@ set.partitionAs(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.partitionAs(x, v => v % 2 == 0);
-// Map(2) {
-//   false => Map(2) { 'a' => 1, 'c' => 3 },
-//   true => Map(2) { 'b' => 2, 'd' => 4 }
-// }
+var x = new Set([1, 2, 3, 4]);
+set.partitionAs(x, v => v % 2 === 0);
+// Map(2) { false => Set(2) { 1, 3 }, true => Set(2) { 2, 4 } }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.partitionAs(x, v => v % 3);
+var x = new Set([1, 2, 3, 4, 5]);
+set.partitionAs(x, v => v % 3);
 // Map(3) {
-//   1 => Map(2) { 'a' => 1, 'd' => 4 },
-//   2 => Map(2) { 'b' => 2, 'e' => 5 },
-//   0 => Map(1) { 'c' => 3 }
+//   1 => Set(2) { 1, 4 },
+//   2 => Set(2) { 2, 5 },
+//   0 => Set(1) { 3 }
 // }
 ```
 

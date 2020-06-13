@@ -9,17 +9,17 @@ set.max(x, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.max(x);
-// [ 'b', 2 ]
+var x = new Set([1, 2, -3, -4]);
+set.max(x);
+// [ 2, 2 ]
 
-map.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'd', -4 ]
+set.max(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ -4, -4 ]
 
-map.max(x, null, v => Math.abs(v));
-// [ 'd', -4 ]
+set.max(x, null, v => Math.abs(v));
+// [ -4, -4 ]
 ```
 
 ### references

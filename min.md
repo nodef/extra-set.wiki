@@ -9,17 +9,17 @@ set.min(x, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.min(x);
-// [ 'd', -4 ]
+var x = new Set([1, 2, -3, -4]);
+set.min(x);
+// [ -4, -4 ]
 
-map.min(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'a', 1 ]
+set.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 1, 1 ]
 
-map.min(x, null, v => Math.abs(v));
-// [ 'a', 1 ]
+set.min(x, null, v => Math.abs(v));
+// [ 1, 1 ]
 ```
 
 ### references
