@@ -8,10 +8,10 @@ set.forEach(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.forEach(x, v => console.log(v));
+var x = new Set([1, 2, -3, -4]);
+set.forEach(x, v => console.log(v));
 // 1
 // 2
 // -3

@@ -7,15 +7,15 @@ set.head(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.head(x);
-// [ 'a', 1 ]
+var x = new Set([1, 2, 3]);
+set.head(x);
+// 1
 
-var x = new Map();
-map.head(x);
-// [ undefined, undefined ]
+var x = new Set();
+set.head(x);
+// undefined
 ```
 
 ### references

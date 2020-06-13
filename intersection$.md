@@ -10,19 +10,15 @@ set.intersection$(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
-map.intersection$(x, y);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = new Set([1, 2, 3, 4]);
+var y = new Set([2, 3, 5]);
+set.intersection$(x, y);
+// Set(2) { 2, 3 }
 
 x;
-// Map(2) { 'b' => 2, 'c' => 3 }
-
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.intersection$(x, y, (a, b) => b);
-// Map(2) { 'b' => 20, 'c' => 30 }
+// Set(2) { 2, 3 }
 ```
 
 ### references

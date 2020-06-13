@@ -9,42 +9,20 @@ set.flatMap(x, [fn], [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([
-  ['ab', new Map([
-    ['a', 1],
-    ['b', 2]
-  ])],
-  ['cde', new Map([
-    ['c', 3],
-    ['de', new Map([
-      ['d', 4],
-      ['e', new Map([
-        ['e', 5]
-      ])]
-    ])]
-  ])]
+var x = new Set([
+  new Set([1, 2]),
+  new Set([3, new Set([4, new Set([5])])])
 ]);
-map.flatMap(x);
-// Map(4) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
-// }
+set.flatMap(x);
+// Set(4) { 1, 2, 3, Set(2) { 4, Set(1) { 5 } } }
 
-map.flatMap(x, v => map.flat(v, 1));
-// Map(5) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'd' => 4,
-//   'e' => Map(1) { 'e' => 5 }
-// }
+set.flatMap(x, v => set.flat(v, 1));
+// Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
 
-map.flatMap(x, v => map.flat(v));
-// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
+set.flatMap(x, v => set.flat(v));
+// Set(5) { 1, 2, 3, 4, 5 }
 ```
 
 ### references

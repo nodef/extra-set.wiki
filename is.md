@@ -6,15 +6,15 @@ set.is(v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-map.is(new Map([['a', 1], ['b', 2]]));
+set.is(new Set([1, 2]));
 // true
 
-map.is(new Map());
+set.is(new Set());
 // true
 
-map.is(1);
+set.is(1);
 // false
 ```
 

@@ -7,11 +7,11 @@ set.from(vs);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var es = [['a', 1], ['b', 2], ['c', 3]];
-map.from(es);
-// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+var vs = [1, 2, 3];
+set.from(vs);
+// Set(3) { 1, 2, 3 }
 ```
 
 ### references
