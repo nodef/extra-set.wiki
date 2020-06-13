@@ -9,17 +9,17 @@ map.submap(x, [n], [r]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.submap(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = new Set([1, 2, 3, 4]);
+set.subset(x);
+// Set(2) { 1, 3 }
 
-map.submap(x, 3, 0.3);
-// Map(3) { 'a' => 1, 'b' => 2, 'd' => 4 }
+set.subset(x, 3, 0.3);
+// Set(3) { 1, 2, 4 }
 
-map.submap(x, 2, 0.3);
-// Map(2) { 'b' => 2, 'd' => 4 }
+set.subset(x, 2, 0.3);
+// Set(2) { 2, 4 }
 ```
 
 ### references

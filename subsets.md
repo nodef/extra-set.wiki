@@ -8,28 +8,23 @@ set.subsets(x, [n]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2]]);
-[...map.submaps(x)];
-// [
-//   Map(0) {},
-//   Map(1) { 'a' => 1 },
-//   Map(1) { 'b' => 2 },
-//   Map(2) { 'a' => 1, 'b' => 2 }
-// ]
+var x = new Set([1, 2]);
+[...set.subsets(x)];
+// [ Set(0) {}, Set(1) { 1 }, Set(1) { 2 }, Set(2) { 1, 2 } ]
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-[...map.submaps(x)];
+var x = new Set([1, 2, 3]);
+[...set.subsets(x)];
 // [
-//   Map(0) {},
-//   Map(1) { 'a' => 1 },
-//   Map(1) { 'b' => 2 },
-//   Map(2) { 'a' => 1, 'b' => 2 },
-//   Map(1) { 'c' => 3 },
-//   Map(2) { 'a' => 1, 'c' => 3 },
-//   Map(2) { 'b' => 2, 'c' => 3 },
-//   Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+//   Set(0) {},
+//   Set(1) { 1 },
+//   Set(1) { 2 },
+//   Set(2) { 1, 2 },
+//   Set(1) { 3 },
+//   Set(2) { 1, 3 },
+//   Set(2) { 2, 3 },
+//   Set(3) { 1, 2, 3 }
 // ]
 ```
 

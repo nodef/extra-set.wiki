@@ -12,9 +12,9 @@ set.union(x, y);
 const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
-var y = new set([2, 3, 4]);
+var y = new Set([2, 3, 4]);
 set.union(x, y);
-// set(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
+// Set(4) { 1, 2, 3, 4 }
 ```
 
 ### references

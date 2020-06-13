@@ -7,15 +7,15 @@ set.tail(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.tail(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = new Set([1, 2, 3]);
+set.tail(x);
+// Set(2) { 2, 3 }
 
-var x = new Map([['a', 1]]);
-map.tail(x);
-// Map(0) {}
+var x = new Set([1]);
+set.tail(x);
+// Set(0) {}
 ```
 
 ### references
