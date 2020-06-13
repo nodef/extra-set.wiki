@@ -21,16 +21,3 @@ map.entry(x, 0.5);
 ### references
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/entry
-[:moon:]: https://www.npmjs.com/package/@extra-map/entry.min
-[:ledger:]: https://unpkg.com/@extra-map/entry/
-[entry]: https://github.com/nodef/extra-map/wiki/entry
-[entries]: https://github.com/nodef/extra-map/wiki/entries
-[isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/338999
-
-[:package:]: https://www.npmjs.com/package/@extra-set/entry
-[:moon:]: https://www.npmjs.com/package/@extra-set/entry.min
-[:ledger:]: https://unpkg.com/@extra-set/entry/

@@ -29,15 +29,3 @@ map.concat$(x, y, z);
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/concat-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/concat-update.min
-[:ledger:]: https://unpkg.com/@extra-map/concat-update/
-[concat]: https://github.com/nodef/extra-map/wiki/concat
-[concat$]: https://github.com/nodef/extra-map/wiki/concat$
-[:vhs:]: https://asciinema.org/a/338990
-
-[:package:]: https://www.npmjs.com/package/@extra-set/concat-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/concat-update.min
-[:ledger:]: https://unpkg.com/@extra-set/concat-update/

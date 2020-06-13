@@ -24,20 +24,3 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
 map.filter$(x, v => v % 2 === 0);
 // Map(2) { 'b' => 2, 'd' => 4 }
 ```
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/filter-update
-[:moon:]: https://www.npmjs.com/package/@extra-map/filter-update.min
-[:ledger:]: https://unpkg.com/@extra-map/filter-update/
-[filter]: https://github.com/nodef/extra-map/wiki/filter
-[filter$]: https://github.com/nodef/extra-map/wiki/filter$
-[map]: https://github.com/nodef/extra-map/wiki/map
-[reduce]: https://github.com/nodef/extra-map/wiki/reduce
-[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
-[reject]: https://github.com/nodef/extra-map/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/339001
-
-[:package:]: https://www.npmjs.com/package/@extra-set/filter-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/filter-update.min
-[:ledger:]: https://unpkg.com/@extra-set/filter-update/

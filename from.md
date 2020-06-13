@@ -17,15 +17,3 @@ map.from(es);
 ### references
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
-
-
-[:package:]: https://www.npmjs.com/package/@extra-map/from
-[:moon:]: https://www.npmjs.com/package/@extra-map/from.min
-[:ledger:]: https://unpkg.com/@extra-map/from/
-[from]: https://github.com/nodef/extra-map/wiki/from
-[fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
-[:vhs:]: https://asciinema.org/a/339012
-
-[:package:]: https://www.npmjs.com/package/@extra-set/from
-[:moon:]: https://www.npmjs.com/package/@extra-set/from.min
-[:ledger:]: https://unpkg.com/@extra-set/from/
