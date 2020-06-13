@@ -7,10 +7,10 @@ set.size(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.size(x);
+var x = new Set([1, 2, 3]);
+set.size(x);
 // 3
 ```
 

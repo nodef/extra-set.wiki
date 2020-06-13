@@ -9,13 +9,13 @@ set.some(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.some(x, v => v > 10);
+var x = new Set([1, 2, -3, -4]);
+set.some(x, v => v > 10);
 // false
 
-map.some(x, v => v < 0);
+set.some(x, v => v < 0);
 // true
 ```
 

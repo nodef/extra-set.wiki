@@ -9,13 +9,13 @@ set.scanWhile(x, fn, [ths]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
-map.scanWhile(x, v => v % 2 !== 0);
-// 'b'                       ^
+var x = new Set([1, 2, 3, 4]);
+set.scanWhile(x, v => v % 2 !== 0);
+// 2                ^
 
-map.scanWhile(x, v => v % 8 !== 0);
+set.scanWhile(x, v => v % 8 !== 0);
 // undefined
 ```
 

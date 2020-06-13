@@ -7,15 +7,15 @@ set.shift(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.shift(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = new Set([1, 2, 3]);
+set.shift(x);
+// Set(2) { 2, 3 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.shift(x);
-// Map(3) { 'b' => 2, 'c' => 3, 'd' => 4 }
+var x = new Set([1, 2, 3, 4]);
+set.shift(x);
+// Set(3) { 2, 3, 4 }
 ```
 
 ### references

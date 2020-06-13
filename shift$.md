@@ -8,17 +8,17 @@ set.shift$(x);
 ```
 
 ```javascript
-const map = require('extra-map');
+const set = require('extra-set');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.shift$(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = new Set([1, 2, 3]);
+set.shift$(x);
+// Set(2) { 2, 3 }
 
 x;
-// Map(2) { 'b' => 2, 'c' => 3 }
+// Set(2) { 2, 3 }
 
-map.shift$(x);
-// Map(1) { 'c' => 3 }
+set.shift$(x);
+// Set(1) { 3 }
 ```
 
 ### references
