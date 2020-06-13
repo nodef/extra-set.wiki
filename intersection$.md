@@ -1,30 +1,52 @@
-Gives a set with values in all [lists].
+Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [intersection], [intersection$].<br>
+> Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-set.intersection$(x, ...ys);
-// x:  a set (updated)
-// ys: lists
+map.intersection$(x, y, [fn]);
+// x:  a map (updated)
+// y:  another map
+// fn: combine function (a, b)
+// --> x
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-var x = new Set([1, 2, 3]);
-set.intersection$(x, [1, 3]);
-// Set(2) { 1, 3 }
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
+map.intersection$(x, y);
+// Map(2) { 'b' => 2, 'c' => 3 }
 
 x;
-// Set(2) { 1, 3 }
+// Map(2) { 'b' => 2, 'c' => 3 }
+
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.intersection$(x, y, (a, b) => b);
+// Map(2) { 'b' => 20, 'c' => 30 }
 ```
 
 ### references
 
-- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
-- [zet: @terkelg](https://www.npmjs.com/package/zet)
-- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
-- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
-- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
-- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
+- [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
+- [_.intersection: lodash](https://lodash.com/docs/4.17.15#intersection)
+- [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
+- [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
+- [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/intersection
+[:package:]: https://www.npmjs.com/package/@extra-map/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-map/intersection.min
+[:ledger:]: https://unpkg.com/@extra-map/intersection/
+[union]: https://github.com/nodef/extra-map/wiki/union
+[intersection]: https://github.com/nodef/extra-map/wiki/intersection
+[difference]: https://github.com/nodef/extra-map/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
+[:running:]: https://npm.runkit.com/@extra-map/intersection-update
+[:package:]: https://www.npmjs.com/package/@extra-map/intersection-update
+[:moon:]: https://www.npmjs.com/package/@extra-map/intersection-update.min
+[:ledger:]: https://unpkg.com/@extra-map/intersection-update/
+[intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
+[:vhs:]: https://asciinema.org/a/339016

@@ -1,25 +1,29 @@
-Checks if any value satisfies a test.
+Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
-set.some(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
+map.some(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
 // ths: this argument
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-var x = new Set([1, 2, -1, -2]);
-set.some(x, v => v < 0);
-// true
-
-set.some(x, v => v > 2);
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+map.some(x, v => v > 10);
 // false
+
+map.some(x, v => v < 0);
+// true
 ```
 
 ### references
 
+- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any: Python](https://docs.python.org/3/library/functions.html#any)
+- [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 - [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
 - [zet: @terkelg](https://www.npmjs.com/package/zet)
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
@@ -28,4 +32,10 @@ set.some(x, v => v > 2);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/some
+[:package:]: https://www.npmjs.com/package/@extra-map/some
+[:moon:]: https://www.npmjs.com/package/@extra-map/some.min
+[:ledger:]: https://unpkg.com/@extra-map/some/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
+[:vhs:]: https://asciinema.org/a/339056

@@ -1,31 +1,37 @@
-Gets a value which satisfies a test.
+Finds value of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [find], [findAll].<br>
+> Similar: [find], [search], [searchValue].
 
 ```javascript
-set.find(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
+map.find(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
 // ths: this argument
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-var x = new Set([1, 2, 3, 4]);
-set.find(x, v => v % 2 === 0);
-// 2
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.find(x, v => v % 2 === 0);
+// 2                             ^
 
-set.find(x, v => v % 3 === 0);
-// 3
+map.find(x, v => v % 8 === 0);
+// undefined
 ```
 
 ### references
 
-- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
-- [zet: @terkelg](https://www.npmjs.com/package/zet)
-- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
-- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
-- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
-- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
+- [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
+- [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/find
+[:package:]: https://www.npmjs.com/package/@extra-map/find
+[:moon:]: https://www.npmjs.com/package/@extra-map/find.min
+[:ledger:]: https://unpkg.com/@extra-map/find/
+[find]: https://github.com/nodef/extra-map/wiki/find
+[findAll]: https://github.com/nodef/extra-map/wiki/findAll
+[search]: https://github.com/nodef/extra-map/wiki/search
+[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/339007

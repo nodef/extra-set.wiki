@@ -1,36 +1,41 @@
-Lists all subsets of a set.
+Lists all possible submaps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-set.subsets(x, [n]);
-// x: a set
-// n: number of values (-1 => any)
+map.submaps(x, [n]);
+// x: a map
+// n: number of entries (-1 => any)
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-new Set(set.subsets([1, 2, 3]));
-// Set(8) {
-//   Set(0) {},
-//   Set(1) { 1 },
-//   Set(1) { 2 },
-//   Set(2) { 1, 2 },
-//   Set(1) { 3 },
-//   Set(2) { 1, 3 },
-//   Set(2) { 2, 3 },
-//   Set(3) { 1, 2, 3 }
-// }
+var x = new Map([['a', 1], ['b', 2]]);
+[...map.submaps(x)];
+// [
+//   Map(0) {},
+//   Map(1) { 'a' => 1 },
+//   Map(1) { 'b' => 2 },
+//   Map(2) { 'a' => 1, 'b' => 2 }
+// ]
 
-new Set(set.subsets([1, 2, 3], 2));
-// Set(3) {
-//   Set(2) { 1, 2 },
-//   Set(2) { 1, 3 },
-//   Set(2) { 2, 3 }
-// }
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+[...map.submaps(x)];
+// [
+//   Map(0) {},
+//   Map(1) { 'a' => 1 },
+//   Map(1) { 'b' => 2 },
+//   Map(2) { 'a' => 1, 'b' => 2 },
+//   Map(1) { 'c' => 3 },
+//   Map(2) { 'a' => 1, 'c' => 3 },
+//   Map(2) { 'b' => 2, 'c' => 3 },
+//   Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+// ]
 ```
 
 ### references
 
+- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 - [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
 - [zet: @terkelg](https://www.npmjs.com/package/zet)
 - [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
@@ -39,4 +44,15 @@ new Set(set.subsets([1, 2, 3], 2));
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/subobjects
+[:package:]: https://www.npmjs.com/package/@extra-map/subobjects
+[:moon:]: https://www.npmjs.com/package/@extra-map/subobjects.min
+[:ledger:]: https://unpkg.com/@extra-map/subobjects/
+[subobject]: https://github.com/nodef/extra-map/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
+[:running:]: https://npm.runkit.com/@extra-map/submaps
+[:package:]: https://www.npmjs.com/package/@extra-map/submaps
+[:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
+[:ledger:]: https://unpkg.com/@extra-map/submaps/
+[:vhs:]: https://asciinema.org/a/339058

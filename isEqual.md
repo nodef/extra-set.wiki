@@ -1,29 +1,43 @@
-Checks if two sets have the same values.
+Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [compare], [isEqual].
 
 ```javascript
-set.isEqual(x, y);
-// x: a set
-// y: another set
+map.isEqual(x, y, [fc], [fm]);
+// x:  a map
+// y:  another map
+// fc: compare function (a, b)
+// fm: map function (v, k, x)
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-set.isEqual(new Set([1, 2]), new Set([1, 2]));
+var x = new Map([['a', 1], ['b', 2]]);
+var y = new Map([['a', 1], ['b', 2]]);
+map.isEqual(x, y);
 // true
 
-set.isEqual(new Set([1, 2]), new Set([1, 2, 3]));
+var y = new Map([['a', 11], ['b', 12]]);
+map.isEqual(x, y);
 // false
+
+map.isEqual(x, y, (a, b) => (a % 10) - (b % 10));
+// true
+
+map.isEqual(x, y, null, v => v % 10);
+// true
 ```
 
 ### references
 
-- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
-- [zet: @terkelg](https://www.npmjs.com/package/zet)
-- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
-- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
-- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
-- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
+- [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
+- [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/is-equal
+[:package:]: https://www.npmjs.com/package/@extra-map/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-map/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-map/is-equal/
+[compare]: https://github.com/nodef/extra-map/wiki/compare
+[isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/339023

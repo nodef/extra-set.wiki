@@ -1,31 +1,35 @@
-Checks if all values satisfy a test.
+Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
-set.every(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
+map.every(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
 // ths: this argument
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-var x = new Set([1, 2, -1, -2]);
-set.every(x, v => v < 0);
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+map.every(x, v => v > 0);
 // false
 
-set.every(x, v => Math.abs(v) <= 2);
+map.every(x, v => v > -10);
 // true
 ```
 
 ### references
 
-- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
-- [zet: @terkelg](https://www.npmjs.com/package/zet)
-- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
-- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
-- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
-- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+- [all: Python](https://docs.python.org/3/library/functions.html#all)
+- [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
+- [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/every
+[:package:]: https://www.npmjs.com/package/@extra-map/every
+[:moon:]: https://www.npmjs.com/package/@extra-map/every.min
+[:ledger:]: https://unpkg.com/@extra-map/every/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
+[:vhs:]: https://asciinema.org/a/339000

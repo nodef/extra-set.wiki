@@ -1,30 +1,48 @@
-Compares two sets.
+Compares two maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [compare], [isEqual].
 
 ```javascript
-set.compare(x, y);
-// x: a set
-// y: another set
-// --> x<y: -1, x=y: 0, x>y: 1
+map.compare(x, y, [fc], [fm]);
+// x:  a map
+// y:  another map
+// fc: compare function (a, b)
+// fm: map function (v, k, x)
+// --> x=y: 0, otherwise: -ve/+ve
 ```
 
 ```javascript
-const set = require('extra-set');
+const map = require('extra-map');
 
-set.compare(new Set([1, 2]), new Set([1, 2]));
+var x = new Map([['a', 1], ['b', 2]]);
+var y = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.compare(x, y);
+// -1
+
+var y = new Map([['a', 1], ['b', 2]]);
+map.compare(x, y);
 // 0
 
-set.compare(new Set([1, 2]), new Set([1, 2, 3]));
+var y = new Map([['a', 1], ['b', -2]]);
+map.compare(x, y);
 // 1
+
+map.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// 0
+
+map.compare(x, y, null, v => Math.abs(v));
+// 0
 ```
 
 ### references
 
-- [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)
-- [zet: @terkelg](https://www.npmjs.com/package/zet)
-- [set-utils: @torbs](https://www.npmjs.com/package/set-utils)
-- [set-tools: @ryanmcdermott](https://www.npmjs.com/package/set-tools)
-- [Python Sets: w3schools](https://www.w3schools.com/python/python_sets.asp)
-- [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
-- [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [String.prototype.localeCompare: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
+- [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
+- [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
-[lists]: https://javascript.info/iterable
+[:running:]: https://npm.runkit.com/@extra-map/compare
+[:package:]: https://www.npmjs.com/package/@extra-map/compare
+[:moon:]: https://www.npmjs.com/package/@extra-map/compare.min
+[:ledger:]: https://unpkg.com/@extra-map/compare/
+[compare]: https://github.com/nodef/extra-map/wiki/compare
+[isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/338989
