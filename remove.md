@@ -1,11 +1,11 @@
-Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.remove(x, k);
-// x: a map
-// k: key
+set.remove(x, v);
+// x: a set
+// v: value
 ```
 
 ```javascript
@@ -33,3 +33,7 @@ map.remove(x, 'd');
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
 [:vhs:]: https://asciinema.org/a/339044
+[:running:]: https://npm.runkit.com/@extra-set/remove
+[:package:]: https://www.npmjs.com/package/@extra-set/remove
+[:moon:]: https://www.npmjs.com/package/@extra-set/remove.min
+[:ledger:]: https://unpkg.com/@extra-set/remove/

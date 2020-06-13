@@ -1,9 +1,9 @@
-Flattens nested map to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested set to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-map.flat(x, [dep]);
-// x:   a nested map
+set.flat(x, [dep]);
+// x:   a nested set
 // dep: maximum depth (-1)
 ```
 
@@ -61,3 +61,7 @@ map.flat(x, 2);
 [flat]: https://github.com/nodef/extra-map/wiki/flat
 [flatMap]: https://github.com/nodef/extra-map/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/339009
+[:running:]: https://npm.runkit.com/@extra-set/flat
+[:package:]: https://www.npmjs.com/package/@extra-set/flat
+[:moon:]: https://www.npmjs.com/package/@extra-set/flat.min
+[:ledger:]: https://unpkg.com/@extra-set/flat/

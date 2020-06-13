@@ -1,9 +1,9 @@
-Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-map.head(x);
-// x: a map
+set.head(x);
+// x: a set
 ```
 
 ```javascript
@@ -31,3 +31,7 @@ map.head(x);
 [head]: https://github.com/nodef/extra-map/wiki/head
 [tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/339015
+[:running:]: https://npm.runkit.com/@extra-set/head
+[:package:]: https://www.npmjs.com/package/@extra-set/head
+[:moon:]: https://www.npmjs.com/package/@extra-set/head.min
+[:ledger:]: https://unpkg.com/@extra-set/head/

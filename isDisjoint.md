@@ -1,10 +1,10 @@
-Checks if maps have no common keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if sets have no common values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.isDisjoint(x, y);
-// x: a map
-// y: another map
+set.isDisjoint(x, y);
+// x: a set
+// y: another set
 ```
 
 ```javascript
@@ -35,3 +35,7 @@ map.isDisjoint(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/339020
+[:running:]: https://npm.runkit.com/@extra-set/is-disjoint
+[:package:]: https://www.npmjs.com/package/@extra-set/is-disjoint
+[:moon:]: https://www.npmjs.com/package/@extra-set/is-disjoint.min
+[:ledger:]: https://unpkg.com/@extra-set/is-disjoint/

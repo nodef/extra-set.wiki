@@ -1,10 +1,10 @@
-Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first value not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-map.scanWhile(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
+set.scanWhile(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
 // ths: this argument
 ```
 
@@ -36,3 +36,7 @@ map.scanWhile(x, v => v % 8 !== 0);
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-while/
 [:vhs:]: https://asciinema.org/a/339046
+[:running:]: https://npm.runkit.com/@extra-set/scan-while
+[:package:]: https://www.npmjs.com/package/@extra-set/scan-while
+[:moon:]: https://www.npmjs.com/package/@extra-set/scan-while.min
+[:ledger:]: https://unpkg.com/@extra-set/scan-while/

@@ -1,9 +1,9 @@
-Checks if map is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if set is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-map.isEmpty(x);
-// x: a map
+set.isEmpty(x);
+// x: a set
 ```
 
 ```javascript
@@ -32,3 +32,7 @@ map.isEmpty(x);
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339021
+[:running:]: https://npm.runkit.com/@extra-set/is-empty
+[:package:]: https://www.npmjs.com/package/@extra-set/is-empty
+[:moon:]: https://www.npmjs.com/package/@extra-set/is-empty.min
+[:ledger:]: https://unpkg.com/@extra-set/is-empty/

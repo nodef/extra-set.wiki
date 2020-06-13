@@ -1,12 +1,11 @@
-Gives entries of map not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values of set not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.difference$(x, y);
-// x: a map (updated)
-// y: another map
-// --> x
+set.difference$(x, y);
+// x: a set (updated)
+// y: another set
 ```
 
 ```javascript
@@ -51,3 +50,7 @@ map.difference$(x, y);
 [:ledger:]: https://unpkg.com/@extra-map/difference-update/
 [difference$]: https://github.com/nodef/extra-map/wiki/difference$
 [:vhs:]: https://asciinema.org/a/338994
+[:running:]: https://npm.runkit.com/@extra-set/difference-update
+[:package:]: https://www.npmjs.com/package/@extra-set/difference-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/difference-update.min
+[:ledger:]: https://unpkg.com/@extra-set/difference-update/

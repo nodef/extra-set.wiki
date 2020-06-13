@@ -1,12 +1,10 @@
-Compares two maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-map.compare(x, y, [fc], [fm]);
-// x:  a map
-// y:  another map
-// fc: compare function (a, b)
-// fm: map function (v, k, x)
+set.compare(x, y);
+// x: a set
+// y: another set
 // --> x=y: 0, otherwise: -ve/+ve
 ```
 
@@ -46,3 +44,7 @@ map.compare(x, y, null, v => Math.abs(v));
 [compare]: https://github.com/nodef/extra-map/wiki/compare
 [isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
 [:vhs:]: https://asciinema.org/a/338989
+[:running:]: https://npm.runkit.com/@extra-set/compare
+[:package:]: https://www.npmjs.com/package/@extra-set/compare
+[:moon:]: https://www.npmjs.com/package/@extra-set/compare.min
+[:ledger:]: https://unpkg.com/@extra-set/compare/

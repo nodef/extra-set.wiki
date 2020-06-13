@@ -1,10 +1,10 @@
-Lists all possible submaps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-map.submaps(x, [n]);
-// x: a map
-// n: number of entries (-1 => any)
+set.subsets(x, [n]);
+// x: a set
+// n: number of values (-1 => any)
 ```
 
 ```javascript
@@ -56,3 +56,7 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [:moon:]: https://www.npmjs.com/package/@extra-map/submaps.min
 [:ledger:]: https://unpkg.com/@extra-map/submaps/
 [:vhs:]: https://asciinema.org/a/339058
+[:running:]: https://npm.runkit.com/@extra-set/subsets
+[:package:]: https://www.npmjs.com/package/@extra-set/subsets
+[:moon:]: https://www.npmjs.com/package/@extra-set/subsets.min
+[:ledger:]: https://unpkg.com/@extra-set/subsets/

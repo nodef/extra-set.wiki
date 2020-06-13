@@ -1,12 +1,11 @@
-Gives entries present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.intersection(x, y, [fn]);
-// x:  a map
-// y:  another map
-// fn: combine function (a, b)
+set.intersection(x, y);
+// x: a set
+// y: another set
 ```
 
 ```javascript
@@ -41,3 +40,7 @@ map.intersection(x, y, (a, b) => b);
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
 [:vhs:]: https://asciinema.org/a/339017
+[:running:]: https://npm.runkit.com/@extra-set/intersection
+[:package:]: https://www.npmjs.com/package/@extra-set/intersection
+[:moon:]: https://www.npmjs.com/package/@extra-set/intersection.min
+[:ledger:]: https://unpkg.com/@extra-set/intersection/

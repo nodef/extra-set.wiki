@@ -1,11 +1,11 @@
-Gets map without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set without given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.rejectAt$(x, ks);
-// x:  a map (updated)
-// ks: keys
+set.rejectAt$(x, vs);
+// x:  a set (updated)
+// vs: values
 // --> x
 ```
 
@@ -53,3 +53,7 @@ map.rejectAt$(x, ['b', 'd']);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [:vhs:]: https://asciinema.org/a/339041
+[:running:]: https://npm.runkit.com/@extra-set/reject-at-update
+[:package:]: https://www.npmjs.com/package/@extra-set/reject-at-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/reject-at-update.min
+[:ledger:]: https://unpkg.com/@extra-set/reject-at-update/

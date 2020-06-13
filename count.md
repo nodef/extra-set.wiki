@@ -2,9 +2,9 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-map.count(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
+set.count(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
 // ths: this argument
 ```
 
@@ -33,3 +33,7 @@ map.count(x, v => v % 2 === 0);
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
 [:vhs:]: https://asciinema.org/a/338992
+[:running:]: https://npm.runkit.com/@extra-set/count
+[:package:]: https://www.npmjs.com/package/@extra-set/count
+[:moon:]: https://www.npmjs.com/package/@extra-set/count.min
+[:ledger:]: https://unpkg.com/@extra-set/count/

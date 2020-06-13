@@ -1,9 +1,9 @@
-Gets size of map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-map.length(x);
-// x: a map
+set.length(x);
+// x: a set
 ```
 
 ```javascript
@@ -26,3 +26,7 @@ map.length(x);
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339030
+[:running:]: https://npm.runkit.com/@extra-set/length
+[:package:]: https://www.npmjs.com/package/@extra-set/length
+[:moon:]: https://www.npmjs.com/package/@extra-set/length.min
+[:ledger:]: https://unpkg.com/@extra-set/length/

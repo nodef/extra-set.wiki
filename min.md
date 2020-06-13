@@ -2,10 +2,10 @@ Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [min], [max], [range].
 
 ```javascript
-map.min(x, [fc], [fm]);
-// x:  a map
+set.min(x, [fc], [fm]);
+// x:  a set
 // fc: compare function (a, b)
-// fm: map function (v, k, x)
+// fm: map function (v, v, x)
 ```
 
 ```javascript
@@ -35,3 +35,7 @@ map.min(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-map/wiki/max
 [range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339034
+[:running:]: https://npm.runkit.com/@extra-set/min
+[:package:]: https://www.npmjs.com/package/@extra-set/min
+[:moon:]: https://www.npmjs.com/package/@extra-set/min.min
+[:ledger:]: https://unpkg.com/@extra-set/min/

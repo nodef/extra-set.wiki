@@ -1,12 +1,10 @@
-Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two sets are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-map.isEqual(x, y, [fc], [fm]);
-// x:  a map
-// y:  another map
-// fc: compare function (a, b)
-// fm: map function (v, k, x)
+set.isEqual(x, y);
+// x: a set
+// y: another set
 ```
 
 ```javascript
@@ -41,3 +39,7 @@ map.isEqual(x, y, null, v => v % 10);
 [compare]: https://github.com/nodef/extra-map/wiki/compare
 [isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
 [:vhs:]: https://asciinema.org/a/339023
+[:running:]: https://npm.runkit.com/@extra-set/is-equal
+[:package:]: https://www.npmjs.com/package/@extra-set/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-set/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-set/is-equal/

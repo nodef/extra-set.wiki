@@ -1,9 +1,9 @@
-Creates map from entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
-map.from(es);
-// es: entries
+set.from(vs);
+// vs: values
 ```
 
 ```javascript
@@ -25,3 +25,7 @@ map.from(es);
 [from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [:vhs:]: https://asciinema.org/a/339012
+[:running:]: https://npm.runkit.com/@extra-set/from
+[:package:]: https://www.npmjs.com/package/@extra-set/from
+[:moon:]: https://www.npmjs.com/package/@extra-set/from.min
+[:ledger:]: https://unpkg.com/@extra-set/from/

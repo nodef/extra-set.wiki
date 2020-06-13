@@ -1,10 +1,10 @@
-Combines entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript
-map.concat$(x, ...ys);
-// x:  a maps (updated)
-// ys: other maps
+set.concat$(x, ...ys);
+// x:  a set (updated)
+// ys: other sets
 // --> x
 ```
 
@@ -37,3 +37,7 @@ map.concat$(x, y, z);
 [concat]: https://github.com/nodef/extra-map/wiki/concat
 [concat$]: https://github.com/nodef/extra-map/wiki/concat$
 [:vhs:]: https://asciinema.org/a/338990
+[:running:]: https://npm.runkit.com/@extra-set/concat-update
+[:package:]: https://www.npmjs.com/package/@extra-set/concat-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/concat-update.min
+[:ledger:]: https://unpkg.com/@extra-set/concat-update/

@@ -1,11 +1,11 @@
-Discards entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reject], [reject$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.reject$(x, fn, [ths]);
-// x:   a map (updated)
-// fn:  test function (v, k, x)
+set.reject$(x, fn, [ths]);
+// x:   a set (updated)
+// fn:  test function (v, v, x)
 // ths: this argument
 // --> x
 ```
@@ -54,3 +54,7 @@ map.reject$(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339039
+[:running:]: https://npm.runkit.com/@extra-set/reject-update
+[:package:]: https://www.npmjs.com/package/@extra-set/reject-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/reject-update.min
+[:ledger:]: https://unpkg.com/@extra-set/reject-update/

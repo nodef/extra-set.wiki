@@ -1,12 +1,11 @@
-Gives entries present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.union(x, y, [fn]);
-// x:  a map
-// y:  another map
-// fn: combine function (a, b)
+set.union(x, y);
+// x: a set
+// y: another set
 ```
 
 ```javascript
@@ -45,3 +44,7 @@ set.union(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/339066
+[:running:]: https://npm.runkit.com/@extra-set/union
+[:package:]: https://www.npmjs.com/package/@extra-set/union
+[:moon:]: https://www.npmjs.com/package/@extra-set/union.min
+[:ledger:]: https://unpkg.com/@extra-set/union/

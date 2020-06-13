@@ -1,11 +1,11 @@
-Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
 
 ```javascript
-map.take$(x, [n]);
-// x: a map (updated)
-// n: number of entries (1)
+set.take$(x, [n]);
+// x: a set (updated)
+// n: number of values (1)
 // --> x
 ```
 
@@ -39,3 +39,7 @@ map.take$(x, 3);
 [take$]: https://github.com/nodef/extra-map/wiki/take$
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [:vhs:]: https://asciinema.org/a/339063
+[:running:]: https://npm.runkit.com/@extra-set/take-update
+[:package:]: https://www.npmjs.com/package/@extra-set/take-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/take-update.min
+[:ledger:]: https://unpkg.com/@extra-set/take-update/

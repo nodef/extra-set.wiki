@@ -1,7 +1,7 @@
-Checks if value is map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if value is set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-map.is(v);
+set.is(v);
 // v: value
 ```
 
@@ -28,3 +28,7 @@ map.is(1);
 [:moon:]: https://www.npmjs.com/package/@extra-map/is.min
 [:ledger:]: https://unpkg.com/@extra-map/is/
 [:vhs:]: https://asciinema.org/a/339019
+[:running:]: https://npm.runkit.com/@extra-set/is
+[:package:]: https://www.npmjs.com/package/@extra-set/is
+[:moon:]: https://www.npmjs.com/package/@extra-set/is.min
+[:ledger:]: https://unpkg.com/@extra-set/is/

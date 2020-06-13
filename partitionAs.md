@@ -2,9 +2,9 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-map.partitionAs(x, fn, [ths]);
-// x:   a map
-// fn:  map function (v, k, x)
+set.partitionAs(x, fn, [ths]);
+// x:   a set
+// fn:  map function (v, v, x)
 // ths: this argument
 ```
 
@@ -38,3 +38,7 @@ map.partitionAs(x, v => v % 3);
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/339036
+[:running:]: https://npm.runkit.com/@extra-set/partition-as
+[:package:]: https://www.npmjs.com/package/@extra-set/partition-as
+[:moon:]: https://www.npmjs.com/package/@extra-set/partition-as.min
+[:ledger:]: https://unpkg.com/@extra-set/partition-as/

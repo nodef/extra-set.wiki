@@ -1,11 +1,11 @@
-Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.filter(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
+set.filter(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
 // ths: this argument
 ```
 
@@ -49,3 +49,7 @@ map.filter(x, v => v % 2 === 0);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339003
+[:running:]: https://npm.runkit.com/@extra-set/filter
+[:package:]: https://www.npmjs.com/package/@extra-set/filter
+[:moon:]: https://www.npmjs.com/package/@extra-set/filter.min
+[:ledger:]: https://unpkg.com/@extra-set/filter/

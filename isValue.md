@@ -1,12 +1,10 @@
-Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if set has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-map.isValue(x, v, [fc], [fm]);
-// x:  a map
-// v:  value?
-// fc: compare function (a, b)
-// fm: map function (v, k, x)
+set.isValue(x, v);
+// x: a set
+// v: value?
 ```
 
 ```javascript
@@ -36,3 +34,7 @@ map.isValue(x, 3, null, v => Math.abs(v));
 [values]: https://github.com/nodef/extra-map/wiki/values
 [isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/339027
+[:running:]: https://npm.runkit.com/@extra-set/is-value
+[:package:]: https://www.npmjs.com/package/@extra-set/is-value
+[:moon:]: https://www.npmjs.com/package/@extra-set/is-value.min
+[:ledger:]: https://unpkg.com/@extra-set/is-value/

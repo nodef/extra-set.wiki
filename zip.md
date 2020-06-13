@@ -1,10 +1,10 @@
-Combines entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-map.zip(xs, [fm], [ft], [vd]);
-// xs: maps
-// fm: map function (vs, k, null)
+set.zip(xs, [fm], [ft], [vd]);
+// xs: sets
+// fm: map function (vs, vs)
 // ft: till function (dones) (some)
 // vd: default value
 ```
@@ -41,3 +41,10 @@ set.zip([x, y], null, array.head, 0);
 - [_.zip: lodash](https://lodash.com/docs/4.17.15#zip)
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
+[cartesianProduct]: https://github.com/nodef/extra-set/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-set/wiki/zip
+[:running:]: https://npm.runkit.com/@extra-set/zip
+[:vhs:]: https://asciinema.org/a/339197
+[:package:]: https://www.npmjs.com/package/@extra-set/zip
+[:moon:]: https://www.npmjs.com/package/@extra-set/zip.min
+[:ledger:]: https://unpkg.com/@extra-set/zip/

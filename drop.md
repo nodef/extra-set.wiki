@@ -1,11 +1,11 @@
-Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
 ```javascript
-map.drop(x, [n]);
-// x: a map
-// n: number of entries (1)
+set.drop(x, [n]);
+// x: a set
+// n: number of values (1)
 ```
 
 ```javascript
@@ -33,3 +33,7 @@ map.drop(x, 3);
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take
 [:vhs:]: https://asciinema.org/a/338997
+[:running:]: https://npm.runkit.com/@extra-set/drop
+[:package:]: https://www.npmjs.com/package/@extra-set/drop
+[:moon:]: https://www.npmjs.com/package/@extra-set/drop.min
+[:ledger:]: https://unpkg.com/@extra-set/drop/

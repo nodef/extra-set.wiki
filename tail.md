@@ -1,9 +1,9 @@
-Gets map without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set without the first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-map.tail(x);
-// x: a map
+set.tail(x);
+// x: a set
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ map.tail(x);
 [head]: https://github.com/nodef/extra-map/wiki/head
 [tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/339062
+[:running:]: https://npm.runkit.com/@extra-set/tail
+[:package:]: https://www.npmjs.com/package/@extra-set/tail
+[:moon:]: https://www.npmjs.com/package/@extra-set/tail.min
+[:ledger:]: https://unpkg.com/@extra-set/tail/

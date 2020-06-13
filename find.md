@@ -1,11 +1,11 @@
-Finds value of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds values passing the test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-map.find(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
+set.find(x, fn, [ths]);
+// x:   a set
+// fn:  test function (v, v, x)
 // ths: this argument
 ```
 
@@ -35,3 +35,7 @@ map.find(x, v => v % 8 === 0);
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/339007
+[:running:]: https://npm.runkit.com/@extra-set/find
+[:package:]: https://www.npmjs.com/package/@extra-set/find
+[:moon:]: https://www.npmjs.com/package/@extra-set/find.min
+[:ledger:]: https://unpkg.com/@extra-set/find/

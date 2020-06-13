@@ -1,11 +1,10 @@
-Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Adds value to set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.set$(x, k, v);
-// x: a map (updated)
-// k: key
+set.add$(x, v);
+// x: a set (updated)
 // v: value
 // --> x
 ```
@@ -39,3 +38,7 @@ map.set$(x, 'd', 80);
 [get]: https://github.com/nodef/extra-map/wiki/get
 [remove]: https://github.com/nodef/extra-map/wiki/remove
 [:vhs:]: https://asciinema.org/a/339051
+[:running:]: https://npm.runkit.com/@extra-set/add-update
+[:package:]: https://www.npmjs.com/package/@extra-set/add-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/add-update.min
+[:ledger:]: https://unpkg.com/@extra-set/add-update/
