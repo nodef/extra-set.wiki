@@ -31,3 +31,9 @@ set.intersection(x, y);
 [:moon:]: https://www.npmjs.com/package/@extra-set/intersection.min
 [:ledger:]: https://unpkg.com/@extra-set/intersection/
 [:running:]: https://npm.runkit.com/@extra-set/intersection
+[intersection]: https://github.com/nodef/extra-set/wiki/intersection
+[intersection$]: https://github.com/nodef/extra-set/wiki/intersection$
+[union]: https://github.com/nodef/extra-set/wiki/union
+[difference]: https://github.com/nodef/extra-set/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
