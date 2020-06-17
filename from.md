@@ -1,9 +1,9 @@
-Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates a set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
 set.from(vs);
-// vs: values
+// vs: iterable
 ```
 
 ```javascript

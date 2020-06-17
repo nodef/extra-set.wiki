@@ -6,6 +6,7 @@ Gives values of set not present in another. [:running:] [:vhs:] [:package:] [:mo
 set.difference$(x, y);
 // x: a set (updated)
 // y: another set
+// --> x
 ```
 
 ```javascript

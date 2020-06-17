@@ -2,10 +2,9 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-set.some(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
-// ths: this argument
+set.some(x, [fn]);
+// x:  a set
+// fn: test function (v, v, x)
 ```
 
 ```javascript

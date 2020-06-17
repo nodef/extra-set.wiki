@@ -2,10 +2,9 @@ Finds first value not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-set.scanWhile(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
-// ths: this argument
+set.scanWhile(x, fn);
+// x:  a set
+// fn: test function (v, v, x)
 ```
 
 ```javascript

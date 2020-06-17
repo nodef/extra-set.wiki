@@ -1,10 +1,9 @@
 Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-set.forEach(x, fn, [ths]);
-// x:   a set
-// fn:  called function (v, v, x)
-// ths: this argument
+set.forEach(x, fn);
+// x:  a set
+// fn: called function (v, v, x)
 ```
 
 ```javascript

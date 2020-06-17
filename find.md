@@ -1,12 +1,11 @@
-Finds a value passing the test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds a value passing s test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-set.find(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
-// ths: this argument
+set.find(x, fn);
+// x:  a set
+// fn: test function (v, v, x)
 ```
 
 ```javascript

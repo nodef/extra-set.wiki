@@ -3,10 +3,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-set.map(x, fn, [ths]);
-// x:   a set
-// fn:  map function (v, v, x)
-// ths: this argument
+set.map(x, fn);
+// x:  a set
+// fn: map function (v, v, x)
 ```
 
 ```javascript

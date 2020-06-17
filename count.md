@@ -2,10 +2,9 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-set.count(x, fn, [ths]);
-// x:   a set
-// fn:  test function (v, v, x)
-// ths: this argument
+set.count(x, fn);
+// x:  a set
+// fn: test function (v, v, x)
 ```
 
 ```javascript

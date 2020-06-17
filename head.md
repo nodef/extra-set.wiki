@@ -2,8 +2,9 @@ Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-set.head(x);
-// x: a set
+set.head(x, [vd]);
+// x:  a set
+// vd: default value
 ```
 
 ```javascript

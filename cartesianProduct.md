@@ -3,7 +3,7 @@ Lists cartesian product of sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 ```javascript
 set.cartesianProduct(xs, fn);
 // xs: sets
-// fn: map function (v)
+// fn: map function (vs, vs)
 ```
 
 ```javascript
@@ -39,4 +39,3 @@ var y = new Set([10, 20]);
 [:package:]: https://www.npmjs.com/package/@extra-set/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-set/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-set/cartesian-product/
-[:vhs:]: https://asciinema.org/a/339301
