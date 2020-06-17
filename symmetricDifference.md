@@ -1,4 +1,5 @@
 Gives values not present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
