@@ -3,9 +3,10 @@ Gives values not present in both sets. [:running:] [:vhs:] [:package:] [:moon:] 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-set.symmetricDifference(x, y);
-// x: a set
+set.symmetricDifference$(x, y);
+// x: a set (updated)
 // y: another set
+// --> x
 ```
 
 ```javascript
@@ -48,3 +49,9 @@ set.symmetricDifference$(x, y);
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
+[symmetricDifference$]: https://github.com/nodef/extra-set/wiki/symmetricDifference$
+[:running:]: https://npm.runkit.com/@extra-set/symmetric-difference-update
+[:vhs:]: https://asciinema.org/a/340259
+[:package:]: https://www.npmjs.com/package/@extra-set/symmetric-difference-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/symmetric-difference-update.min
+[:ledger:]: https://unpkg.com/@extra-set/symmetric-difference-update/

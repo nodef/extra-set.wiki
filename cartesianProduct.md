@@ -39,3 +39,4 @@ var y = new Set([10, 20]);
 [:package:]: https://www.npmjs.com/package/@extra-set/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-set/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-set/cartesian-product/
+[:vhs:]: https://asciinema.org/a/340253

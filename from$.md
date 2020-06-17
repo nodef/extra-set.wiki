@@ -1,9 +1,9 @@
-Creates a set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
-set.from(vs);
-// vs: iterable
+set.from$(vs);
+// vs: iterable (updatable if set)
 ```
 
 ```javascript
@@ -32,3 +32,8 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-set/from
 [:moon:]: https://www.npmjs.com/package/@extra-set/from.min
 [:ledger:]: https://unpkg.com/@extra-set/from/
+[:running:]: https://npm.runkit.com/@extra-set/from-update
+[:vhs:]: https://asciinema.org/a/340254
+[:package:]: https://www.npmjs.com/package/@extra-set/from-update
+[:moon:]: https://www.npmjs.com/package/@extra-set/from-update.min
+[:ledger:]: https://unpkg.com/@extra-set/from-update/

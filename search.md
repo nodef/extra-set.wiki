@@ -1,8 +1,8 @@
-Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchAll].
 
 ```javascript
-set.scanUntil(x, fn);
+set.search(x, fn);
 // x:  a set
 // fn: test function (v, v, x)
 ```
@@ -26,3 +26,10 @@ set.search(x, v => v % 8 === 0);
 
 [scanWhile]: https://github.com/nodef/extra-set/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-set/wiki/scanUntil
+[search]: https://github.com/nodef/extra-set/wiki/search
+[searchAll]: https://github.com/nodef/extra-set/wiki/searchAll
+[:running:]: https://npm.runkit.com/@extra-set/search
+[:vhs:]: https://asciinema.org/a/340257
+[:package:]: https://www.npmjs.com/package/@extra-set/search
+[:moon:]: https://www.npmjs.com/package/@extra-set/search.min
+[:ledger:]: https://unpkg.com/@extra-set/search/

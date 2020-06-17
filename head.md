@@ -31,3 +31,4 @@ set.head(x, -1);
 [:package:]: https://www.npmjs.com/package/@extra-set/head
 [:moon:]: https://www.npmjs.com/package/@extra-set/head.min
 [:ledger:]: https://unpkg.com/@extra-set/head/
+[:vhs:]: https://asciinema.org/a/340255

@@ -25,3 +25,4 @@ set.join(x, ', ');
 [:package:]: https://www.npmjs.com/package/@extra-set/join
 [:moon:]: https://www.npmjs.com/package/@extra-set/join.min
 [:ledger:]: https://unpkg.com/@extra-set/join/
+[:vhs:]: https://asciinema.org/a/340256

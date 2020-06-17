@@ -48,3 +48,5 @@ set.symmetricDifference(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-set/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-set/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-set/symmetric-difference/
+[symmetricDifference$]: https://github.com/nodef/extra-set/wiki/symmetricDifference$
+[:vhs:]: https://asciinema.org/a/340260
