@@ -15,8 +15,8 @@ set.head(x);
 // 1
 
 var x = new Set();
-set.head(x);
-// undefined
+set.head(x, -1);
+// -1
 ```
 
 ### references
@@ -31,4 +31,3 @@ set.head(x);
 [:package:]: https://www.npmjs.com/package/@extra-set/head
 [:moon:]: https://www.npmjs.com/package/@extra-set/head.min
 [:ledger:]: https://unpkg.com/@extra-set/head/
-[:vhs:]: https://asciinema.org/a/339327
