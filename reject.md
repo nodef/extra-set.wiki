@@ -3,9 +3,9 @@ Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-set.reject(x, fn);
+set.reject(x, ft);
 // x:  a set
-// fn: test function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

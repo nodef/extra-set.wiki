@@ -3,9 +3,9 @@ Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-set.filter(x, fn);
+set.filter(x, ft);
 // x:  a set
-// fn: test function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

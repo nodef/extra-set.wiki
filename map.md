@@ -3,9 +3,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-set.map(x, fn);
+set.map(x, ft);
 // x:  a set
-// fn: map function (v, v, x)
+// ft: map function (v, v, x)
 ```
 
 ```javascript

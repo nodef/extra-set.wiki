@@ -2,9 +2,11 @@ Flattens nested set to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-set.flat(x, [dep]);
-// x:   a nested set
-// dep: maximum depth (-1)
+set.flat(x, [n], [fm], [ft]);
+// x:  a nested set
+// n:  maximum depth (-1 => all)
+// fm: map function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

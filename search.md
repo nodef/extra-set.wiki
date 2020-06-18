@@ -2,9 +2,9 @@ Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [search], [searchAll].
 
 ```javascript
-set.search(x, fn);
+set.search(x, ft);
 // x:  a set
-// fn: test function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

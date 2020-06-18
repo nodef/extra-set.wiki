@@ -2,9 +2,9 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-set.partitionAs(x, fn);
+set.partitionAs(x, fm);
 // x:  a set
-// fn: map function (v, v, x)
+// fm: map function (v, v, x)
 ```
 
 ```javascript

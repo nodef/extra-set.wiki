@@ -2,9 +2,9 @@ Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-set.reduce(x, fn, [acc]);
+set.reduce(x, fr, [acc]);
 // x:   a set
-// fn:  reduce function (acc, v, v, x)
+// fr:  reduce function (acc, v, v, x)
 // acc: initial value
 ```
 

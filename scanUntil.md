@@ -2,9 +2,9 @@ Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-set.scanUntil(x, fn);
+set.scanUntil(x, ft);
 // x:  a set
-// fn: test function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

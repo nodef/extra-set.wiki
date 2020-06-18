@@ -3,9 +3,9 @@ Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-set.findAll(x, fn);
+set.findAll(x, ft);
 // x:  a set
-// fn: test function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

@@ -2,9 +2,10 @@ Flattens nested set, using map function. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-set.flatMap(x, [fn]);
+set.flatMap(x, [fm], [ft]);
 // x:  a nested set
-// fn: map function (v, v, x)
+// fm: map function (v, v, x)
+// ft: test function (v, v, x)
 ```
 
 ```javascript

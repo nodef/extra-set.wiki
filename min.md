@@ -6,6 +6,7 @@ set.min(x, [fc], [fm]);
 // x:  a set
 // fc: compare function (a, b)
 // fm: map function (v, v, x)
+// --> [value, value]
 ```
 
 ```javascript
