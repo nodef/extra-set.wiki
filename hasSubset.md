@@ -12,11 +12,11 @@ const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 var y = new Set([2, 4]);
-set.isSubset(x, y);
+set.hasSubset(x, y);
 // true
 
 var y = new Set([2, -4]);
-set.isSubset(x, y);
+set.hasSubset(x, y);
 // false
 ```
 

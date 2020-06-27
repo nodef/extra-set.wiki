@@ -11,10 +11,10 @@ set.isValue(x, v);
 const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
-set.isValue(x, 3);
+set.has(x, 3);
 // true
 
-set.isValue(x, 4);
+set.has(x, 4);
 // false
 ```
 
