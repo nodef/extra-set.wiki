@@ -26,3 +26,4 @@ var x = new Set([1, 2, 3]);
 [:moon:]: https://www.npmjs.com/package/@extra-set/entries.min
 [:ledger:]: https://unpkg.com/@extra-set/entries/
 [:vhs:]: https://asciinema.org/a/339313
+[entry]: https://github.com/nodef/extra-set/wiki/entry

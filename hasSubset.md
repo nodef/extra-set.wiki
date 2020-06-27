@@ -3,7 +3,7 @@ Checks if set has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
-set.isSubset(x, y);
+set.hasSubset(x, y);
 // x: a set
 // y: subset?
 ```
@@ -26,3 +26,12 @@ set.hasSubset(x, y);
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
+[has]: https://github.com/nodef/extra-set/wiki/has
+[hasSubset]: https://github.com/nodef/extra-set/wiki/hasSubset
+[subset]: https://github.com/nodef/extra-set/wiki/subset
+[subsets]: https://github.com/nodef/extra-set/wiki/subsets
+[:running:]: https://npm.runkit.com/@extra-set/has-subset
+[:vhs:]: https://asciinema.org/a/343634
+[:package:]: https://www.npmjs.com/package/@extra-set/has-subset
+[:moon:]: https://www.npmjs.com/package/@extra-set/has-subset.min
+[:ledger:]: https://unpkg.com/@extra-set/has-subset/
