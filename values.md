@@ -1,5 +1,6 @@
 Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [isValue].<br>
+> Similar: [values], [entries].
 
 ```javascript
 set.values(x);
