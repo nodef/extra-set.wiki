@@ -10,9 +10,12 @@ set.from(vs, [fm]);
 ```javascript
 const set = require('extra-set');
 
-var vs = [1, 2, 3];
+var vs = [1, 2, 3, 4];
 set.from(vs);
-// Set(3) { 1, 2, 3 }
+// Set(4) { 1, 2, 3, 4 }
+
+set.from(vs, v => v % 2);
+// Set(2) { 1, 0 }
 ```
 
 ### references
