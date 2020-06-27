@@ -25,11 +25,3 @@ set.hasSubset(x, y);
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[subset]: https://github.com/nodef/extra-set/wiki/subset
-[subsets]: https://github.com/nodef/extra-set/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-set/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-set/is-subset
-[:package:]: https://www.npmjs.com/package/@extra-set/is-subset
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-subset.min
-[:ledger:]: https://unpkg.com/@extra-set/is-subset/
-[:vhs:]: https://asciinema.org/a/339334
