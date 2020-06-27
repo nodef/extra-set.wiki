@@ -1,5 +1,5 @@
 Checks if set has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [has].
 
 ```javascript
 set.isValue(x, v);
