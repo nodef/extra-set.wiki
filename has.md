@@ -1,4 +1,5 @@
 Checks if set has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [has], [hasSubset].<br>
 > Similar: [value], [values], [has].
 
 ```javascript
