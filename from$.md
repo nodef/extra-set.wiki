@@ -1,5 +1,5 @@
 Creates set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromLists].
+> Alternatives: [from], [from$].
 
 ```javascript
 set.from$(vs);
@@ -24,14 +24,9 @@ x;
 
 ### references
 
-- [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
+- [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [from]: https://github.com/nodef/extra-set/wiki/from
-[fromLists]: https://github.com/nodef/extra-set/wiki/fromLists
-[:running:]: https://npm.runkit.com/@extra-set/from
-[:package:]: https://www.npmjs.com/package/@extra-set/from
-[:moon:]: https://www.npmjs.com/package/@extra-set/from.min
-[:ledger:]: https://unpkg.com/@extra-set/from/
 [:running:]: https://npm.runkit.com/@extra-set/from-update
 [:vhs:]: https://asciinema.org/a/340254
 [:package:]: https://www.npmjs.com/package/@extra-set/from-update
