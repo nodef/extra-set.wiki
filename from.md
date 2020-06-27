@@ -1,9 +1,10 @@
-Creates a set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [from$].
 
 ```javascript
-set.from(vs);
-// vs: iterable
+set.from(vs, [fm]);
+// vs: values
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -24,3 +25,4 @@ set.from(vs);
 [:moon:]: https://www.npmjs.com/package/@extra-set/from.min
 [:ledger:]: https://unpkg.com/@extra-set/from/
 [:vhs:]: https://asciinema.org/a/339326
+[from$]: https://github.com/nodef/extra-set/wiki/from$

@@ -32,3 +32,4 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-set/from-update
 [:moon:]: https://www.npmjs.com/package/@extra-set/from-update.min
 [:ledger:]: https://unpkg.com/@extra-set/from-update/
+[from$]: https://github.com/nodef/extra-set/wiki/from$
