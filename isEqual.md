@@ -1,4 +1,12 @@
-Checks if two sets are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two sets are equal.
+[:package:](https://www.npmjs.com/package/@extra-set/is-equal)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/is-equal)
+[:vhs:](https://asciinema.org/a/339333)
+[:moon:](https://www.npmjs.com/package/@extra-set/is-equal.min)
+[:scroll:](https://unpkg.com/@extra-set/is-equal/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -35,8 +43,3 @@ set.isEqual(x, y);
 
 [compare]: https://github.com/nodef/extra-set/wiki/compare
 [isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-set/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-set/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-set/is-equal/
-[:vhs:]: https://asciinema.org/a/339333

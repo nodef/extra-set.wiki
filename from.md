@@ -1,4 +1,12 @@
-Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates a set from values.
+[:package:](https://www.npmjs.com/package/@extra-set/from)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/from)
+[:vhs:](https://asciinema.org/a/339326)
+[:moon:](https://www.npmjs.com/package/@extra-set/from.min)
+[:scroll:](https://unpkg.com/@extra-set/from/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [from], [from$].
 
@@ -30,9 +38,4 @@ set.from(vs, v => v % 2);
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [from]: https://github.com/nodef/extra-set/wiki/from
-[:running:]: https://npm.runkit.com/@extra-set/from
-[:package:]: https://www.npmjs.com/package/@extra-set/from
-[:moon:]: https://www.npmjs.com/package/@extra-set/from.min
-[:ledger:]: https://unpkg.com/@extra-set/from/
-[:vhs:]: https://asciinema.org/a/339326
 [from$]: https://github.com/nodef/extra-set/wiki/from$

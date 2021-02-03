@@ -1,4 +1,12 @@
-Adds value to set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Adds value to set.
+[:package:](https://www.npmjs.com/package/@extra-set/add-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/add-update)
+[:vhs:](https://asciinema.org/a/339299)
+[:moon:](https://www.npmjs.com/package/@extra-set/add-update.min)
+[:scroll:](https://unpkg.com/@extra-set/add-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [add], [add$].<br>
 > Similar: [add], [remove].
@@ -9,7 +17,7 @@ Adds value to set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.add$(x, v);
 // x: a set (updated)
 // v: value
-// --> x
+// → x
 ```
 
 ```javascript
@@ -39,8 +47,3 @@ set.add$(x, 80);
 [add]: https://github.com/nodef/extra-set/wiki/add
 [add$]: https://github.com/nodef/extra-set/wiki/add$
 [remove]: https://github.com/nodef/extra-set/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-set/add-update
-[:package:]: https://www.npmjs.com/package/@extra-set/add-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/add-update.min
-[:ledger:]: https://unpkg.com/@extra-set/add-update/
-[:vhs:]: https://asciinema.org/a/339299

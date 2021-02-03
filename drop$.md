@@ -1,4 +1,12 @@
-Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n values.
+[:package:](https://www.npmjs.com/package/@extra-set/drop-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/drop-update)
+[:vhs:](https://asciinema.org/a/339311)
+[:moon:](https://www.npmjs.com/package/@extra-set/drop-update.min)
+[:scroll:](https://unpkg.com/@extra-set/drop-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
@@ -9,7 +17,7 @@ Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.drop$(x, [n]);
 // x: a set (updated)
 // n: number of values (1)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -40,8 +48,3 @@ set.drop$(x, 3);
 [drop]: https://github.com/nodef/extra-set/wiki/drop
 [drop$]: https://github.com/nodef/extra-set/wiki/drop$
 [take]: https://github.com/nodef/extra-set/wiki/take
-[:running:]: https://npm.runkit.com/@extra-set/drop-update
-[:package:]: https://www.npmjs.com/package/@extra-set/drop-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/drop-update.min
-[:ledger:]: https://unpkg.com/@extra-set/drop-update/
-[:vhs:]: https://asciinema.org/a/339311

@@ -1,4 +1,12 @@
-Appends values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends values from sets.
+[:package:](https://www.npmjs.com/package/@extra-set/concat-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/concat-update)
+[:vhs:](https://asciinema.org/a/339304)
+[:moon:](https://www.npmjs.com/package/@extra-set/concat-update.min)
+[:scroll:](https://unpkg.com/@extra-set/concat-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [concat], [concat$].
 
@@ -8,7 +16,7 @@ Appends values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.concat$(x, ...ys);
 // x:  a set (updated)
 // ys: other sets
-// --> x
+// → x
 ```
 
 ```javascript
@@ -39,8 +47,3 @@ set.concat$(x, y, z);
 
 [concat]: https://github.com/nodef/extra-set/wiki/concat
 [concat$]: https://github.com/nodef/extra-set/wiki/concat$
-[:running:]: https://npm.runkit.com/@extra-set/concat-update
-[:package:]: https://www.npmjs.com/package/@extra-set/concat-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/concat-update.min
-[:ledger:]: https://unpkg.com/@extra-set/concat-update/
-[:vhs:]: https://asciinema.org/a/339304

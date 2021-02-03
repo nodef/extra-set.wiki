@@ -1,4 +1,12 @@
-Checks if set is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if set is empty.
+[:package:](https://www.npmjs.com/package/@extra-set/is-empty)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/is-empty)
+[:vhs:](https://asciinema.org/a/339332)
+[:moon:](https://www.npmjs.com/package/@extra-set/is-empty.min)
+[:scroll:](https://unpkg.com/@extra-set/is-empty/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -34,8 +42,3 @@ set.isEmpty(x);
 
 [size]: https://github.com/nodef/extra-set/wiki/size
 [isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
-[:running:]: https://npm.runkit.com/@extra-set/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-set/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-set/is-empty/
-[:vhs:]: https://asciinema.org/a/339332

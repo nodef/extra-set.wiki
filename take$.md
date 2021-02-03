@@ -1,4 +1,12 @@
-Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n values only.
+[:package:](https://www.npmjs.com/package/@extra-set/take-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/take-update)
+[:vhs:](https://asciinema.org/a/339362)
+[:moon:](https://www.npmjs.com/package/@extra-set/take-update.min)
+[:scroll:](https://unpkg.com/@extra-set/take-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
@@ -9,7 +17,7 @@ Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.take$(x, [n]);
 // x: a set (updated)
 // n: number of values (1)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -41,8 +49,3 @@ set.take$(x, 3);
 [take]: https://github.com/nodef/extra-set/wiki/take
 [take$]: https://github.com/nodef/extra-set/wiki/take$
 [drop]: https://github.com/nodef/extra-set/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-set/take-update
-[:package:]: https://www.npmjs.com/package/@extra-set/take-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/take-update.min
-[:ledger:]: https://unpkg.com/@extra-set/take-update/
-[:vhs:]: https://asciinema.org/a/339362

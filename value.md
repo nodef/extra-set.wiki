@@ -1,4 +1,12 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary value.
+[:package:](https://www.npmjs.com/package/@extra-set/value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/value)
+[:vhs:](https://asciinema.org/a/339366)
+[:moon:](https://www.npmjs.com/package/@extra-set/value.min)
+[:scroll:](https://unpkg.com/@extra-set/value/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [value], [values], [isValue].
 
@@ -32,8 +40,3 @@ set.value(x, 0.5);
 [value]: https://github.com/nodef/extra-set/wiki/value
 [values]: https://github.com/nodef/extra-set/wiki/values
 [isValue]: https://github.com/nodef/extra-set/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-set/value
-[:package:]: https://www.npmjs.com/package/@extra-set/value
-[:moon:]: https://www.npmjs.com/package/@extra-set/value.min
-[:ledger:]: https://unpkg.com/@extra-set/value/
-[:vhs:]: https://asciinema.org/a/339366

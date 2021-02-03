@@ -1,4 +1,12 @@
-Breaks set into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks set into chunks of given size.
+[:package:](https://www.npmjs.com/package/@extra-set/chunk)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/chunk)
+[:vhs:](https://asciinema.org/a/339302)
+[:moon:](https://www.npmjs.com/package/@extra-set/chunk.min)
+[:scroll:](https://unpkg.com/@extra-set/chunk/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 <br>
 
@@ -41,9 +49,3 @@ set.chunk(x, 4, 3);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-
-[:running:]: https://npm.runkit.com/@extra-set/chunk
-[:package:]: https://www.npmjs.com/package/@extra-set/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-set/chunk.min
-[:ledger:]: https://unpkg.com/@extra-set/chunk/
-[:vhs:]: https://asciinema.org/a/339302

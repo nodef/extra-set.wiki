@@ -1,4 +1,12 @@
-Lists cartesian product of sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of sets.
+[:package:](https://www.npmjs.com/package/@extra-set/cartesian-product)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/cartesian-product)
+[:vhs:](https://asciinema.org/a/340253)
+[:moon:](https://www.npmjs.com/package/@extra-set/cartesian-product.min)
+[:scroll:](https://unpkg.com/@extra-set/cartesian-product/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 <br>
 
@@ -40,9 +48,3 @@ var y = new Set([10, 20]);
 - [fast-cartesian-product: @fisker](https://www.npmjs.com/package/fast-cartesian-product)
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
-
-[:running:]: https://npm.runkit.com/@extra-set/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-set/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-set/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-set/cartesian-product/
-[:vhs:]: https://asciinema.org/a/340253

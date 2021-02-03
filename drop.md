@@ -1,4 +1,12 @@
-Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first n values.
+[:package:](https://www.npmjs.com/package/@extra-set/drop)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/drop)
+[:vhs:](https://asciinema.org/a/339312)
+[:moon:](https://www.npmjs.com/package/@extra-set/drop.min)
+[:scroll:](https://unpkg.com/@extra-set/drop/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
@@ -35,8 +43,3 @@ set.drop(x, 3);
 [drop]: https://github.com/nodef/extra-set/wiki/drop
 [drop$]: https://github.com/nodef/extra-set/wiki/drop$
 [take]: https://github.com/nodef/extra-set/wiki/take
-[:running:]: https://npm.runkit.com/@extra-set/drop
-[:package:]: https://www.npmjs.com/package/@extra-set/drop
-[:moon:]: https://www.npmjs.com/package/@extra-set/drop.min
-[:ledger:]: https://unpkg.com/@extra-set/drop/
-[:vhs:]: https://asciinema.org/a/339312

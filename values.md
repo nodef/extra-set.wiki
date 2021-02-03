@@ -1,4 +1,12 @@
-Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all values.
+[:package:](https://www.npmjs.com/package/@extra-set/values)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/values)
+[:vhs:](https://asciinema.org/a/339367)
+[:moon:](https://www.npmjs.com/package/@extra-set/values.min)
+[:scroll:](https://unpkg.com/@extra-set/values/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [value], [values], [isValue].<br>
 > Similar: [values], [entries].
@@ -29,9 +37,4 @@ var x = new Set([1, 2, 3]);
 [value]: https://github.com/nodef/extra-set/wiki/value
 [values]: https://github.com/nodef/extra-set/wiki/values
 [isValue]: https://github.com/nodef/extra-set/wiki/isValue
-[:running:]: https://npm.runkit.com/@extra-set/values
-[:package:]: https://www.npmjs.com/package/@extra-set/values
-[:moon:]: https://www.npmjs.com/package/@extra-set/values.min
-[:ledger:]: https://unpkg.com/@extra-set/values/
-[:vhs:]: https://asciinema.org/a/339367
 [entries]: https://github.com/nodef/extra-set/wiki/entries

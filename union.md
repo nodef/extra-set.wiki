@@ -1,4 +1,12 @@
-Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in any set.
+[:package:](https://www.npmjs.com/package/@extra-set/union)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/union)
+[:vhs:](https://asciinema.org/a/339365)
+[:moon:](https://www.npmjs.com/package/@extra-set/union.min)
+[:scroll:](https://unpkg.com/@extra-set/union/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -46,8 +54,3 @@ set.union(x, y);
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/union
-[:package:]: https://www.npmjs.com/package/@extra-set/union
-[:moon:]: https://www.npmjs.com/package/@extra-set/union.min
-[:ledger:]: https://unpkg.com/@extra-set/union/
-[:vhs:]: https://asciinema.org/a/339365

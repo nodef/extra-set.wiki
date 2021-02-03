@@ -1,4 +1,12 @@
-Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in both sets.
+[:package:](https://www.npmjs.com/package/@extra-set/intersection)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/intersection)
+[:vhs:](https://asciinema.org/a/339329)
+[:moon:](https://www.npmjs.com/package/@extra-set/intersection.min)
+[:scroll:](https://unpkg.com/@extra-set/intersection/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -33,14 +41,9 @@ set.intersection(x, y);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:package:]: https://www.npmjs.com/package/@extra-set/intersection
-[:moon:]: https://www.npmjs.com/package/@extra-set/intersection.min
-[:ledger:]: https://unpkg.com/@extra-set/intersection/
-[:running:]: https://npm.runkit.com/@extra-set/intersection
 [intersection]: https://github.com/nodef/extra-set/wiki/intersection
 [intersection$]: https://github.com/nodef/extra-set/wiki/intersection$
 [union]: https://github.com/nodef/extra-set/wiki/union
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/339329

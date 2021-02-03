@@ -1,4 +1,12 @@
-Checks if sets have no common values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if sets have no common values.
+[:package:](https://www.npmjs.com/package/@extra-set/is-disjoint)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/is-disjoint)
+[:vhs:](https://asciinema.org/a/339331)
+[:moon:](https://www.npmjs.com/package/@extra-set/is-disjoint.min)
+[:scroll:](https://unpkg.com/@extra-set/is-disjoint/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -37,8 +45,3 @@ set.isDisjoint(x, y);
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/is-disjoint
-[:package:]: https://www.npmjs.com/package/@extra-set/is-disjoint
-[:moon:]: https://www.npmjs.com/package/@extra-set/is-disjoint.min
-[:ledger:]: https://unpkg.com/@extra-set/is-disjoint/
-[:vhs:]: https://asciinema.org/a/339331

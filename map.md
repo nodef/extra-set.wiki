@@ -1,4 +1,12 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Updates values based on map function.
+[:package:](https://www.npmjs.com/package/@extra-set/map)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/map)
+[:vhs:](https://asciinema.org/a/339338)
+[:moon:](https://www.npmjs.com/package/@extra-set/map.min)
+[:scroll:](https://unpkg.com/@extra-set/map/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -38,8 +46,3 @@ set.map(x, v => v * 2);
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-set/map
-[:package:]: https://www.npmjs.com/package/@extra-set/map
-[:moon:]: https://www.npmjs.com/package/@extra-set/map.min
-[:ledger:]: https://unpkg.com/@extra-set/map/
-[:vhs:]: https://asciinema.org/a/339338

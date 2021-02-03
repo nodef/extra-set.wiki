@@ -1,4 +1,12 @@
-Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first value passing a test.
+[:package:](https://www.npmjs.com/package/@extra-set/scan-until)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/scan-until)
+[:vhs:](https://asciinema.org/a/339352)
+[:moon:](https://www.npmjs.com/package/@extra-set/scan-until.min)
+[:scroll:](https://unpkg.com/@extra-set/scan-until/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [scanWhile], [scanUntil].
 
@@ -33,8 +41,3 @@ set.scanUntil(x, v => v % 8 === 0);
 
 [scanWhile]: https://github.com/nodef/extra-set/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-set/wiki/scanUntil
-[:running:]: https://npm.runkit.com/@extra-set/scan-until
-[:package:]: https://www.npmjs.com/package/@extra-set/scan-until
-[:moon:]: https://www.npmjs.com/package/@extra-set/scan-until.min
-[:ledger:]: https://unpkg.com/@extra-set/scan-until/
-[:vhs:]: https://asciinema.org/a/339352

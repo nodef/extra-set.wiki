@@ -1,4 +1,12 @@
-Gives values of set not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values of set not present in another.
+[:package:](https://www.npmjs.com/package/@extra-set/difference-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/difference-update)
+[:vhs:](https://asciinema.org/a/339308)
+[:moon:](https://www.npmjs.com/package/@extra-set/difference-update.min)
+[:scroll:](https://unpkg.com/@extra-set/difference-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -9,7 +17,7 @@ Gives values of set not present in another. [:running:] [:vhs:] [:package:] [:mo
 set.difference$(x, y);
 // x: a set (updated)
 // y: another set
-// --> x
+// → x
 ```
 
 ```javascript
@@ -49,8 +57,3 @@ set.difference$(x, y);
 [intersection]: https://github.com/nodef/extra-set/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/difference-update
-[:package:]: https://www.npmjs.com/package/@extra-set/difference-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/difference-update.min
-[:ledger:]: https://unpkg.com/@extra-set/difference-update/
-[:vhs:]: https://asciinema.org/a/339308

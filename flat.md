@@ -1,4 +1,12 @@
-Flattens nested set to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested set to given depth.
+[:package:](https://www.npmjs.com/package/@extra-set/flat)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/flat)
+[:vhs:](https://asciinema.org/a/339323)
+[:moon:](https://www.npmjs.com/package/@extra-set/flat.min)
+[:scroll:](https://unpkg.com/@extra-set/flat/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [flat], [flatMap].
 
@@ -43,8 +51,3 @@ set.flat(x, 2);
 
 [flat]: https://github.com/nodef/extra-set/wiki/flat
 [flatMap]: https://github.com/nodef/extra-set/wiki/flatMap
-[:running:]: https://npm.runkit.com/@extra-set/flat
-[:package:]: https://www.npmjs.com/package/@extra-set/flat
-[:moon:]: https://www.npmjs.com/package/@extra-set/flat.min
-[:ledger:]: https://unpkg.com/@extra-set/flat/
-[:vhs:]: https://asciinema.org/a/339323

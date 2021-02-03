@@ -1,4 +1,12 @@
-Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes first value.
+[:package:](https://www.npmjs.com/package/@extra-set/shift)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/shift)
+[:vhs:](https://asciinema.org/a/339355)
+[:moon:](https://www.npmjs.com/package/@extra-set/shift.min)
+[:scroll:](https://unpkg.com/@extra-set/shift/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [shift], [shift$].
 
@@ -32,8 +40,3 @@ set.shift(x);
 
 [shift]: https://github.com/nodef/extra-set/wiki/shift
 [shift$]: https://github.com/nodef/extra-set/wiki/shift$
-[:running:]: https://npm.runkit.com/@extra-set/shift
-[:package:]: https://www.npmjs.com/package/@extra-set/shift
-[:moon:]: https://www.npmjs.com/package/@extra-set/shift.min
-[:ledger:]: https://unpkg.com/@extra-set/shift/
-[:vhs:]: https://asciinema.org/a/339355

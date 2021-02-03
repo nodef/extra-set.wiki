@@ -1,4 +1,12 @@
-Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest entry.
+[:package:](https://www.npmjs.com/package/@extra-set/min)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/min)
+[:vhs:](https://asciinema.org/a/339340)
+[:moon:](https://www.npmjs.com/package/@extra-set/min.min)
+[:scroll:](https://unpkg.com/@extra-set/min/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ set.min(x, [fc], [fm]);
 // x:  a set
 // fc: compare function (a, b)
 // fm: map function (v, v, x)
-// --> [value, value]
+// → [value, value]
 ```
 
 ```javascript
@@ -38,8 +46,3 @@ set.min(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-set/wiki/min
 [max]: https://github.com/nodef/extra-set/wiki/max
 [range]: https://github.com/nodef/extra-set/wiki/range
-[:running:]: https://npm.runkit.com/@extra-set/min
-[:package:]: https://www.npmjs.com/package/@extra-set/min
-[:moon:]: https://www.npmjs.com/package/@extra-set/min.min
-[:ledger:]: https://unpkg.com/@extra-set/min/
-[:vhs:]: https://asciinema.org/a/339340

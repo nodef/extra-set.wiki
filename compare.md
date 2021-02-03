@@ -1,4 +1,12 @@
-Compares two sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two sets.
+[:package:](https://www.npmjs.com/package/@extra-set/compare)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/compare)
+[:vhs:](https://asciinema.org/a/339303)
+[:moon:](https://www.npmjs.com/package/@extra-set/compare.min)
+[:scroll:](https://unpkg.com/@extra-set/compare/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -8,7 +16,7 @@ Compares two sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.compare(x, y);
 // x: a set
 // y: another set
-// --> x=y: 0, otherwise: -ve/+ve
+// → x=y: 0, otherwise: -ve/+ve
 ```
 
 ```javascript
@@ -40,8 +48,3 @@ set.compare(x, y);
 
 [compare]: https://github.com/nodef/extra-set/wiki/compare
 [isEqual]: https://github.com/nodef/extra-set/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-set/compare
-[:package:]: https://www.npmjs.com/package/@extra-set/compare
-[:moon:]: https://www.npmjs.com/package/@extra-set/compare.min
-[:ledger:]: https://unpkg.com/@extra-set/compare/
-[:vhs:]: https://asciinema.org/a/339303

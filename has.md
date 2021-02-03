@@ -1,4 +1,12 @@
-Checks if set has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if set has a value.
+[:package:](https://www.npmjs.com/package/@extra-set/has)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/has)
+[:vhs:](https://asciinema.org/a/343633)
+[:moon:](https://www.npmjs.com/package/@extra-set/has.min)
+[:scroll:](https://unpkg.com/@extra-set/has/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [value], [values], [has].
@@ -35,8 +43,3 @@ set.has(x, 4);
 [hasSubset]: https://github.com/nodef/extra-set/wiki/hasSubset
 [value]: https://github.com/nodef/extra-set/wiki/value
 [values]: https://github.com/nodef/extra-set/wiki/values
-[:running:]: https://npm.runkit.com/@extra-set/has
-[:vhs:]: https://asciinema.org/a/343633
-[:package:]: https://www.npmjs.com/package/@extra-set/has
-[:moon:]: https://www.npmjs.com/package/@extra-set/has.min
-[:ledger:]: https://unpkg.com/@extra-set/has/

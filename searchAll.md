@@ -1,4 +1,12 @@
-Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds values passing a test.
+[:package:](https://www.npmjs.com/package/@extra-set/search-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/search-all)
+[:vhs:](https://asciinema.org/a/340258)
+[:moon:](https://www.npmjs.com/package/@extra-set/search-all.min)
+[:scroll:](https://unpkg.com/@extra-set/search-all/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [search], [searchAll].
 
@@ -31,12 +39,5 @@ set.searchAll(x, v => v % 8 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[scanWhile]: https://github.com/nodef/extra-set/wiki/scanWhile
-[scanUntil]: https://github.com/nodef/extra-set/wiki/scanUntil
 [search]: https://github.com/nodef/extra-set/wiki/search
 [searchAll]: https://github.com/nodef/extra-set/wiki/searchAll
-[:running:]: https://npm.runkit.com/@extra-set/search-all
-[:vhs:]: https://asciinema.org/a/340258
-[:package:]: https://www.npmjs.com/package/@extra-set/search-all
-[:moon:]: https://www.npmjs.com/package/@extra-set/search-all.min
-[:ledger:]: https://unpkg.com/@extra-set/search-all/

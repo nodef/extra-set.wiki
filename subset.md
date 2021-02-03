@@ -1,4 +1,12 @@
-Picks an arbitrary subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary subset.
+[:package:](https://www.npmjs.com/package/@extra-set/subset)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/subset)
+[:vhs:](https://asciinema.org/a/339358)
+[:moon:](https://www.npmjs.com/package/@extra-set/subset.min)
+[:scroll:](https://unpkg.com/@extra-set/subset/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [subset], [subsets], [isSubset].
 
@@ -46,8 +54,3 @@ set.subset(x, 2, 0.3);
 [subset]: https://github.com/nodef/extra-set/wiki/subset
 [subsets]: https://github.com/nodef/extra-set/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-set/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-set/subset
-[:package:]: https://www.npmjs.com/package/@extra-set/subset
-[:moon:]: https://www.npmjs.com/package/@extra-set/subset.min
-[:ledger:]: https://unpkg.com/@extra-set/subset/
-[:vhs:]: https://asciinema.org/a/339358

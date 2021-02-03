@@ -1,4 +1,12 @@
-Checks if set has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if set has a subset.
+[:package:](https://www.npmjs.com/package/@extra-set/has-subset)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/has-subset)
+[:vhs:](https://asciinema.org/a/343634)
+[:moon:](https://www.npmjs.com/package/@extra-set/has-subset.min)
+[:scroll:](https://unpkg.com/@extra-set/has-subset/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [subset], [subsets], [hasSubset].
@@ -37,8 +45,3 @@ set.hasSubset(x, y);
 [hasSubset]: https://github.com/nodef/extra-set/wiki/hasSubset
 [subset]: https://github.com/nodef/extra-set/wiki/subset
 [subsets]: https://github.com/nodef/extra-set/wiki/subsets
-[:running:]: https://npm.runkit.com/@extra-set/has-subset
-[:vhs:]: https://asciinema.org/a/343634
-[:package:]: https://www.npmjs.com/package/@extra-set/has-subset
-[:moon:]: https://www.npmjs.com/package/@extra-set/has-subset.min
-[:ledger:]: https://unpkg.com/@extra-set/has-subset/

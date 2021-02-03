@@ -1,4 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by similarity.
+[:package:](https://www.npmjs.com/package/@extra-set/partition-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/partition-as)
+[:vhs:](https://asciinema.org/a/339342)
+[:moon:](https://www.npmjs.com/package/@extra-set/partition-as.min)
+[:scroll:](https://unpkg.com/@extra-set/partition-as/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [partition], [partitionAs].
 
@@ -36,8 +44,3 @@ set.partitionAs(x, v => v % 3);
 
 [partition]: https://github.com/nodef/extra-set/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-set/wiki/partitionAs
-[:running:]: https://npm.runkit.com/@extra-set/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-set/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-set/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-set/partition-as/
-[:vhs:]: https://asciinema.org/a/339342

@@ -1,4 +1,12 @@
-Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Calls a function for each value.
+[:package:](https://www.npmjs.com/package/@extra-set/for-each)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/for-each)
+[:vhs:](https://asciinema.org/a/339325)
+[:moon:](https://www.npmjs.com/package/@extra-set/for-each.min)
+[:scroll:](https://unpkg.com/@extra-set/for-each/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 <br>
 
@@ -29,9 +37,3 @@ set.forEach(x, v => console.log(v));
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
 - [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
-
-[:running:]: https://npm.runkit.com/@extra-set/for-each
-[:package:]: https://www.npmjs.com/package/@extra-set/for-each
-[:moon:]: https://www.npmjs.com/package/@extra-set/for-each.min
-[:ledger:]: https://unpkg.com/@extra-set/for-each/
-[:vhs:]: https://asciinema.org/a/339325

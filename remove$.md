@@ -1,4 +1,12 @@
-Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Deletes a value.
+[:package:](https://www.npmjs.com/package/@extra-set/remove-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/remove-update)
+[:vhs:](https://asciinema.org/a/339349)
+[:moon:](https://www.npmjs.com/package/@extra-set/remove-update.min)
+[:scroll:](https://unpkg.com/@extra-set/remove-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
@@ -9,7 +17,7 @@ Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 set.remove$(x, v);
 // x: a set (updated)
 // v: value
-// --> x
+// → x
 ```
 
 ```javascript
@@ -40,8 +48,3 @@ set.remove$(x, 8);
 [remove$]: https://github.com/nodef/extra-set/wiki/remove$
 [get]: https://github.com/nodef/extra-set/wiki/get
 [set]: https://github.com/nodef/extra-set/wiki/set
-[:running:]: https://npm.runkit.com/@extra-set/remove-update
-[:package:]: https://www.npmjs.com/package/@extra-set/remove-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/remove-update.min
-[:ledger:]: https://unpkg.com/@extra-set/remove-update/
-[:vhs:]: https://asciinema.org/a/339349

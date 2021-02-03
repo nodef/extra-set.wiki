@@ -1,4 +1,12 @@
-Gets size of set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of set.
+[:package:](https://www.npmjs.com/package/@extra-set/length)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/length)
+[:vhs:](https://asciinema.org/a/339336)
+[:moon:](https://www.npmjs.com/package/@extra-set/length.min)
+[:scroll:](https://unpkg.com/@extra-set/length/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -28,8 +36,3 @@ set.length(x);
 
 [size]: https://github.com/nodef/extra-set/wiki/size
 [isEmpty]: https://github.com/nodef/extra-set/wiki/isEmpty
-[:running:]: https://npm.runkit.com/@extra-set/length
-[:package:]: https://www.npmjs.com/package/@extra-set/length
-[:moon:]: https://www.npmjs.com/package/@extra-set/length.min
-[:ledger:]: https://unpkg.com/@extra-set/length/
-[:vhs:]: https://asciinema.org/a/339336

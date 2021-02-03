@@ -1,4 +1,12 @@
-Gives values of set not present in others. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values of set not present in others.
+[:package:](https://www.npmjs.com/package/@extra-set/difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/difference)
+[:vhs:](https://asciinema.org/a/339309)
+[:moon:](https://www.npmjs.com/package/@extra-set/difference.min)
+[:scroll:](https://unpkg.com/@extra-set/difference/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -44,8 +52,3 @@ set.difference(x, y);
 [intersection]: https://github.com/nodef/extra-set/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/difference
-[:package:]: https://www.npmjs.com/package/@extra-set/difference
-[:moon:]: https://www.npmjs.com/package/@extra-set/difference.min
-[:ledger:]: https://unpkg.com/@extra-set/difference/
-[:vhs:]: https://asciinema.org/a/339309

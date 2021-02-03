@@ -1,4 +1,12 @@
-Gets set without given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set without given values.
+[:package:](https://www.npmjs.com/package/@extra-set/reject-at-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/reject-at-update)
+[:vhs:](https://asciinema.org/a/339347)
+[:moon:](https://www.npmjs.com/package/@extra-set/reject-at-update.min)
+[:scroll:](https://unpkg.com/@extra-set/reject-at-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -9,7 +17,7 @@ Gets set without given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 set.rejectAt$(x, vs);
 // x:  a set (updated)
 // vs: values
-// --> x
+// → x
 ```
 
 ```javascript
@@ -55,8 +63,3 @@ set.rejectAt$(x, [4, 6]);
 [filter]: https://github.com/nodef/extra-set/wiki/filter
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [reject]: https://github.com/nodef/extra-set/wiki/reject
-[:running:]: https://npm.runkit.com/@extra-set/reject-at-update
-[:package:]: https://www.npmjs.com/package/@extra-set/reject-at-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/reject-at-update.min
-[:ledger:]: https://unpkg.com/@extra-set/reject-at-update/
-[:vhs:]: https://asciinema.org/a/339347

@@ -1,4 +1,12 @@
-Gives values not present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values not present in both sets.
+[:package:](https://www.npmjs.com/package/@extra-set/symmetric-difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/symmetric-difference)
+[:vhs:](https://asciinema.org/a/340260)
+[:moon:](https://www.npmjs.com/package/@extra-set/symmetric-difference.min)
+[:scroll:](https://unpkg.com/@extra-set/symmetric-difference/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -51,9 +59,4 @@ set.symmetricDifference(x, y);
 [difference]: https://github.com/nodef/extra-set/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-set/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-set/wiki/isDisjoint
-[:running:]: https://npm.runkit.com/@extra-set/symmetric-difference
-[:package:]: https://www.npmjs.com/package/@extra-set/symmetric-difference
-[:moon:]: https://www.npmjs.com/package/@extra-set/symmetric-difference.min
-[:ledger:]: https://unpkg.com/@extra-set/symmetric-difference/
 [symmetricDifference$]: https://github.com/nodef/extra-set/wiki/symmetricDifference$
-[:vhs:]: https://asciinema.org/a/340260

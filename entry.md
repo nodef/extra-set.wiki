@@ -1,4 +1,12 @@
-Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary entry.
+[:package:](https://www.npmjs.com/package/@extra-set/entry)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/entry)
+[:vhs:](https://asciinema.org/a/339314)
+[:moon:](https://www.npmjs.com/package/@extra-set/entry.min)
+[:scroll:](https://unpkg.com/@extra-set/entry/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [entry], [entries], [isEntry].
 
@@ -32,8 +40,3 @@ set.entry(x, 0.5);
 [entry]: https://github.com/nodef/extra-set/wiki/entry
 [entries]: https://github.com/nodef/extra-set/wiki/entries
 [isEntry]: https://github.com/nodef/extra-set/wiki/isEntry
-[:running:]: https://npm.runkit.com/@extra-set/entry
-[:package:]: https://www.npmjs.com/package/@extra-set/entry
-[:moon:]: https://www.npmjs.com/package/@extra-set/entry.min
-[:ledger:]: https://unpkg.com/@extra-set/entry/
-[:vhs:]: https://asciinema.org/a/339314

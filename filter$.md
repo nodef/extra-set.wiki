@@ -1,4 +1,12 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-set/filter-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/filter-update)
+[:vhs:](https://asciinema.org/a/339317)
+[:moon:](https://www.npmjs.com/package/@extra-set/filter-update.min)
+[:scroll:](https://unpkg.com/@extra-set/filter-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -9,7 +17,7 @@ Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 set.filter$(x, ft);
 // x:  a set (updated)
 // ft: test function (v, v, x)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -55,8 +63,3 @@ set.filter$(x, v => v % 2 === 0);
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [reject]: https://github.com/nodef/extra-set/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-set/filter-update
-[:package:]: https://www.npmjs.com/package/@extra-set/filter-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/filter-update.min
-[:ledger:]: https://unpkg.com/@extra-set/filter-update/
-[:vhs:]: https://asciinema.org/a/339317

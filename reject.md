@@ -1,4 +1,12 @@
-Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-set/reject)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/reject)
+[:vhs:](https://asciinema.org/a/339346)
+[:moon:](https://www.npmjs.com/package/@extra-set/reject.min)
+[:scroll:](https://unpkg.com/@extra-set/reject/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [reject], [reject$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -50,8 +58,3 @@ set.reject(x, v => v % 2 === 0);
 [filter]: https://github.com/nodef/extra-set/wiki/filter
 [filterAt]: https://github.com/nodef/extra-set/wiki/filterAt
 [rejectAt]: https://github.com/nodef/extra-set/wiki/rejectAt
-[:running:]: https://npm.runkit.com/@extra-set/reject
-[:package:]: https://www.npmjs.com/package/@extra-set/reject
-[:moon:]: https://www.npmjs.com/package/@extra-set/reject.min
-[:ledger:]: https://unpkg.com/@extra-set/reject/
-[:vhs:]: https://asciinema.org/a/339346

@@ -1,4 +1,12 @@
-Gets set without the first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets set without the first value.
+[:package:](https://www.npmjs.com/package/@extra-set/tail)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/tail)
+[:vhs:](https://asciinema.org/a/339361)
+[:moon:](https://www.npmjs.com/package/@extra-set/tail.min)
+[:scroll:](https://unpkg.com/@extra-set/tail/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [head], [tail].
 
@@ -32,8 +40,3 @@ set.tail(x);
 
 [head]: https://github.com/nodef/extra-set/wiki/head
 [tail]: https://github.com/nodef/extra-set/wiki/tail
-[:running:]: https://npm.runkit.com/@extra-set/tail
-[:package:]: https://www.npmjs.com/package/@extra-set/tail
-[:moon:]: https://www.npmjs.com/package/@extra-set/tail.min
-[:ledger:]: https://unpkg.com/@extra-set/tail/
-[:vhs:]: https://asciinema.org/a/339361

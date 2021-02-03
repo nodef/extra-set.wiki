@@ -1,4 +1,12 @@
-Creates set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates set from iterable.
+[:package:](https://www.npmjs.com/package/@extra-set/from-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/from-update)
+[:vhs:](https://asciinema.org/a/340254)
+[:moon:](https://www.npmjs.com/package/@extra-set/from-update.min)
+[:scroll:](https://unpkg.com/@extra-set/from-update/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [from], [from$].
 
@@ -34,9 +42,4 @@ x;
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [from]: https://github.com/nodef/extra-set/wiki/from
-[:running:]: https://npm.runkit.com/@extra-set/from-update
-[:vhs:]: https://asciinema.org/a/340254
-[:package:]: https://www.npmjs.com/package/@extra-set/from-update
-[:moon:]: https://www.npmjs.com/package/@extra-set/from-update.min
-[:ledger:]: https://unpkg.com/@extra-set/from-update/
 [from$]: https://github.com/nodef/extra-set/wiki/from$

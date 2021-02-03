@@ -1,4 +1,12 @@
-Appends values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends values from sets.
+[:package:](https://www.npmjs.com/package/@extra-set/concat)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/concat)
+[:vhs:](https://asciinema.org/a/339305)
+[:moon:](https://www.npmjs.com/package/@extra-set/concat.min)
+[:scroll:](https://unpkg.com/@extra-set/concat/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [concat], [concat$].
 
@@ -33,8 +41,3 @@ set.concat(x, y, z);
 
 [concat]: https://github.com/nodef/extra-set/wiki/concat
 [concat$]: https://github.com/nodef/extra-set/wiki/concat$
-[:running:]: https://npm.runkit.com/@extra-set/concat
-[:package:]: https://www.npmjs.com/package/@extra-set/concat
-[:moon:]: https://www.npmjs.com/package/@extra-set/concat.min
-[:ledger:]: https://unpkg.com/@extra-set/concat/
-[:vhs:]: https://asciinema.org/a/339305

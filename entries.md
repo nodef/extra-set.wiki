@@ -1,4 +1,12 @@
-Lists all value-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all value-value pairs.
+[:package:](https://www.npmjs.com/package/@extra-set/entries)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
+[:running:](https://npm.runkit.com/@extra-set/entries)
+[:vhs:](https://asciinema.org/a/339313)
+[:moon:](https://www.npmjs.com/package/@extra-set/entries.min)
+[:scroll:](https://unpkg.com/@extra-set/entries/)
+[:newspaper:](https://nodef.github.io/extra-set/)
+[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Similar: [entry], [entries].<br>
 > Similar: [values], [entries].
@@ -28,9 +36,4 @@ var x = new Set([1, 2, 3]);
 
 [values]: https://github.com/nodef/extra-set/wiki/values
 [entries]: https://github.com/nodef/extra-set/wiki/entries
-[:running:]: https://npm.runkit.com/@extra-set/entries
-[:package:]: https://www.npmjs.com/package/@extra-set/entries
-[:moon:]: https://www.npmjs.com/package/@extra-set/entries.min
-[:ledger:]: https://unpkg.com/@extra-set/entries/
-[:vhs:]: https://asciinema.org/a/339313
 [entry]: https://github.com/nodef/extra-set/wiki/entry
