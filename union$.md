@@ -21,15 +21,15 @@ set.union$(x, y);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3]);
 var y = new Set([2, 3, 4]);
 set.union$(x, y);
-// set(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
+// set(4) { "a" => 1, "b" => 2, "c" => 3, "d" => 40 }
 
 x;
-// set(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
+// set(4) { "a" => 1, "b" => 2, "c" => 3, "d" => 40 }
 ```
 
 <br>

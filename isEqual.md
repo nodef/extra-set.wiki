@@ -19,7 +19,7 @@ set.isEqual(x, y);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2]);
 var y = new Set([1, 2]);

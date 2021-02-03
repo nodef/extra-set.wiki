@@ -16,7 +16,7 @@ set.is(v);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 set.is(new Set([1, 2]));
 // true

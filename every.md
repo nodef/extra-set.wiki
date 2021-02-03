@@ -19,7 +19,7 @@ set.every(x, [ft]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, -3, -4]);
 set.every(x, v => v > 0);

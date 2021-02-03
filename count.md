@@ -19,7 +19,7 @@ set.count(x, ft);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.count(x, v => v % 2 === 1);

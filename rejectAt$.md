@@ -21,7 +21,7 @@ set.rejectAt$(x, vs);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.rejectAt$(x, [1, 3, 5]);

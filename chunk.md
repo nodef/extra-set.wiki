@@ -18,7 +18,7 @@ set.chunk(x, [n], [s]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3, 4, 5, 6, 7, 8]);
 set.chunk(x, 3);

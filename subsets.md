@@ -19,7 +19,7 @@ set.subsets(x, [n]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2]);
 [...set.subsets(x)];

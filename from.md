@@ -19,7 +19,7 @@ set.from(vs, [fm]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var vs = [1, 2, 3, 4];
 set.from(vs);

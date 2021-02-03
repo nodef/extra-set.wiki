@@ -18,7 +18,7 @@ set.from$(vs);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var vs = [1, 2, 3];
 set.from$(vs);

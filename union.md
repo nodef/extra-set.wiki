@@ -20,7 +20,7 @@ set.union(x, y);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3]);
 var y = new Set([2, 3, 4]);

@@ -21,7 +21,7 @@ set.drop$(x, [n]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.drop$(x, 2);

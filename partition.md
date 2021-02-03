@@ -20,7 +20,7 @@ set.partition(x, ft);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2, 3, 4]);
 set.partition(x, v => v % 2 == 0);

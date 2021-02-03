@@ -20,7 +20,7 @@ set.concat$(x, ...ys);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([1, 2]);
 var y = new Set([3, 4]);

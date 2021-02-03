@@ -20,7 +20,7 @@ set.remove(x, v);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([2, 4, 6, 8]);
 set.remove(x, 4);

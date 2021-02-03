@@ -20,7 +20,7 @@ set.flatMap(x, [fm], [ft]);
 ```
 
 ```javascript
-const set = require('extra-set');
+const set = require("extra-set");
 
 var x = new Set([
   new Set([1, 2]),
