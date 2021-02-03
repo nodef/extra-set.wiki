@@ -2,6 +2,8 @@ Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [subset], [subsets], [isSubset].
 
+<br>
+
 ```javascript
 set.subsets(x, [n]);
 // x: a set
@@ -29,7 +31,11 @@ var x = new Set([1, 2, 3]);
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 - [@thi.ng/associative: @thi-ng](https://www.npmjs.com/package/@thi.ng/associative)

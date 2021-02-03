@@ -1,5 +1,7 @@
 Joins values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 set.join(x, [sep]);
 // x:   a set
@@ -17,7 +19,11 @@ set.join(x, ', ');
 // '1, 2, 3'
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 

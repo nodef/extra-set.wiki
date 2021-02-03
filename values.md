@@ -3,6 +3,8 @@ Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].<br>
 > Similar: [values], [entries].
 
+<br>
+
 ```javascript
 set.values(x);
 // x: a set
@@ -16,7 +18,11 @@ var x = new Set([1, 2, 3]);
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 

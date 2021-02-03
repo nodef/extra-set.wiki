@@ -3,6 +3,8 @@ Checks if set has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [subset], [subsets], [hasSubset].
 
+<br>
+
 ```javascript
 set.hasSubset(x, y);
 // x: a set
@@ -22,7 +24,11 @@ set.hasSubset(x, y);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)

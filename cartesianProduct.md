@@ -1,5 +1,7 @@
 Lists cartesian product of sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 set.cartesianProduct(xs, fn);
 // xs: sets
@@ -25,7 +27,11 @@ var y = new Set([10, 20]);
 // [ 10, 20, 10, 20, 10, 20 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.cartesianProduct: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
 - [List-Extra.cartesianProduct: elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)

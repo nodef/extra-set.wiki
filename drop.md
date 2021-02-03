@@ -3,6 +3,8 @@ Removes first n values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [drop$].<br>
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 set.drop(x, [n]);
 // x: a set
@@ -20,7 +22,11 @@ set.drop(x, 3);
 // Set(2) { 4, 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

@@ -2,6 +2,8 @@ Flattens nested set, using map function. [:running:] [:vhs:] [:package:] [:moon:
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 set.flatMap(x, [fm], [ft]);
 // x:  a nested set
@@ -26,7 +28,11 @@ set.flatMap(x, v => set.flat(v));
 // Set(5) { 1, 2, 3, 4, 5 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

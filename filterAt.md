@@ -3,6 +3,8 @@ Gets set with given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 set.filterAt(x, vs);
 // x:  a set
@@ -20,7 +22,11 @@ set.filterAt(x, [4, 6]);
 // Set(1) { 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

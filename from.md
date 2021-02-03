@@ -2,6 +2,8 @@ Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$].
 
+<br>
+
 ```javascript
 set.from(vs, [fm]);
 // vs: values
@@ -19,7 +21,11 @@ set.from(vs, v => v % 2);
 // Set(2) { 1, 0 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 

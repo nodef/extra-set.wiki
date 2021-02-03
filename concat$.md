@@ -2,6 +2,8 @@ Appends values from sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [concat], [concat$].
 
+<br>
+
 ```javascript
 set.concat$(x, ...ys);
 // x:  a set (updated)
@@ -26,7 +28,11 @@ set.concat$(x, y, z);
 // Set(6) { 1, 2, 3, 4, 40, 50 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)

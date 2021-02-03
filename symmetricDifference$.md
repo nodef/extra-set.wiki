@@ -3,6 +3,8 @@ Gives values not present in both sets. [:running:] [:vhs:] [:package:] [:moon:] 
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 set.symmetricDifference$(x, y);
 // x: a set (updated)
@@ -27,7 +29,11 @@ set.symmetricDifference$(x, y);
 // Set(5) { 1, 2, 3, 5, 6 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

@@ -2,6 +2,8 @@ Checks if sets have no common values. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 set.isDisjoint(x, y);
 // x: a set
@@ -21,7 +23,11 @@ set.isDisjoint(x, y);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)

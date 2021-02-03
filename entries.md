@@ -3,6 +3,8 @@ Lists all value-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries].<br>
 > Similar: [values], [entries].
 
+<br>
+
 ```javascript
 set.entries(x);
 // x: a set
@@ -16,7 +18,11 @@ var x = new Set([1, 2, 3]);
 // [ [ 1, 1 ], [ 2, 2 ], [ 3, 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 

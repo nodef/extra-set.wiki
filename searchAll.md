@@ -2,6 +2,8 @@ Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [search], [searchAll].
 
+<br>
+
 ```javascript
 set.searchAll(x, ft);
 // x:  a set
@@ -19,7 +21,11 @@ set.searchAll(x, v => v % 8 === 0);
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

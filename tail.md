@@ -2,6 +2,8 @@ Gets set without the first value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 
 > Similar: [head], [tail].
 
+<br>
+
 ```javascript
 set.tail(x);
 // x: a set
@@ -19,7 +21,11 @@ set.tail(x);
 // Set(0) {}
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)

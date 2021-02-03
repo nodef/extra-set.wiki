@@ -3,6 +3,8 @@ Checks if set has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [value], [values], [has].
 
+<br>
+
 ```javascript
 set.has(x, v);
 // x: a set
@@ -20,7 +22,11 @@ set.has(x, 4);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)

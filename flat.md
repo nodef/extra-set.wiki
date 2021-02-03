@@ -2,6 +2,8 @@ Flattens nested set to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 set.flat(x, [n], [fm], [ft]);
 // x:  a nested set
@@ -27,7 +29,11 @@ set.flat(x, 2);
 // Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

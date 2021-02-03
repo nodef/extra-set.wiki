@@ -2,6 +2,8 @@ Compares two sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [compare], [isEqual].
 
+<br>
+
 ```javascript
 set.compare(x, y);
 // x: a set
@@ -26,7 +28,11 @@ set.compare(x, y);
 // 1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [String.prototype.localeCompare: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)

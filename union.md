@@ -3,6 +3,8 @@ Gives values present in any set. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 set.union(x, y);
 // x: a set
@@ -18,7 +20,11 @@ set.union(x, y);
 // Set(4) { 1, 2, 3, 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

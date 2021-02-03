@@ -3,6 +3,8 @@ Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 set.remove(x, v);
 // x: a set
@@ -20,7 +22,11 @@ set.remove(x, 8);
 // Set(3) { 2, 4, 6 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

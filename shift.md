@@ -2,6 +2,8 @@ Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [shift], [shift$].
 
+<br>
+
 ```javascript
 set.shift(x);
 // x: a set
@@ -19,7 +21,11 @@ set.shift(x);
 // Set(3) { 2, 3, 4 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

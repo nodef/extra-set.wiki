@@ -3,6 +3,8 @@ Finds a value passing s test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 
+<br>
+
 ```javascript
 set.find(x, ft);
 // x:  a set
@@ -20,7 +22,11 @@ set.find(x, v => v % 8 === 0);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)

@@ -2,6 +2,8 @@ Gets size of set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [size], [isEmpty].
 
+<br>
+
 ```javascript
 set.size(x);
 // x: a set
@@ -15,7 +17,11 @@ set.size(x);
 // 3
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)

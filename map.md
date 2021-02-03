@@ -3,6 +3,8 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
+<br>
+
 ```javascript
 set.map(x, ft);
 // x:  a set
@@ -17,7 +19,11 @@ set.map(x, v => v * 2);
 // Set(4) { 2, 4, 6, 8 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
 - [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)

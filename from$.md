@@ -2,6 +2,8 @@ Creates set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$].
 
+<br>
+
 ```javascript
 set.from$(vs);
 // vs: iterable (updatable if set)
@@ -23,7 +25,11 @@ x;
 // Set(2) { 1, 2 }
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
