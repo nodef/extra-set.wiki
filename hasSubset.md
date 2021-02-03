@@ -1,4 +1,5 @@
 Checks if set has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [subset], [subsets], [hasSubset].
 

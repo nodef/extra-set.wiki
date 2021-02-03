@@ -1,4 +1,5 @@
 Deletes a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 

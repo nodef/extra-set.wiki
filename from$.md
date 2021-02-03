@@ -1,4 +1,5 @@
 Creates set from iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [from$].
 
 ```javascript

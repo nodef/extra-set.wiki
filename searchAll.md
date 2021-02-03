@@ -1,4 +1,5 @@
 Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [search], [searchAll].
 
 ```javascript

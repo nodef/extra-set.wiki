@@ -1,4 +1,5 @@
 Finds first value not passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript

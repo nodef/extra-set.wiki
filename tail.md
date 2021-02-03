@@ -1,4 +1,5 @@
 Gets set without the first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [head], [tail].
 
 ```javascript

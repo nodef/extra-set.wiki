@@ -1,4 +1,5 @@
 Gets set without given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 

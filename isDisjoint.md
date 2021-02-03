@@ -1,4 +1,5 @@
 Checks if sets have no common values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript

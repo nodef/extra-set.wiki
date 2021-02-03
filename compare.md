@@ -1,4 +1,5 @@
 Compares two sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [compare], [isEqual].
 
 ```javascript

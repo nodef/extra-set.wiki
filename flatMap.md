@@ -1,4 +1,5 @@
 Flattens nested set, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [flat], [flatMap].
 
 ```javascript

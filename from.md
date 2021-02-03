@@ -1,4 +1,5 @@
 Creates a set from values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [from$].
 
 ```javascript

@@ -1,4 +1,5 @@
 Gets set with given values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [filterAt], [filterAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 

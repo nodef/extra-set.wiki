@@ -1,4 +1,5 @@
 Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
 

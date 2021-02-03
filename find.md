@@ -1,4 +1,5 @@
 Finds a value passing s test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
 

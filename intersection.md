@@ -1,4 +1,5 @@
 Gives values present in both sets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
