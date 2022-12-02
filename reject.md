@@ -1,12 +1,4 @@
-Discards values which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-set/reject)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/reject)
-[:vhs:](https://asciinema.org/a/339346)
-[:moon:](https://www.npmjs.com/package/@extra-set/reject.min)
-[:scroll:](https://unpkg.com/@extra-set/reject/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Discard values which pass a test.
 
 > Alternatives: [reject], [reject$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,20 +6,20 @@ Discards values which pass a test.
 <br>
 
 ```javascript
-set.reject(x, ft);
+function reject(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.reject(x, v => v % 2 === 1);
-// Set(2) { 2, 4 }
+// → Set(2) { 2, 4 }
 
 set.reject(x, v => v % 2 === 0);
-// Set(3) { 1, 3, 5 }
+// → Set(3) { 1, 3, 5 }
 ```
 
 <br>

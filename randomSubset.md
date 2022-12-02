@@ -1,36 +1,28 @@
-Picks an arbitrary subset.
-[:package:](https://www.npmjs.com/package/@extra-set/subset)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/subset)
-[:vhs:](https://asciinema.org/a/339358)
-[:moon:](https://www.npmjs.com/package/@extra-set/subset.min)
-[:scroll:](https://unpkg.com/@extra-set/subset/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Pick an arbitrary subset.
 
-> Similar: [subset], [subsets], [isSubset].
+> Similar: [randomSubset], [subsets].
 
 <br>
 
 ```javascript
-set.subset(x, [n], [r]);
-// x: a set
-// n: number of values (-1 => any)
-// r: random seed 0->1
+function randomSubset(x, n, fr)
+// x:  a set
+// n:  number of values [-1 ⇒ any]
+// fr: random number generator ([0, 1))
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
-set.subset(x);
-// Set(2) { 1, 3 }
+set.randomSubset(x);
+// → Set(2) { 1, 3 }
 
-set.subset(x, 3, 0.3);
-// Set(3) { 1, 2, 4 }
+set.randomSubset(x, 3);
+// → Set(3) { 1, 2, 4 }
 
-set.subset(x, 2, 0.3);
-// Set(2) { 2, 4 }
+set.randomSubset(x, 2);
+// → Set(2) { 2, 4 }
 ```
 
 <br>
@@ -51,6 +43,5 @@ set.subset(x, 2, 0.3);
 - [Data.Set: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html)
 - [Set: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
 
-[subset]: https://github.com/nodef/extra-set/wiki/subset
+[randomSubset]: https://github.com/nodef/extra-set/wiki/randomSubset
 [subsets]: https://github.com/nodef/extra-set/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-set/wiki/isSubset

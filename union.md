@@ -1,12 +1,4 @@
-Gives values present in any set.
-[:package:](https://www.npmjs.com/package/@extra-set/union)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/union)
-[:vhs:](https://asciinema.org/a/339365)
-[:moon:](https://www.npmjs.com/package/@extra-set/union.min)
-[:scroll:](https://unpkg.com/@extra-set/union/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Obtain values present in any set.
 
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -14,18 +6,18 @@ Gives values present in any set.
 <br>
 
 ```javascript
-set.union(x, y);
+function union(x, y)
 // x: a set
 // y: another set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 var y = new Set([2, 3, 4]);
 set.union(x, y);
-// Set(4) { 1, 2, 3, 4 }
+// → Set(4) { 1, 2, 3, 4 }
 ```
 
 <br>

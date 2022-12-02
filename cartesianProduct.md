@@ -1,38 +1,30 @@
-Lists cartesian product of sets.
-[:package:](https://www.npmjs.com/package/@extra-set/cartesian-product)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/cartesian-product)
-[:vhs:](https://asciinema.org/a/340253)
-[:moon:](https://www.npmjs.com/package/@extra-set/cartesian-product.min)
-[:scroll:](https://unpkg.com/@extra-set/cartesian-product/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+List cartesian product of sets.
 
 <br>
 
 ```javascript
-set.cartesianProduct(xs, fn);
+function cartesianProduct(xs, fm)
 // xs: sets
-// fn: map function (vs, vs)
+// fm: map function (vs, vs)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 var y = new Set([10, 20]);
 [...set.cartesianProduct([x, y])];
-// [
-//   Set(2) { 1, 10 },
-//   Set(2) { 1, 20 },
-//   Set(2) { 2, 10 },
-//   Set(2) { 2, 20 },
-//   Set(2) { 3, 10 },
-//   Set(2) { 3, 20 }
-// ]
+// → [
+// →   Set(2) { 1, 10 },
+// →   Set(2) { 1, 20 },
+// →   Set(2) { 2, 10 },
+// →   Set(2) { 2, 20 },
+// →   Set(2) { 3, 10 },
+// →   Set(2) { 3, 20 }
+// → ]
 
 [...set.cartesianProduct([x, y], a => set.max(a)[1])];
-// [ 10, 20, 10, 20, 10, 20 ]
+// → [ 10, 20, 10, 20, 10, 20 ]
 ```
 
 <br>

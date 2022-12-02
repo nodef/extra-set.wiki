@@ -1,40 +1,32 @@
-Flattens nested set to given depth.
-[:package:](https://www.npmjs.com/package/@extra-set/flat)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/flat)
-[:vhs:](https://asciinema.org/a/339323)
-[:moon:](https://www.npmjs.com/package/@extra-set/flat.min)
-[:scroll:](https://unpkg.com/@extra-set/flat/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Flatten nested set to given depth.
 
 > Alternatives: [flat], [flatMap].
 
 <br>
 
 ```javascript
-set.flat(x, [n], [fm], [ft]);
+function flat(x, n, fm, ft)
 // x:  a nested set
-// n:  maximum depth (-1 => all)
+// n:  maximum depth [-1 ⇒ all]
 // fm: map function (v, v, x)
-// ft: test function (v, v, x)
+// ft: flatten test function (v, v, x) [is]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([
   new Set([1, 2]),
   new Set([3, new Set([4, new Set([5])])])
 ]);
 set.flat(x);
-// Set(5) { 1, 2, 3, 4, 5 }
+// → Set(5) { 1, 2, 3, 4, 5 }
 
 set.flat(x, 1);
-// Set(4) { 1, 2, 3, Set(2) { 4, Set(1) { 5 } } }
+// → Set(4) { 1, 2, 3, Set(2) { 4, Set(1) { 5 } } }
 
 set.flat(x, 2);
-// Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
+// → Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
 ```
 
 <br>

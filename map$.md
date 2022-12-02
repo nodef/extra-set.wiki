@@ -1,12 +1,4 @@
-Updates values based on map function.
-[:package:](https://www.npmjs.com/package/@extra-set/map-update)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/map-update)
-[:vhs:](https://asciinema.org/a/339337)
-[:moon:](https://www.npmjs.com/package/@extra-set/map-update.min)
-[:scroll:](https://unpkg.com/@extra-set/map-update/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Transform values of a set.
 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,21 +6,20 @@ Updates values based on map function.
 <br>
 
 ```javascript
-set.map$(x, ft);
+function map$(x, fm)
 // x:  a set (updated)
-// ft: map function (v, v, x)
-// → x
+// fm: map function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.map$(x, v => v * 2);
-// Set(4) { 2, 4, 6, 8 }
+// → Set(4) { 2, 4, 6, 8 }
 
 x;
-// Set(4) { 2, 4, 6, 8 }
+// → Set(4) { 2, 4, 6, 8 }
 ```
 
 <br>

@@ -1,42 +1,34 @@
-Lists all possible subsets.
-[:package:](https://www.npmjs.com/package/@extra-set/subsets)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/subsets)
-[:vhs:](https://asciinema.org/a/339359)
-[:moon:](https://www.npmjs.com/package/@extra-set/subsets.min)
-[:scroll:](https://unpkg.com/@extra-set/subsets/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+List all possible subsets.
 
 > Similar: [subset], [subsets], [isSubset].
 
 <br>
 
 ```javascript
-set.subsets(x, [n]);
+function subsets(x, n)
 // x: a set
-// n: number of values (-1 => any)
+// n: number of values [-1 ⇒ any]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2]);
 [...set.subsets(x)];
-// [ Set(0) {}, Set(1) { 1 }, Set(1) { 2 }, Set(2) { 1, 2 } ]
+// → [ Set(0) {}, Set(1) { 1 }, Set(1) { 2 }, Set(2) { 1, 2 } ]
 
 var x = new Set([1, 2, 3]);
 [...set.subsets(x)];
-// [
-//   Set(0) {},
-//   Set(1) { 1 },
-//   Set(1) { 2 },
-//   Set(2) { 1, 2 },
-//   Set(1) { 3 },
-//   Set(2) { 1, 3 },
-//   Set(2) { 2, 3 },
-//   Set(3) { 1, 2, 3 }
-// ]
+// → [
+// →   Set(0) {},
+// →   Set(1) { 1 },
+// →   Set(1) { 2 },
+// →   Set(2) { 1, 2 },
+// →   Set(1) { 3 },
+// →   Set(2) { 1, 3 },
+// →   Set(2) { 2, 3 },
+// →   Set(3) { 1, 2, 3 }
+// → ]
 ```
 
 <br>

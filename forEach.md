@@ -1,30 +1,22 @@
-Calls a function for each value.
-[:package:](https://www.npmjs.com/package/@extra-set/for-each)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/for-each)
-[:vhs:](https://asciinema.org/a/339325)
-[:moon:](https://www.npmjs.com/package/@extra-set/for-each.min)
-[:scroll:](https://unpkg.com/@extra-set/for-each/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Call a function for each value.
 
 <br>
 
 ```javascript
-set.forEach(x, fc);
+function forEach(x, fp)
 // x:  a set
-// fc: called function (v, v, x)
+// fp: process function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, -3, -4]);
 set.forEach(x, v => console.log(v));
-// 1
-// 2
-// -3
-// -4
+// → 1
+// → 2
+// → -3
+// → -4
 ```
 
 <br>

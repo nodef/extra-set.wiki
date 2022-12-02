@@ -1,33 +1,24 @@
-Counts occurrences of values.
-[:package:](https://www.npmjs.com/package/@extra-set/count-as)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/count-as)
-[:vhs:](https://asciinema.org/a/339307)
-[:moon:](https://www.npmjs.com/package/@extra-set/count-as.min)
-[:scroll:](https://unpkg.com/@extra-set/count-as/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Count occurrences of values.
 
 > Alternatives: [count], [countAs].
 
 <br>
 
 ```javascript
-set.countAs(x, fm);
+function countAs(x, fm)
 // x:  a set
 // fm: map function (v, v, x)
-// → Map {value => count}
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.countAs(x, v => v % 3);
-// Map(3) { 1 => 2, 2 => 2, 0 => 1 }
+// → Map(3) { 1 => 2, 2 => 2, 0 => 1 }
 
 set.countAs(x, v => v % 2);
-// Map(2) { 1 => 3, 0 => 2 }
+// → Map(2) { 1 => 3, 0 => 2 }
 ```
 
 <br>

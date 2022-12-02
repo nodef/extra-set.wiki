@@ -1,32 +1,24 @@
-Creates a set from values.
-[:package:](https://www.npmjs.com/package/@extra-set/from)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/from)
-[:vhs:](https://asciinema.org/a/339326)
-[:moon:](https://www.npmjs.com/package/@extra-set/from.min)
-[:scroll:](https://unpkg.com/@extra-set/from/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Convert an iterable to set.
 
 > Alternatives: [from], [from$].
 
 <br>
 
 ```javascript
-set.from(vs, [fm]);
-// vs: values
+function from(x, fm)
+// x:  an iterable
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var vs = [1, 2, 3, 4];
 set.from(vs);
-// Set(4) { 1, 2, 3, 4 }
+// → Set(4) { 1, 2, 3, 4 }
 
 set.from(vs, v => v % 2);
-// Set(2) { 1, 0 }
+// → Set(2) { 1, 0 }
 ```
 
 <br>

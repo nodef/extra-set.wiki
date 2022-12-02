@@ -1,12 +1,4 @@
-Keeps first n values only.
-[:package:](https://www.npmjs.com/package/@extra-set/take-update)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/take-update)
-[:vhs:](https://asciinema.org/a/339362)
-[:moon:](https://www.npmjs.com/package/@extra-set/take-update.min)
-[:scroll:](https://unpkg.com/@extra-set/take-update/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Keep first n values only (default order).
 
 > Alternatives: [take], [take$].<br>
 > Similar: [take], [drop].
@@ -14,25 +6,24 @@ Keeps first n values only.
 <br>
 
 ```javascript
-set.take$(x, [n]);
+function take$(x, n)
 // x: a set (updated)
-// n: number of values (1)
-// → x
+// n: number of values [1]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.take$(x, 2);
-// Set(2) { 1, 2 }
+// → Set(2) { 1, 2 }
 
 x;
-// Set(2) { 1, 2 }
+// → Set(2) { 1, 2 }
 
 var x = new Set([1, 2, 3, 4]);
 set.take$(x, 3);
-// Set(3) { 1, 2, 3 }
+// → Set(3) { 1, 2, 3 }
 ```
 
 <br>

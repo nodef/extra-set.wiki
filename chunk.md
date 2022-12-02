@@ -1,34 +1,26 @@
-Breaks set into chunks of given size.
-[:package:](https://www.npmjs.com/package/@extra-set/chunk)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/chunk)
-[:vhs:](https://asciinema.org/a/339302)
-[:moon:](https://www.npmjs.com/package/@extra-set/chunk.min)
-[:scroll:](https://unpkg.com/@extra-set/chunk/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Break set into chunks of given size.
 
 <br>
 
 ```javascript
-set.chunk(x, [n], [s]);
+function chunk(x, n, s)
 // x: a set
-// n: chunk size (1)
-// s: chunk step (n)
+// n: chunk size [1]
+// s: chunk step [n]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4, 5, 6, 7, 8]);
 set.chunk(x, 3);
-// [ Set(3) { 1, 2, 3 }, Set(3) { 4, 5, 6 }, Set(2) { 7, 8 } ]
+// → [ Set(3) { 1, 2, 3 }, Set(3) { 4, 5, 6 }, Set(2) { 7, 8 } ]
 
 set.chunk(x, 2, 3);
-// [ Set(2) { 1, 2 }, Set(2) { 4, 5 }, Set(2) { 7, 8 } ]
+// → [ Set(2) { 1, 2 }, Set(2) { 4, 5 }, Set(2) { 7, 8 } ]
 
 set.chunk(x, 4, 3);
-// [ Set(4) { 1, 2, 3, 4 }, Set(4) { 4, 5, 6, 7 }, Set(2) { 7, 8 } ]
+// → [ Set(4) { 1, 2, 3, 4 }, Set(4) { 4, 5, 6, 7 }, Set(2) { 7, 8 } ]
 ```
 
 <br>

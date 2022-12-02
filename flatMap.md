@@ -1,39 +1,31 @@
-Flattens nested set, using map function.
-[:package:](https://www.npmjs.com/package/@extra-set/flat-map)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/flat-map)
-[:vhs:](https://asciinema.org/a/339324)
-[:moon:](https://www.npmjs.com/package/@extra-set/flat-map.min)
-[:scroll:](https://unpkg.com/@extra-set/flat-map/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Flatten nested set, based on map function.
 
 > Alternatives: [flat], [flatMap].
 
 <br>
 
 ```javascript
-set.flatMap(x, [fm], [ft]);
+function flatMap(x, fm, ft)
 // x:  a nested set
 // fm: map function (v, v, x)
-// ft: test function (v, v, x)
+// ft: flatten test function (v, v, x) [is]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([
   new Set([1, 2]),
   new Set([3, new Set([4, new Set([5])])])
 ]);
 set.flatMap(x);
-// Set(4) { 1, 2, 3, Set(2) { 4, Set(1) { 5 } } }
+// → Set(4) { 1, 2, 3, Set(2) { 4, Set(1) { 5 } } }
 
 set.flatMap(x, v => set.flat(v, 1));
-// Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
+// → Set(5) { 1, 2, 3, 4, Set(1) { 5 } }
 
 set.flatMap(x, v => set.flat(v));
-// Set(5) { 1, 2, 3, 4, 5 }
+// → Set(5) { 1, 2, 3, 4, 5 }
 ```
 
 <br>

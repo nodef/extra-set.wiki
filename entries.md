@@ -1,12 +1,4 @@
-Lists all value-value pairs.
-[:package:](https://www.npmjs.com/package/@extra-set/entries)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/entries)
-[:vhs:](https://asciinema.org/a/339313)
-[:moon:](https://www.npmjs.com/package/@extra-set/entries.min)
-[:scroll:](https://unpkg.com/@extra-set/entries/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+List all value-value pairs.
 
 > Similar: [entry], [entries].<br>
 > Similar: [values], [entries].
@@ -14,16 +6,16 @@ Lists all value-value pairs.
 <br>
 
 ```javascript
-set.entries(x);
+function entries(x)
 // x: a set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 [...set.entries(x)];
-// [ [ 1, 1 ], [ 2, 2 ], [ 3, 3 ] ]
+// → [ [ 1, 1 ], [ 2, 2 ], [ 3, 3 ] ]
 ```
 
 <br>

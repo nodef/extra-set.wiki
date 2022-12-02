@@ -1,32 +1,24 @@
-Checks if any value satisfies a test.
-[:package:](https://www.npmjs.com/package/@extra-set/some)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/some)
-[:vhs:](https://asciinema.org/a/339357)
-[:moon:](https://www.npmjs.com/package/@extra-set/some.min)
-[:scroll:](https://unpkg.com/@extra-set/some/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Check if any value satisfies a test.
 
 > Similar: [some], [every].
 
 <br>
 
 ```javascript
-set.some(x, [ft]);
+function some(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, -3, -4]);
 set.some(x, v => v > 10);
-// false
+// → false
 
 set.some(x, v => v < 0);
-// true
+// → true
 ```
 
 <br>

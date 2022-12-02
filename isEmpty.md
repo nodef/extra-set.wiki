@@ -1,32 +1,24 @@
-Checks if set is empty.
-[:package:](https://www.npmjs.com/package/@extra-set/is-empty)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/is-empty)
-[:vhs:](https://asciinema.org/a/339332)
-[:moon:](https://www.npmjs.com/package/@extra-set/is-empty.min)
-[:scroll:](https://unpkg.com/@extra-set/is-empty/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Check if a set is empty.
 
 > Similar: [size], [isEmpty].
 
 <br>
 
 ```javascript
-set.isEmpty(x);
+function isEmpty(x)
 // x: a set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 set.isEmpty(x);
-// false
+// → false
 
 var x = new Set();
 set.isEmpty(x);
-// true
+// → true
 ```
 
 <br>

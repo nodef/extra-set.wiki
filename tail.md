@@ -1,32 +1,24 @@
-Gets set without the first value.
-[:package:](https://www.npmjs.com/package/@extra-set/tail)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/tail)
-[:vhs:](https://asciinema.org/a/339361)
-[:moon:](https://www.npmjs.com/package/@extra-set/tail.min)
-[:scroll:](https://unpkg.com/@extra-set/tail/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Get a set without its first value (default order).
 
 > Similar: [head], [tail].
 
 <br>
 
 ```javascript
-set.tail(x);
+function tail(x)
 // x: a set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 set.tail(x);
-// Set(2) { 2, 3 }
+// → Set(2) { 2, 3 }
 
 var x = new Set([1]);
 set.tail(x);
-// Set(0) {}
+// → Set(0) {}
 ```
 
 <br>

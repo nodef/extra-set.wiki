@@ -1,12 +1,4 @@
-Gives values present in both sets.
-[:package:](https://www.npmjs.com/package/@extra-set/intersection)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/intersection)
-[:vhs:](https://asciinema.org/a/339329)
-[:moon:](https://www.npmjs.com/package/@extra-set/intersection.min)
-[:scroll:](https://unpkg.com/@extra-set/intersection/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Obtain values present in both sets.
 
 > Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -14,18 +6,18 @@ Gives values present in both sets.
 <br>
 
 ```javascript
-set.intersection(x, y);
+function intersection(x, y)
 // x: a set
 // y: another set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 var y = new Set([2, 3, 5]);
 set.intersection(x, y);
-// Set(2) { 2, 3 }
+// → Set(2) { 2, 3 }
 ```
 
 <br>

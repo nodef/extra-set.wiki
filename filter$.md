@@ -1,12 +1,4 @@
-Keeps values which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-set/filter-update)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/filter-update)
-[:vhs:](https://asciinema.org/a/339317)
-[:moon:](https://www.npmjs.com/package/@extra-set/filter-update.min)
-[:scroll:](https://unpkg.com/@extra-set/filter-update/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Keep values which pass a test.
 
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
@@ -14,25 +6,24 @@ Keeps values which pass a test.
 <br>
 
 ```javascript
-set.filter$(x, ft);
+function filter$(x, ft)
 // x:  a set (updated)
 // ft: test function (v, v, x)
-// → x
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.filter$(x, v => v % 2 === 1);
-// Set(3) { 1, 3, 5 }
+// → Set(3) { 1, 3, 5 }
 
 x;
-// Set(3) { 1, 3, 5 }
+// → Set(3) { 1, 3, 5 }
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.filter$(x, v => v % 2 === 0);
-// Set(2) { 2, 4 }
+// → Set(2) { 2, 4 }
 ```
 
 <br>

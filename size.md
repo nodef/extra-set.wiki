@@ -1,28 +1,20 @@
-Gets size of set.
-[:package:](https://www.npmjs.com/package/@extra-set/size)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/size)
-[:vhs:](https://asciinema.org/a/339356)
-[:moon:](https://www.npmjs.com/package/@extra-set/size.min)
-[:scroll:](https://unpkg.com/@extra-set/size/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Find the size of a set.
 
 > Similar: [size], [isEmpty].
 
 <br>
 
 ```javascript
-set.size(x);
+function size(x)
 // x: a set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 set.size(x);
-// 3
+// → 3
 ```
 
 <br>

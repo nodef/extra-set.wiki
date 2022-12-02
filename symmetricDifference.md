@@ -1,12 +1,4 @@
-Gives values not present in both sets.
-[:package:](https://www.npmjs.com/package/@extra-set/symmetric-difference)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/symmetric-difference)
-[:vhs:](https://asciinema.org/a/340260)
-[:moon:](https://www.npmjs.com/package/@extra-set/symmetric-difference.min)
-[:scroll:](https://unpkg.com/@extra-set/symmetric-difference/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Obtain values not present in both sets.
 
 > Alternatives: [symmetricDifference], [symmetricDifference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
@@ -14,22 +6,22 @@ Gives values not present in both sets.
 <br>
 
 ```javascript
-set.symmetricDifference(x, y);
+function symmetricDifference(x, y)
 // x: a set
 // y: another set
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 var y = new Set([3, 4, 5, 6]);
 set.symmetricDifference(x, y);
-// Set(4) { 1, 2, 5, 6 }
+// → Set(4) { 1, 2, 5, 6 }
 
 var y = new Set([4, 5, 6]);
 set.symmetricDifference(x, y);
-// Set(5) { 1, 2, 3, 5, 6 }
+// → Set(5) { 1, 2, 3, 5, 6 }
 ```
 
 <br>

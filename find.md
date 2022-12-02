@@ -1,12 +1,4 @@
-Finds a value passing s test.
-[:package:](https://www.npmjs.com/package/@extra-set/find)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/find)
-[:vhs:](https://asciinema.org/a/339321)
-[:moon:](https://www.npmjs.com/package/@extra-set/find.min)
-[:scroll:](https://unpkg.com/@extra-set/find/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Find first value passing a test (default order).
 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -14,20 +6,20 @@ Finds a value passing s test.
 <br>
 
 ```javascript
-set.find(x, ft);
+function find(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.find(x, v => v % 2 === 0);
-// 2                             ^
+// → 2                             ^
 
 set.find(x, v => v % 8 === 0);
-// undefined
+// → undefined
 ```
 
 <br>

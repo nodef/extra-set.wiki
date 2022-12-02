@@ -1,39 +1,30 @@
-Compares two sets.
-[:package:](https://www.npmjs.com/package/@extra-set/compare)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/compare)
-[:vhs:](https://asciinema.org/a/339303)
-[:moon:](https://www.npmjs.com/package/@extra-set/compare.min)
-[:scroll:](https://unpkg.com/@extra-set/compare/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Compare two sets.
 
 > Similar: [compare], [isEqual].
 
 <br>
 
 ```javascript
-set.compare(x, y);
+function compare(x, y)
 // x: a set
 // y: another set
-// → x=y: 0, otherwise: -ve/+ve
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2]);
 var y = new Set([1, 2, 3]);
 set.compare(x, y);
-// -1
+// → -1
 
 var y = new Set([1, 2]);
 set.compare(x, y);
-// 0
+// → 0
 
 var y = new Set([1, -2]);
 set.compare(x, y);
-// 1
+// → 1
 ```
 
 <br>

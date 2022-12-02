@@ -1,12 +1,4 @@
 Checks if set has a subset.
-[:package:](https://www.npmjs.com/package/@extra-set/has-subset)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/has-subset)
-[:vhs:](https://asciinema.org/a/343634)
-[:moon:](https://www.npmjs.com/package/@extra-set/has-subset.min)
-[:scroll:](https://unpkg.com/@extra-set/has-subset/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
 
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [subset], [subsets], [hasSubset].
@@ -14,22 +6,22 @@ Checks if set has a subset.
 <br>
 
 ```javascript
-set.hasSubset(x, y);
+function hasSubset(x, y)
 // x: a set
-// y: subset?
+// y: search subset
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 var y = new Set([2, 4]);
 set.hasSubset(x, y);
-// true
+// → true
 
 var y = new Set([2, -4]);
 set.hasSubset(x, y);
-// false
+// → false
 ```
 
 <br>

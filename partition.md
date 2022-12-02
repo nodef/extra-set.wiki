@@ -1,34 +1,25 @@
-Segregates values by test result.
-[:package:](https://www.npmjs.com/package/@extra-set/partition)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/partition)
-[:vhs:](https://asciinema.org/a/339341)
-[:moon:](https://www.npmjs.com/package/@extra-set/partition.min)
-[:scroll:](https://unpkg.com/@extra-set/partition/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Segregate values by test result.
 
 > Alternatives: [partition], [partitionAs].
 
 <br>
 
 ```javascript
-set.partition(x, ft);
+function partition(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
-// → [satisfies, doesnt]
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.partition(x, v => v % 2 == 0);
-// [ Set(2) { 2, 4 }, Set(2) { 1, 3 } ]
+// → [ Set(2) { 2, 4 }, Set(2) { 1, 3 } ]
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.partition(x, v => v % 2 == 1);
-// [ Set(3) { 1, 3, 5 }, Set(2) { 2, 4 } ]
+// → [ Set(3) { 1, 3, 5 }, Set(2) { 2, 4 } ]
 ```
 
 <br>

@@ -1,31 +1,23 @@
-Checks if value is set.
-[:package:](https://www.npmjs.com/package/@extra-set/is)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/is)
-[:vhs:](https://asciinema.org/a/339330)
-[:moon:](https://www.npmjs.com/package/@extra-set/is.min)
-[:scroll:](https://unpkg.com/@extra-set/is/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Check if value is a set.
 
 <br>
 
 ```javascript
-set.is(v);
-// v: value
+function is(v)
+// v: a value
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 set.is(new Set([1, 2]));
-// true
+// → true
 
 set.is(new Set());
-// true
+// → true
 
 set.is(1);
-// false
+// → false
 ```
 
 <br>

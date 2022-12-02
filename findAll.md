@@ -1,12 +1,4 @@
-Finds values passing a test.
-[:package:](https://www.npmjs.com/package/@extra-set/find-all)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/find-all)
-[:vhs:](https://asciinema.org/a/339322)
-[:moon:](https://www.npmjs.com/package/@extra-set/find-all.min)
-[:scroll:](https://unpkg.com/@extra-set/find-all/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Find all values passing a test.
 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -14,20 +6,20 @@ Finds values passing a test.
 <br>
 
 ```javascript
-set.findAll(x, ft);
+function findAll(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.findAll(x, v => v % 2 === 0);
-// [ 2, 4 ]                      ^                   ^
+// → [ 2, 4 ]
 
 set.findAll(x, v => v % 8 === 0);
-// []
+// → []
 ```
 
 <br>

@@ -1,32 +1,24 @@
-Counts values which satisfy a test.
-[:package:](https://www.npmjs.com/package/@extra-set/count)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/count)
-[:vhs:](https://asciinema.org/a/339306)
-[:moon:](https://www.npmjs.com/package/@extra-set/count.min)
-[:scroll:](https://unpkg.com/@extra-set/count/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Count values which satisfy a test.
 
 > Alternatives: [count], [countAs].
 
 <br>
 
 ```javascript
-set.count(x, ft);
+function count(x, ft)
 // x:  a set
 // ft: test function (v, v, x)
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4, 5]);
 set.count(x, v => v % 2 === 1);
-// 3
+// → 3
 
 set.count(x, v => v % 2 === 0);
-// 2
+// → 2
 ```
 
 <br>

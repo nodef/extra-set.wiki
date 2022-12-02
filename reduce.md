@@ -1,33 +1,25 @@
-Reduces values to a single value.
-[:package:](https://www.npmjs.com/package/@extra-set/reduce)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/reduce)
-[:vhs:](https://asciinema.org/a/339344)
-[:moon:](https://www.npmjs.com/package/@extra-set/reduce.min)
-[:scroll:](https://unpkg.com/@extra-set/reduce/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Reduce values of set to a single value.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-set.reduce(x, fr, [acc]);
+function reduce(x, fr, acc?)
 // x:   a set
 // fr:  reduce function (acc, v, v, x)
 // acc: initial value
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3, 4]);
 set.reduce(x, (acc, v) => acc+v);
-// 10
+// → 10
 
 set.reduce(x, (acc, v) => acc+v, 100);
-// 110
+// → 110
 ```
 
 <br>

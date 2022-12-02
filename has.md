@@ -1,12 +1,4 @@
-Checks if set has a value.
-[:package:](https://www.npmjs.com/package/@extra-set/has)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-set)
-[:running:](https://npm.runkit.com/@extra-set/has)
-[:vhs:](https://asciinema.org/a/343633)
-[:moon:](https://www.npmjs.com/package/@extra-set/has.min)
-[:scroll:](https://unpkg.com/@extra-set/has/)
-[:newspaper:](https://nodef.github.io/extra-set/)
-[:blue_book:](https://github.com/nodef/extra-set/wiki/)
+Check if set has a value.
 
 > Alternatives: [has], [hasSubset].<br>
 > Similar: [value], [values], [has].
@@ -14,20 +6,20 @@ Checks if set has a value.
 <br>
 
 ```javascript
-set.has(x, v);
+function has(x, v)
 // x: a set
-// v: value?
+// v: search value
 ```
 
 ```javascript
-const set = require("extra-set");
+const set = require('extra-set');
 
 var x = new Set([1, 2, 3]);
 set.has(x, 3);
-// true
+// → true
 
 set.has(x, 4);
-// false
+// → false
 ```
 
 <br>
